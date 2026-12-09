@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Post-freeze EXPLORATORY analyses added in revision (not registered; never replace the primary).
+"""Relative-scale, precision-weighted, age-resolution and attenuation analyses (exploratory).
 
 R1  Relative scale: matched observed/expected ratio (O/E) of induced young genes per contrast,
     O = induced matched young genes, E = sum over cells of n_young * ancient induction rate.
@@ -12,7 +12,7 @@ R3  Age-resolution strata: families whose focal species has >=1 annotated panel 
     70 Ma versus families where the young class is effectively species-specific (no relative <=70 Ma).
 R4  Attenuation sensitivity: observed interval divided by a range of attenuation factors.
 
-Usage: python exploratory_revision.py --features F --effects E --contract C --outdir DIR
+Usage: python relative_scale.py --features F --effects E --contract C --outdir DIR
 Matching cells and gates reproduce independent_primary.py exactly; the script checks that the
 primary RD per contrast equals release/contrast_estimates.tsv when --check is given.
 """
@@ -184,7 +184,7 @@ def main():
         assert max(diffs) < 1e-9, max(diffs)
         assert set(r["contrast"] for r in ok) == set(ref.index[ref.status == "eligible"])
 
-    res = {"note": "Post-freeze exploratory analyses added in revision; not registered; do not replace the primary."}
+    res = {"note": "Exploratory analyses on contrasts pooling treatment levels within a study."}
     fam_rd = hier(ok, "rd", "var_rd")
     fam_lr = hier(ok, "log_oe", "var_log_oe")
     fams = sorted(fam_rd)

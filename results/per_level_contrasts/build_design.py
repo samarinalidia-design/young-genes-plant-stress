@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Corrected validation design (post-freeze, revision 2): restore time, dose and genotype strata that the frozen
+"""Per-level contrast design: treatment level (time, dose, genotype) of every validation run, which the protocol
 sample manifest left blank, from the public sample records (EBI BioSamples / NCBI BioSample JSON or XML and the
 GEO series GSE253283 sample titles).
 

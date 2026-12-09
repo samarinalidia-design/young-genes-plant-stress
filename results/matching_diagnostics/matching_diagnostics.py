@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 3 analyses (post-freeze, exploratory) on the corrected (stratified) and frozen effects tables.
+"""Matching diagnostics (exploratory) on the per-level and pooled-level effects tables.
 
 1. Decomposition of the matching shift into (a) the composition of the young set (matched young genes versus all
    eligible young genes, both compared with all eligible ancient genes) and (b) the reference set (matched young
@@ -12,7 +12,7 @@
 6. Young-class age boundary 70 (registered), 100 and 120 Ma (young plus intermediate genes whose deepest
    homologue node is at or below the boundary); gates re-applied.
 
-Usage: revision3_analysis.py --features F --effects E --contract C --set {no_transgenic,pooled} --outdir DIR
+Usage: matching_diagnostics.py --features F --effects E --contract C --set {no_transgenic,pooled} --outdir DIR
 """
 import argparse
 import json

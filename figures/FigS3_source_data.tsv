@@ -1,0 +1,15 @@
+label	estimate	panel	ci_low	ci_high
+Asteraceae	-0.07764689557417537	a_family_rd		
+Vitaceae	-0.05123720134341887	a_family_rd		
+Poaceae	-0.040896469840806735	a_family_rd		
+Brassicaceae	-0.033955140877157154	a_family_rd		
+Musaceae	-0.030792818431089383	a_family_rd		
+Rutaceae	-0.011637443387533319	a_family_rd		
+Fabaceae	-0.004698987388134833	a_family_rd		
+Salicaceae	0.005332376206705437	a_family_rd		
+Amaranthaceae	0.04231746097998938	a_family_rd		
+Mean of 9 families	-0.022579457739513427	a_pooled_primary	-0.04950504850348862	0.004346133024461768
+eligible	22.0	b_overlap_contrasts		
+poor_overlap	2.0	b_overlap_contrasts		
+min_young_coverage_eligible	0.7857142857142857	b_overlap_summary		
+max_smd_eligible	0.1495931659115369	b_overlap_summary		

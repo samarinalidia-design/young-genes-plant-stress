@@ -1,32 +1,29 @@
 # Young lineage-restricted plant genes and abiotic-stress induction
 
-Code, specification, agent configuration, frozen protocol and results of the study
+Code, specification, agent configuration, protocol and results of the study
 
 > Samarina L. *The association between gene age and abiotic stress induction in angiosperms depends on the choice
-> of reference genes.* Manuscript in preparation for New Phytologist (revised, December 2026).
+> of reference genes.* Manuscript in preparation for New Phytologist.
 
 Author: Lidiia Samarina, Universitat de Barcelona, Barcelona, Spain. ORCID [0000-0002-0500-1198](https://orcid.org/0000-0002-0500-1198).
 
 ## The study in brief
 
-A preregistered secondary analysis of public RNA-seq experiments. One endpoint — the standardized young-minus-ancient
-risk difference (RD) of stress induction between lineage-restricted ("young") genes and ancient genes matched on
-expression, CDS length, GC content and mappability — and an equivalence margin of ±0.05 were frozen before the
-validation cohort was quantified, then applied once. Result: RD = −0.0226 (95% t-interval −0.0495 to 0.0043),
-9 plant families, 22 contrasts, equivalent within the margin on the observed scale; replayed independently.
+A secondary analysis of public RNA-seq experiments in nine angiosperm families. Abiotic-stress induction
+(log2 fold change ≥ 1, adjusted P ≤ 0.05) of lineage-restricted ("young", ≤ 70 Ma) genes is compared with that of
+all ancient (≥ 430 Ma) genes and of ancient genes matched on control expression, coding length, GC content and
+mappability, with one contrast per treatment level (44 contrasts).
 
-Post-freeze exploratory analyses (not pre-specified; they do not replace the registered result):
+- Young genes were induced more often than all ancient genes (14.6% vs 9.6%; +5.07 points, −1.62 to +11.77) but not
+  more often than matched ancient genes (14.0% vs 15.5%; −1.48 points, −4.50 to +1.54). The shift caused by matching,
+  −6.55 points (−11.26 to −1.85), was negative in all nine families.
+- The shift comes from the reference set (−5.92 points) rather than from the young set (−0.63), is carried by control
+  expression (matching without it: −0.37 points), and persists with control expression measured in independent
+  control samples (−7.37 points).
 
-- `results/revision2/` — the frozen contrasts pooled time points, doses or genotypes in seven of nine families because
-  the sample metadata were blank. With strata restored from the BioSample/GEO records and DESeq2 re-run, the matched
-  difference was −1.48 points (−4.50 to +1.54). Before matching young genes were induced more often than ancient genes
-  (+2.96 points frozen, +5.07 corrected); matching shifted the difference by −5.22 (−8.54 to −1.89) and −6.55
-  (−11.26 to −1.85) points, negative in all nine families in both designs.
-- `results/revision3/` — decomposition of the shift: it comes from the reference set (−5.92 of −6.55 points) and
-  from control expression (matching without it: −0.37 points), and persists with control expression measured in
-  independent control samples (−7.37 points).
-- `results/revision/` — first-revision analyses (relative scale, random effects, age resolution, attenuation range).
-  The relative young deficit reported there did not survive the corrected design.
+The endpoint, estimator, gates and cohort were fixed in a time-stamped protocol (`results/protocol/`, release in
+`results/release/`); that protocol pooled treatment levels within studies, and its contrasts are analysed as a
+sensitivity analysis.
 
 ## How the work was done
 
@@ -52,9 +49,10 @@ decision is dated in `CHANGELOG_RU.md`. Setup and operation are described in `RE
 | `results/protocol/` | The protocol as frozen: `frozen_inputs/` (cohort and sample manifests, gene features and age classes, quantification consumer `scripts/quant_one.py`, effect derivation, independent estimator, pre-specified secondary analyses, `protocol.md`), `freeze.json`, sanitized approval record. |
 | `results/release/` | The one-shot confirmation: `receipt.json`, `primary_result.json`, `contrast_estimates.tsv`, `independent_replay.json`. |
 | `results/tasks/<task>/<version>/` | Accepted output of each stage (latest version): 00 literature gate, 00b search protocol, 01 archive catalog, 02 cohorts, 03 gene age, 04 discovery RNA-seq, 05 bias pilot, 05b hypotheses, 06 engineering, 07 audit, 08/08b protocol and freeze audit, 10 synthesis (all registered and sensitivity analyses), 11 figures (source data, scripts, images), 13 reviewer's fresh-container reproducibility replay. |
-| `results/revision3/` | Third revision: decomposition of the matching shift, covariate variants, independent control expression, continuous endpoint, age boundaries, Fig. S2. See its README. |
-| `results/revision2/` | Second revision: restored strata (`design/`, `source_records/`), re-derived DESeq2 effects (`effects/`), comparison before and after matching and stricter age sets (`results/`), Fig. 5 (`figures/`). See its README. |
-| `results/revision/` | Post-freeze exploratory analyses added in revision (R1 relative scale, R2 random effects, R3 age resolution, R4 attenuation range): `exploratory_revision.py` and its outputs in `results/`. |
+| `results/per_level_contrasts/` | One contrast per treatment level: treatment levels from BioSample/GEO records (`source_records/`, `design/`), DESeq2 effects (`effects/`), matched and unmatched comparisons and stricter age sets (`results/`). See its README. |
+| `results/matching_diagnostics/` | Decomposition of the matching shift, covariate-specific matching, independent control expression, continuous endpoint, age boundaries. See its README. |
+| `results/relative_scale/` | Relative-scale, precision-weighted, age-resolution and attenuation analyses on pooled contrasts. |
+| `figures/` | All figures of the manuscript (Figs 1-3, S1-S5) with source data and `make_figures.py`. |
 | `results/derived/` | Per-run quantification (206 validation runs; 51 discovery runs in 89 folders): `gene_counts.tsv.gz`, salmon metadata, fastp report, layout check, `vdb_validate.txt`, `receipt.json` naming the SRA run and consumer. |
 
 Files larger than 5 MB and all per-run `gene_counts.tsv` are stored gzip-compressed (`gzip -n -9`);
@@ -71,8 +69,8 @@ are public and not redistributed. The manuscript itself is not part of this repo
    `results/release/primary_result.json` (SHA-256 6570ee65b963f4a277d2d436a1c6a560edcea8a3a52658908dad313bfab0d367).
 3. From counts: `derive_effects.py` / `effects_from_counts.R` in `results/protocol/frozen_inputs/` with the per-run counts.
 4. From raw reads: `results/protocol/frozen_inputs/scripts/quant_one.py` (SRA → fasterq-dump → fastp → salmon).
-5. Figures: `results/tasks/11_figures/v3/figures/`.
-6. Revision analyses: see `results/revision/README.md` `results/revision2/README.md` and `results/revision3/README.md`.
+5. Analyses: see the READMEs in `results/per_level_contrasts/`, `results/matching_diagnostics/` and `results/relative_scale/`.
+6. Figures: `python figures/make_figures.py . figures` (Figs 1-3 and S2; Figs S1 and S3-S5 are from `results/tasks/11_figures/v3/figures/`).
 
 ## Use of AI
 

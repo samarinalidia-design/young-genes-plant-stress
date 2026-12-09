@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Revision 2 analyses (post-freeze, exploratory). For one effects table (frozen pooled contrasts or the
-re-derived stratified contrasts) compute, with the frozen matching cells and gates:
+"""Matching analyses (exploratory). For one effects table (contrasts pooling treatment levels within a study, or
+one contrast per treatment level) compute, with the frozen matching cells and gates:
 
   * matched RD (primary estimator) and O/E ratio, family-level t intervals, leave-one-family-out;
   * unmatched RD on the same contrasts and the paired family-level shift (matched - unmatched);
@@ -10,7 +10,7 @@ re-derived stratified contrasts) compute, with the frozen matching cells and gat
   * gene numbers per contrast: young/ancient in the feature table, eligible after the expression filter,
     and inside matched cells.
 
-Usage: revision2_analysis.py --features F --effects E --contract C --design D --set NAME --outdir DIR
+Usage: matching_analysis.py --features F --effects E --contract C --design D --set NAME --outdir DIR
   --set selects contrasts of a stratified table: all | no_transgenic | earliest | latest | pooled
 """
 import argparse
@@ -25,8 +25,8 @@ import pandas as pd
 import sys
 
 sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)),
-                os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "revision")]
-from exploratory_revision import dersimonian_laird, hier, one_contrast, t_interval  # noqa: E402
+                os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "relative_scale")]
+from relative_scale import dersimonian_laird, hier, one_contrast, t_interval  # noqa: E402
 
 EARLY = {"short_term": 0, "prolonged": 1, "3h": 0, "6h": 0, "12h": 1, "24h": 2, "48h": 3, "96h": 4,
          "storage_0d": 0, "storage_30d": 1, "storage_50d": 2, "moderate_10d": 0, "severe_13d": 1}

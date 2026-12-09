@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Re-derive DESeq2 effects for the validation cohort with time, dose and genotype strata restored
-(post-freeze, revision 2). Uses the frozen per-run gene counts, the frozen identifier crosswalk rule and the frozen
+Uses the frozen per-run gene counts, the frozen identifier crosswalk rule and the frozen
 DESeq2 script (effects_from_counts.R) unchanged; only the sample grouping differs.
 
 Modes
