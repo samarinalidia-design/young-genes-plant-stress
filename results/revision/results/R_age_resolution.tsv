@@ -1,0 +1,11 @@
+species	panel_relatives_le70Ma	first_node_gt70Ma	effective_young_window
+Beta_vulgaris	Chenopodium quinoa, Spinacia oleracea (30 Ma)	115	no homologue beyond the deepest panel node <=70 Ma
+Brassica_napus	Brassica rapa (0.1), Arabidopsis thaliana, A. lyrata, Capsella rubella (24), Carica papaya (70)	100	no homologue beyond the deepest panel node <=70 Ma
+Citrus_sinensis	none	97	species-specific (no panel relative <=70 Ma)
+Glycine_max	Phaseolus vulgaris, Vigna unguiculata (19), Lotus japonicus, Medicago truncatula (54)	100	no homologue beyond the deepest panel node <=70 Ma
+Helianthus_annuus	Lactuca sativa (35)	90	no homologue beyond the deepest panel node <=70 Ma
+Musa_acuminata	none	105	species-specific (no panel relative <=70 Ma)
+Populus_trichocarpa	Manihot esculenta, Ricinus communis (70)	105	no homologue beyond the deepest panel node <=70 Ma
+Vitis_vinifera	none	117	species-specific (no panel relative <=70 Ma)
+Zea_mays	Sorghum bicolor (12), Setaria italica (25), Brachypodium distachyon, Oryza sativa, O. brachyantha (55)	100	no homologue beyond the deepest panel node <=70 Ma
+Malus_domestica	Prunus persica (50), Fragaria vesca (70)	93	no homologue beyond the deepest panel node <=70 Ma

@@ -1,0 +1,10 @@
+family	species	contrasts	stresses	matched_young	induced_young	expected_induced_young	rd	se_rd	oe_ratio	se_log_oe	panel_relatives_le70Ma	first_node_gt70Ma
+Amaranthaceae	Beta_vulgaris	1	salt	165	34	27.02	0.0423	0.0342	1.254	0.188	Chenopodium quinoa, Spinacia oleracea (30 Ma)	115
+Asteraceae	Helianthus_annuus	2	salt	1716	32	165.65	-0.0776	0.0058	0.181	0.205	Lactuca sativa (35)	90
+Brassicaceae	Brassica_napus	1	salt	614	32	52.85	-0.034	0.0108	0.609	0.188	Brassica rapa (0.1), Arabidopsis thaliana, A. lyrata, Capsella rubella (24), Carica papaya (70)	100
+Fabaceae	Glycine_max	1	drought_or_osmotic	196	66	66.92	-0.0047	0.036	0.986	0.128	Phaseolus vulgaris, Vigna unguiculata (19), Lotus japonicus, Medicago truncatula (54)	100
+Musaceae	Musa_acuminata	1	salt	184	13	18.67	-0.0308	0.021	0.704	0.286	none	105
+Poaceae	Zea_mays	1	drought_or_osmotic	959	48	87.22	-0.0409	0.0091	0.553	0.157	Sorghum bicolor (12), Setaria italica (25), Brachypodium distachyon, Oryza sativa, O. brachyantha (55)	100
+Rutaceae	Citrus_sinensis	1	drought_or_osmotic	78	0	0.91	-0.0116	0.004	0.355	1.431	none	97
+Salicaceae	Populus_trichocarpa	12	cold,drought_or_osmotic,heat,salt	801	144	138.09	0.0053	0.0137	1.004	0.099	Manihot esculenta, Ricinus communis (70)	105
+Vitaceae	Vitis_vinifera	2	salt	114	3	8.89	-0.0512	0.0176	0.405	0.528	none	117
