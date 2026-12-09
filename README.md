@@ -2,8 +2,8 @@
 
 Code, specification, agent configuration, frozen protocol and results of the study
 
-> Samarina L. *Young lineage-restricted genes in nine angiosperm families are not more often stress-induced than
-> ancient genes of comparable detectability.* Manuscript in preparation for New Phytologist (revised, December 2026).
+> Samarina L. *The association between gene age and abiotic stress induction in angiosperms depends on the choice
+> of reference genes.* Manuscript in preparation for New Phytologist (revised, December 2026).
 
 Author: Lidiia Samarina, Universitat de Barcelona, Barcelona, Spain. ORCID [0000-0002-0500-1198](https://orcid.org/0000-0002-0500-1198).
 
@@ -22,6 +22,9 @@ Post-freeze exploratory analyses (not pre-specified; they do not replace the reg
   difference was −1.48 points (−4.50 to +1.54). Before matching young genes were induced more often than ancient genes
   (+2.96 points frozen, +5.07 corrected); matching shifted the difference by −5.22 (−8.54 to −1.89) and −6.55
   (−11.26 to −1.85) points, negative in all nine families in both designs.
+- `results/revision3/` — decomposition of the shift: it comes from the reference set (−5.92 of −6.55 points) and
+  from control expression (matching without it: −0.37 points), and persists with control expression measured in
+  independent control samples (−7.37 points).
 - `results/revision/` — first-revision analyses (relative scale, random effects, age resolution, attenuation range).
   The relative young deficit reported there did not survive the corrected design.
 
@@ -49,6 +52,7 @@ decision is dated in `CHANGELOG_RU.md`. Setup and operation are described in `RE
 | `results/protocol/` | The protocol as frozen: `frozen_inputs/` (cohort and sample manifests, gene features and age classes, quantification consumer `scripts/quant_one.py`, effect derivation, independent estimator, pre-specified secondary analyses, `protocol.md`), `freeze.json`, sanitized approval record. |
 | `results/release/` | The one-shot confirmation: `receipt.json`, `primary_result.json`, `contrast_estimates.tsv`, `independent_replay.json`. |
 | `results/tasks/<task>/<version>/` | Accepted output of each stage (latest version): 00 literature gate, 00b search protocol, 01 archive catalog, 02 cohorts, 03 gene age, 04 discovery RNA-seq, 05 bias pilot, 05b hypotheses, 06 engineering, 07 audit, 08/08b protocol and freeze audit, 10 synthesis (all registered and sensitivity analyses), 11 figures (source data, scripts, images), 13 reviewer's fresh-container reproducibility replay. |
+| `results/revision3/` | Third revision: decomposition of the matching shift, covariate variants, independent control expression, continuous endpoint, age boundaries, Fig. S2. See its README. |
 | `results/revision2/` | Second revision: restored strata (`design/`, `source_records/`), re-derived DESeq2 effects (`effects/`), comparison before and after matching and stricter age sets (`results/`), Fig. 5 (`figures/`). See its README. |
 | `results/revision/` | Post-freeze exploratory analyses added in revision (R1 relative scale, R2 random effects, R3 age resolution, R4 attenuation range): `exploratory_revision.py` and its outputs in `results/`. |
 | `results/derived/` | Per-run quantification (206 validation runs; 51 discovery runs in 89 folders): `gene_counts.tsv.gz`, salmon metadata, fastp report, layout check, `vdb_validate.txt`, `receipt.json` naming the SRA run and consumer. |
@@ -68,7 +72,7 @@ are public and not redistributed. The manuscript itself is not part of this repo
 3. From counts: `derive_effects.py` / `effects_from_counts.R` in `results/protocol/frozen_inputs/` with the per-run counts.
 4. From raw reads: `results/protocol/frozen_inputs/scripts/quant_one.py` (SRA → fasterq-dump → fastp → salmon).
 5. Figures: `results/tasks/11_figures/v3/figures/`.
-6. Revision analyses: see `results/revision/README.md` and `results/revision2/README.md`.
+6. Revision analyses: see `results/revision/README.md` `results/revision2/README.md` and `results/revision3/README.md`.
 
 ## Use of AI
 
