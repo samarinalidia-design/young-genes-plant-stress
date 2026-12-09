@@ -1,0 +1,1264 @@
+{
+ "evidence_types": {
+  "PASS1_DIAMOND_v1": {
+   "BIT_MIN": 35.0,
+   "YOUNG_MAX_Ma": 70.0,
+   "ANCIENT_MIN_Ma": 430.0,
+   "MIN_AA": 60,
+   "DENSITY": [
+    [
+     70,
+     130,
+     4
+    ],
+    [
+     130,
+     300,
+     2
+    ],
+    [
+     300,
+     1100,
+     3
+    ]
+   ],
+   "diamond": "2.2.9 --sensitive -e 1e-5 -k 1000 --max-hsps 1 --query-cover 30 --subject-cover 30"
+  },
+  "SYNTENY_MCSCANX_MINIPROT_v1": {
+   "method": "MCScanX -b 2 -s 4 -k 40 -m 25 -e 1e-5 on DIAMOND --more-sensitive -e 1e-5 -k 5 -b 1 -c 4 hits of young genes and +-5 gene neighbours vs nearest annotated outgroup (near) and nearest >70 Ma (far); miniprot -N 5 of young protein and reversed decoy within the flanking-anchor window (+-10 kb)",
+   "rule": "strong window hit (ms>=max(60,max decoy), pos>=0.45, qcov>=0.5) or collinear annotated homolog in outgroup older than 70 Ma -> intermediate/ancient; weak (ms 30..thr) -> unresolved; empty window or no block -> unchanged, tagged",
+   "status_counts_by_outgroup": {
+    "Ananas_comosus": {
+     "anchor_annotated_homolog": 78,
+     "empty_window": 4047,
+     "hit_strong_in_window": 1,
+     "hit_weak_in_window": 32,
+     "no_block": 2966
+    },
+    "Arabidopsis_thaliana": {
+     "anchor_annotated_homolog": 666,
+     "empty_window": 3150,
+     "hit_strong_in_window": 5,
+     "hit_weak_in_window": 139,
+     "no_block": 2350
+    },
+    "Beta_vulgaris": {
+     "anchor_annotated_homolog": 3,
+     "empty_window": 114,
+     "no_block": 487
+    },
+    "Brachypodium_distachyon": {
+     "anchor_annotated_homolog": 389,
+     "empty_window": 5073,
+     "hit_strong_in_window": 17,
+     "hit_weak_in_window": 223,
+     "no_block": 857
+    },
+    "Brassica_napus": {
+     "anchor_annotated_homolog": 290,
+     "empty_window": 1252,
+     "hit_strong_in_window": 4,
+     "hit_weak_in_window": 168,
+     "no_block": 255
+    },
+    "Glycine_max": {
+     "anchor_annotated_homolog": 72,
+     "empty_window": 3254,
+     "hit_strong_in_window": 5,
+     "hit_weak_in_window": 23,
+     "no_block": 4457
+    },
+    "Medicago_truncatula": {
+     "anchor_annotated_homolog": 43,
+     "empty_window": 389,
+     "hit_strong_in_window": 1,
+     "hit_weak_in_window": 38,
+     "no_block": 218
+    },
+    "Solanum_lycopersicum": {
+     "anchor_annotated_homolog": 16,
+     "empty_window": 2739,
+     "hit_weak_in_window": 4,
+     "no_block": 2792
+    }
+   },
+   "decoy_strong_in_window_total": 2,
+   "n_pairs_done": 22,
+   "log": "qc/synteny_log.json"
+  }
+ },
+ "tree_note": "consensus node ages (common.py) remain the primary calibration; dated-tree divergences are a sensitivity (see dated_tree and age_audit.revision2.A5)",
+ "tree": [
+  1000,
+  [
+   [
+    200,
+    [
+     "Chlamydomonas_reinhardtii",
+     "Volvox_carteri"
+    ]
+   ],
+   [
+    900,
+    [
+     "Klebsormidium_nitens",
+     [
+      750,
+      [
+       "Chara_braunii",
+       [
+        500,
+        [
+         "Marchantia_polymorpha",
+         [
+          480,
+          [
+           "Physcomitrium_patens",
+           [
+            430,
+            [
+             "Selaginella_moellendorffii",
+             [
+              380,
+              [
+               [
+                300,
+                [
+                 "Azolla_filiculoides",
+                 "Ceratopteris_richardii"
+                ]
+               ],
+               [
+                200,
+                [
+                 "Amborella_trichopoda",
+                 [
+                  190,
+                  [
+                   "Nymphaea_colorata",
+                   [
+                    175,
+                    [
+                     "Liriodendron_chinense",
+                     [
+                      150,
+                      [
+                       [
+                        130,
+                        [
+                         "Acorus_tatarinowii",
+                         [
+                          115,
+                          [
+                           [
+                            110,
+                            [
+                             "Spirodela_polyrhiza",
+                             "Zostera_marina"
+                            ]
+                           ],
+                           [
+                            112,
+                            [
+                             "Asparagus_officinalis",
+                             [
+                              110,
+                              [
+                               [
+                                70,
+                                [
+                                 "Elaeis_guineensis",
+                                 "Phoenix_dactylifera"
+                                ]
+                               ],
+                               [
+                                105,
+                                [
+                                 "Musa_acuminata",
+                                 [
+                                  100,
+                                  [
+                                   "Ananas_comosus",
+                                   [
+                                    55,
+                                    [
+                                     [
+                                      50,
+                                      [
+                                       "Brachypodium_distachyon",
+                                       [
+                                        8,
+                                        [
+                                         "Oryza_sativa",
+                                         "Oryza_brachyantha"
+                                        ]
+                                       ]
+                                      ]
+                                     ],
+                                     [
+                                      25,
+                                      [
+                                       "Setaria_italica",
+                                       [
+                                        12,
+                                        [
+                                         "Zea_mays",
+                                         "Sorghum_bicolor"
+                                        ]
+                                       ]
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ]
+                                ]
+                               ]
+                              ]
+                             ]
+                            ]
+                           ]
+                          ]
+                         ]
+                        ]
+                       ],
+                       [
+                        125,
+                        [
+                         "Aquilegia_coerulea",
+                         [
+                          123,
+                          [
+                           "Nelumbo_nucifera",
+                           [
+                            120,
+                            [
+                             [
+                              117,
+                              [
+                               "Vitis_vinifera",
+                               [
+                                108,
+                                [
+                                 [
+                                  105,
+                                  [
+                                   [
+                                    70,
+                                    [
+                                     "Populus_trichocarpa",
+                                     [
+                                      55,
+                                      [
+                                       "Ricinus_communis",
+                                       "Manihot_esculenta"
+                                      ]
+                                     ]
+                                    ]
+                                   ],
+                                   [
+                                    100,
+                                    [
+                                     [
+                                      54,
+                                      [
+                                       [
+                                        40,
+                                        [
+                                         "Medicago_truncatula",
+                                         "Lotus_japonicus"
+                                        ]
+                                       ],
+                                       [
+                                        19,
+                                        [
+                                         "Glycine_max",
+                                         [
+                                          8,
+                                          [
+                                           "Phaseolus_vulgaris",
+                                           "Vigna_unguiculata"
+                                          ]
+                                         ]
+                                        ]
+                                       ]
+                                      ]
+                                     ],
+                                     [
+                                      93,
+                                      [
+                                       [
+                                        70,
+                                        [
+                                         "Fragaria_vesca",
+                                         [
+                                          50,
+                                          [
+                                           "Prunus_persica",
+                                           "Malus_domestica"
+                                          ]
+                                         ]
+                                        ]
+                                       ],
+                                       [
+                                        10,
+                                        [
+                                         "Cucumis_sativus",
+                                         "Cucumis_melo"
+                                        ]
+                                       ]
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ],
+                                 [
+                                  105,
+                                  [
+                                   "Eucalyptus_grandis",
+                                   [
+                                    100,
+                                    [
+                                     [
+                                      70,
+                                      [
+                                       "Carica_papaya",
+                                       [
+                                        24,
+                                        [
+                                         [
+                                          0.1,
+                                          [
+                                           "Brassica_napus",
+                                           "Brassica_rapa"
+                                          ]
+                                         ],
+                                         [
+                                          9,
+                                          [
+                                           "Capsella_rubella",
+                                           [
+                                            6,
+                                            [
+                                             "Arabidopsis_thaliana",
+                                             "Arabidopsis_lyrata"
+                                            ]
+                                           ]
+                                          ]
+                                         ]
+                                        ]
+                                       ]
+                                      ]
+                                     ],
+                                     [
+                                      97,
+                                      [
+                                       [
+                                        60,
+                                        [
+                                         "Gossypium_raimondii",
+                                         "Theobroma_cacao"
+                                        ]
+                                       ],
+                                       "Citrus_sinensis"
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ]
+                                ]
+                               ]
+                              ]
+                             ],
+                             [
+                              115,
+                              [
+                               [
+                                30,
+                                [
+                                 "Beta_vulgaris",
+                                 [
+                                  15,
+                                  [
+                                   "Spinacia_oleracea",
+                                   "Chenopodium_quinoa"
+                                  ]
+                                 ]
+                                ]
+                               ],
+                               [
+                                110,
+                                [
+                                 [
+                                  90,
+                                  [
+                                   "Actinidia_chinensis",
+                                   [
+                                    75,
+                                    [
+                                     "Camellia_sinensis",
+                                     [
+                                      45,
+                                      [
+                                       "Rhododendron_simsii",
+                                       "Vaccinium_darrowii"
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ],
+                                 [
+                                  100,
+                                  [
+                                   [
+                                    90,
+                                    [
+                                     "Coffea_canephora",
+                                     [
+                                      85,
+                                      [
+                                       [
+                                        60,
+                                        [
+                                         "Sesamum_indicum",
+                                         "Erythranthe_guttata"
+                                        ]
+                                       ],
+                                       [
+                                        70,
+                                        [
+                                         "Ipomoea_nil",
+                                         [
+                                          24,
+                                          [
+                                           "Nicotiana_tabacum",
+                                           [
+                                            19,
+                                            [
+                                             "Capsicum_annuum",
+                                             [
+                                              8,
+                                              [
+                                               "Solanum_lycopersicum",
+                                               "Solanum_tuberosum"
+                                              ]
+                                             ]
+                                            ]
+                                           ]
+                                          ]
+                                         ]
+                                        ]
+                                       ]
+                                      ]
+                                     ]
+                                    ]
+                                   ],
+                                   [
+                                    90,
+                                    [
+                                     "Daucus_carota",
+                                     [
+                                      35,
+                                      [
+                                       "Lactuca_sativa",
+                                       "Helianthus_annuus"
+                                      ]
+                                     ]
+                                    ]
+                                   ]
+                                  ]
+                                 ]
+                                ]
+                               ]
+                              ]
+                             ]
+                            ]
+                           ]
+                          ]
+                         ]
+                        ]
+                       ]
+                      ]
+                     ]
+                    ]
+                   ]
+                  ]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  ]
+ ],
+ "panel": {
+  "Acorus_tatarinowii": {
+   "species": "Acorus tatarinowii",
+   "accession": "GCA_051622315.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Actinidia_chinensis": {
+   "species": "Actinidia chinensis",
+   "accession": "GCA_051903715.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Amborella_trichopoda": {
+   "species": "Amborella trichopoda",
+   "accession": "GCF_054954075.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 51765
+  },
+  "Ananas_comosus": {
+   "species": "Ananas comosus",
+   "accession": "GCF_001540865.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 35775
+  },
+  "Aquilegia_coerulea": {
+   "species": "Aquilegia coerulea",
+   "accession": "GCA_002738505.1",
+   "source": "GenBank",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 41063
+  },
+  "Arabidopsis_lyrata": {
+   "species": "Arabidopsis lyrata",
+   "accession": "GCF_000004255.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 39161
+  },
+  "Arabidopsis_thaliana": {
+   "species": "Arabidopsis thaliana",
+   "accession": "GCF_000001735.4",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 48265
+  },
+  "Asparagus_officinalis": {
+   "species": "Asparagus officinalis",
+   "accession": "GCF_001876935.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 36763
+  },
+  "Azolla_filiculoides": {
+   "species": "Azolla filiculoides",
+   "accession": "GCA_910574055.2",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Beta_vulgaris": {
+   "species": "Beta vulgaris",
+   "accession": "GCF_026745355.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 36388
+  },
+  "Brachypodium_distachyon": {
+   "species": "Brachypodium distachyon",
+   "accession": "GCF_000005505.3",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 37892
+  },
+  "Brassica_napus": {
+   "species": "Brassica napus",
+   "accession": "GCF_020379485.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 120350
+  },
+  "Brassica_rapa": {
+   "species": "Brassica rapa",
+   "accession": "GCF_000309985.3",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 60607
+  },
+  "Camellia_sinensis": {
+   "species": "Camellia sinensis",
+   "accession": "GCF_055761805.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 89613
+  },
+  "Capsella_rubella": {
+   "species": "Capsella rubella",
+   "accession": "GCF_000375325.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 34126
+  },
+  "Capsicum_annuum": {
+   "species": "Capsicum annuum",
+   "accession": "GCF_002878395.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 51555
+  },
+  "Carica_papaya": {
+   "species": "Carica papaya",
+   "accession": "GCF_054855325.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 33226
+  },
+  "Ceratopteris_richardii": {
+   "species": "Ceratopteris richardii",
+   "accession": "GCA_020310875.1",
+   "source": "GenBank",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 75211
+  },
+  "Chara_braunii": {
+   "species": "Chara braunii",
+   "accession": "GCA_003427395.1",
+   "source": "GenBank",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 35665
+  },
+  "Chenopodium_quinoa": {
+   "species": "Chenopodium quinoa",
+   "accession": "GCF_001683475.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 63173
+  },
+  "Chlamydomonas_reinhardtii": {
+   "species": "Chlamydomonas reinhardtii",
+   "accession": "GCF_000002595.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 19527
+  },
+  "Citrus_sinensis": {
+   "species": "Citrus sinensis",
+   "accession": "GCF_022201045.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 40427
+  },
+  "Coffea_canephora": {
+   "species": "Coffea canephora",
+   "accession": "GCA_036785865.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": true
+  },
+  "Cucumis_melo": {
+   "species": "Cucumis melo",
+   "accession": "GCF_025177605.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 35817
+  },
+  "Cucumis_sativus": {
+   "species": "Cucumis sativus",
+   "accession": "GCF_000004075.3",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 30919
+  },
+  "Daucus_carota": {
+   "species": "Daucus carota",
+   "accession": "GCF_001625215.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 49321
+  },
+  "Elaeis_guineensis": {
+   "species": "Elaeis guineensis",
+   "accession": "GCF_000442705.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 48771
+  },
+  "Erythranthe_guttata": {
+   "species": "Erythranthe guttata",
+   "accession": "GCF_056151865.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 35804
+  },
+  "Eucalyptus_grandis": {
+   "species": "Eucalyptus grandis",
+   "accession": "GCF_016545825.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 45101
+  },
+  "Fragaria_vesca": {
+   "species": "Fragaria vesca",
+   "accession": "GCF_000184155.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 23319
+  },
+  "Ginkgo_biloba": {
+   "species": "Ginkgo biloba",
+   "accession": "GCA_024626585.2",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Glycine_max": {
+   "species": "Glycine max",
+   "accession": "GCF_000004515.6",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 74206
+  },
+  "Gossypium_raimondii": {
+   "species": "Gossypium raimondii",
+   "accession": "GCF_000327365.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 59054
+  },
+  "Helianthus_annuus": {
+   "species": "Helianthus annuus",
+   "accession": "GCF_002127325.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 75695
+  },
+  "Ipomoea_nil": {
+   "species": "Ipomoea nil",
+   "accession": "GCF_001879475.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 51054
+  },
+  "Klebsormidium_nitens": {
+   "species": "Klebsormidium nitens",
+   "accession": "GCA_000708835.1",
+   "source": "GenBank",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 16283
+  },
+  "Lactuca_sativa": {
+   "species": "Lactuca sativa",
+   "accession": "GCF_002870075.5",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 49518
+  },
+  "Liriodendron_chinense": {
+   "species": "Liriodendron chinense",
+   "accession": "GCA_984586915.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Lotus_japonicus": {
+   "species": "Lotus japonicus",
+   "accession": "GCF_012489685.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 44420
+  },
+  "Malus_domestica": {
+   "species": "Malus domestica",
+   "accession": "GCF_042453785.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 61242
+  },
+  "Manihot_esculenta": {
+   "species": "Manihot esculenta",
+   "accession": "GCF_001659605.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 49290
+  },
+  "Marchantia_polymorpha": {
+   "species": "Marchantia polymorpha",
+   "accession": "GCA_037833965.1",
+   "source": "GenBank",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 20354
+  },
+  "Medicago_truncatula": {
+   "species": "Medicago truncatula",
+   "accession": "GCF_003473485.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 42687
+  },
+  "Musa_acuminata": {
+   "species": "Musa acuminata",
+   "accession": "GCF_036884655.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 152226
+  },
+  "Nelumbo_nucifera": {
+   "species": "Nelumbo nucifera",
+   "accession": "GCF_055504915.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 46910
+  },
+  "Nicotiana_tabacum": {
+   "species": "Nicotiana tabacum",
+   "accession": "GCF_000715075.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 91379
+  },
+  "Nymphaea_colorata": {
+   "species": "Nymphaea colorata",
+   "accession": "GCF_008831285.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 34619
+  },
+  "Oryza_brachyantha": {
+   "species": "Oryza brachyantha",
+   "accession": "GCF_000231095.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 30090
+  },
+  "Oryza_sativa": {
+   "species": "Oryza sativa",
+   "accession": "GCF_034140825.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 42933
+  },
+  "Ostreococcus_sp_lucimarinus": {
+   "species": "Ostreococcus sp. 'lucimarinus'",
+   "accession": "GCA_964012675.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Phaseolus_vulgaris": {
+   "species": "Phaseolus vulgaris",
+   "accession": "GCF_051622355.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 44996
+  },
+  "Phoenix_dactylifera": {
+   "species": "Phoenix dactylifera",
+   "accession": "GCF_054393675.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 54077
+  },
+  "Physcomitrium_patens": {
+   "species": "Physcomitrium patens",
+   "accession": "GCF_059467195.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 51730
+  },
+  "Picea_abies": {
+   "species": "Picea abies",
+   "accession": "GCA_900067695.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": true
+  },
+  "Picea_glauca": {
+   "species": "Picea glauca",
+   "accession": "GCA_000411955.5",
+   "source": "GenBank",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 6445
+  },
+  "Pinus_taeda": {
+   "species": "Pinus taeda",
+   "accession": "GCA_000404065.3",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Populus_trichocarpa": {
+   "species": "Populus trichocarpa",
+   "accession": "GCF_000002775.5",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 51840
+  },
+  "Prunus_persica": {
+   "species": "Prunus persica",
+   "accession": "GCF_000346465.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 32595
+  },
+  "Rhododendron_simsii": {
+   "species": "Rhododendron simsii",
+   "accession": "GCA_014282245.1",
+   "source": "GenBank",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 32999
+  },
+  "Ricinus_communis": {
+   "species": "Ricinus communis",
+   "accession": "GCF_019578655.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 33187
+  },
+  "Selaginella_moellendorffii": {
+   "species": "Selaginella moellendorffii",
+   "accession": "GCF_000143415.4",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 45247
+  },
+  "Sesamum_indicum": {
+   "species": "Sesamum indicum",
+   "accession": "GCF_026168435.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 38873
+  },
+  "Setaria_italica": {
+   "species": "Setaria italica",
+   "accession": "GCF_000263155.2",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 35844
+  },
+  "Solanum_lycopersicum": {
+   "species": "Solanum lycopersicum",
+   "accession": "GCF_036512215.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 44391
+  },
+  "Solanum_tuberosum": {
+   "species": "Solanum tuberosum",
+   "accession": "GCF_000226075.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 37967
+  },
+  "Sorghum_bicolor": {
+   "species": "Sorghum bicolor",
+   "accession": "GCF_000003195.3",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 39248
+  },
+  "Spinacia_oleracea": {
+   "species": "Spinacia oleracea",
+   "accession": "GCF_020520425.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 40779
+  },
+  "Spirodela_polyrhiza": {
+   "species": "Spirodela polyrhiza",
+   "accession": "GCA_060665495.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  },
+  "Theobroma_cacao": {
+   "species": "Theobroma cacao",
+   "accession": "GCF_053813885.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 31421
+  },
+  "Vaccinium_darrowii": {
+   "species": "Vaccinium darrowii",
+   "accession": "GCA_020921065.1",
+   "source": "GenBank",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 34806
+  },
+  "Vigna_unguiculata": {
+   "species": "Vigna unguiculata",
+   "accession": "GCF_037176805.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": false,
+   "rna": false,
+   "n_proteins": 41824
+  },
+  "Vitis_vinifera": {
+   "species": "Vitis vinifera",
+   "accession": "GCF_030704535.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 40633
+  },
+  "Volvox_carteri": {
+   "species": "Volvox carteri",
+   "accession": "GCF_000143455.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": false,
+   "gff": true,
+   "rna": false,
+   "n_proteins": 14333
+  },
+  "Zea_mays": {
+   "species": "Zea mays",
+   "accession": "GCF_902167145.1",
+   "source": "RefSeq",
+   "protein": true,
+   "cds": true,
+   "gff": true,
+   "rna": true,
+   "n_proteins": 57345
+  },
+  "Zostera_marina": {
+   "species": "Zostera marina",
+   "accession": "GCA_059996175.1",
+   "source": "GenBank",
+   "protein": false,
+   "cds": false,
+   "gff": false,
+   "rna": false
+  }
+ },
+ "age_classes": {
+  "young": "A<=70.0 Ma",
+  "intermediate": "70.0<A<430.0",
+  "ancient": "A>=430.0",
+  "unresolved": "see age_audit.json"
+ },
+ "dated_tree": {
+  "status": "no_tree_available",
+  "candidates": [
+   {
+    "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/README.md",
+    "sha256": "617f52bb32914674d9c4048ed15dfbbd98e069982deeec643d6bec401f383c24",
+    "bytes": 1563
+   }
+  ],
+  "error": "RuntimeError: no .tre object in dataset manifest"
+ }
+}

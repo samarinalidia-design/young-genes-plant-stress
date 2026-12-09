@@ -1,0 +1,36 @@
+{
+ "unit": "ERR1864466",
+ "species": "Populus_trichocarpa",
+ "id_type": "bracket_gene",
+ "files": 1,
+ "sra_xml_layout": "PAIRED",
+ "vdb_dump_layout": "PAIRED",
+ "vdb_dump_bio_reads_per_spot": {
+  "2": 1000
+ },
+ "vdb_dump_head": " READ_LEN: 101, 101\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_BIOLOGICAL\n\n READ_LEN: 101, 101\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_BIOLOGICAL\n\n READ_LEN: 101, 101\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_BIOLOGICAL\n\n READ_LEN: 101, 101\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_BIOLOGICAL\n\n READ_LEN: 101, 101\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TY",
+ "layout_source": "vdb_dump",
+ "layout_disagreement": false,
+ "fastp_args": [
+  "--stdin",
+  "-o",
+  "/work/.scratch/ERR1864466_t1.fq.gz",
+  "-j",
+  "/work/quant/ERR1864466/fastp.json",
+  "-h",
+  "/work/.scratch/ERR1864466_fastp.html",
+  "-z",
+  "1",
+  "-w",
+  "4",
+  "--interleaved_in",
+  "-O",
+  "/work/.scratch/ERR1864466_t2.fq.gz",
+  "--detect_adapter_for_pe",
+  "--adapter_sequence",
+  "AGATCGGAAGAGCACACGTCTGAACTCCAGTCA",
+  "--adapter_sequence_r2",
+  "AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT"
+ ],
+ "paired": true
+}

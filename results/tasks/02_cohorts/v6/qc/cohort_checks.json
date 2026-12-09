@@ -1,0 +1,18 @@
+{
+ "clusters_in_manifest": 29,
+ "runs": 326,
+ "dup_runs": 0,
+ "study_multi_cohort": 0,
+ "cluster_multi_cohort": 0,
+ "control_group_multi_cohort": 0,
+ "accession_multi_cohort": 0,
+ "min_units_treated_arm": 3,
+ "min_units_control_group": 3,
+ "treated_arms_without_control": 0,
+ "cohort_row_counts": {
+  "validation": 206,
+  "discovery": 63,
+  "reserve": 57
+ },
+ "selection_used_outcomes": false
+}

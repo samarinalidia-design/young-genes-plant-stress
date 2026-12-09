@@ -1,0 +1,183 @@
+{
+  "status": "LOCKED",
+  "data_kind": "real",
+  "features": "features.tsv",
+  "effects": "effects.tsv",
+  "derive_effects_after_freeze": true,
+  "files": [
+    "age_tree.py",
+    "cohort_manifest.tsv",
+    "derivation_job.json",
+    "derive_effects.py",
+    "effects_from_counts.R",
+    "execution_receipts.json",
+    "features.tsv",
+    "independent_primary.py",
+    "index_plan.json",
+    "layout_table.tsv",
+    "prespecified_secondary.py",
+    "protocol.md",
+    "qc/metadata_check.json",
+    "rehearsal.json",
+    "report.json",
+    "sample_manifest.tsv",
+    "scripts/build_layout.py",
+    "scripts/build_sra_downloads.py",
+    "scripts/plan_zea.py",
+    "scripts/quant_one.py",
+    "validation_downloads.json"
+  ],
+  "young_definition": "Lineage-restricted candidate: no homolog (DIAMOND sensitive, 3-iteration MMseqs profile, miniprot search of unannotated outgroup genomes with reversed-protein decoys) beyond a node of age <=70 Ma, equal-density rule of 03_age; ancient = homolog detected at a node >=430 Ma; intermediate/unresolved excluded (include_primary=0). Gene units. Not de novo, not unannotated, not adaptive.",
+  "age_reference_panel": "03_age/features.tsv sha256 33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019; panel genomes/proteomes pinned in 03_age/age_evidence.json sha256 6bf6203ec5019f9a552b076b5cb02b112bc23fd8d5e68468287725339d9a42d8 (15 annotated species, outgroup genomes by taxonomy)",
+  "expected_contrasts": [
+    {
+      "species": "Glycine_max",
+      "contrast_id": "CL_3aa061eb42_drought_or_osmotic"
+    },
+    {
+      "species": "Helianthus_annuus",
+      "contrast_id": "CL_33e491b863_salt"
+    },
+    {
+      "species": "Helianthus_annuus",
+      "contrast_id": "CL_cea0e35d5a_salt"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_8d5842c3ad_cold"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_8d5842c3ad_drought_or_osmotic"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_8d5842c3ad_heat"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_8d5842c3ad_salt"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2b042c13b4_cold"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2b042c13b4_drought_or_osmotic"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2b042c13b4_heat"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2b042c13b4_salt"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2c4aa9aebe_cold"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2c4aa9aebe_drought_or_osmotic"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2c4aa9aebe_heat"
+    },
+    {
+      "species": "Populus_trichocarpa",
+      "contrast_id": "CL_2c4aa9aebe_salt"
+    },
+    {
+      "species": "Beta_vulgaris",
+      "contrast_id": "CL_4fc7121b4d_salt"
+    },
+    {
+      "species": "Vitis_vinifera",
+      "contrast_id": "CL_5047c8d0db_salt"
+    },
+    {
+      "species": "Vitis_vinifera",
+      "contrast_id": "CL_383be3cb5c_salt"
+    },
+    {
+      "species": "Citrus_sinensis",
+      "contrast_id": "CL_439dd21035_drought_or_osmotic"
+    },
+    {
+      "species": "Brassica_napus",
+      "contrast_id": "CL_2da8c3186a_salt"
+    },
+    {
+      "species": "Malus_domestica",
+      "contrast_id": "CL_6ea5343c8e_cold"
+    },
+    {
+      "species": "Malus_domestica",
+      "contrast_id": "CL_98ab65947d_cold"
+    },
+    {
+      "species": "Musa_acuminata",
+      "contrast_id": "CL_40e47389ea_salt"
+    },
+    {
+      "species": "Zea_mays",
+      "contrast_id": "CL_2b20745e10_drought_or_osmotic"
+    }
+  ],
+  "induction_log2fc": 1.0,
+  "fdr": 0.05,
+  "continuous_effect_clip": 10.0,
+  "minimum_matched_young": 50,
+  "minimum_young_coverage": 0.75,
+  "maximum_smd": 0.15,
+  "minimum_taxonomic_families": 6,
+  "bootstrap_replicates": 5000,
+  "alpha": 0.05,
+  "seed": 20261128,
+  "minimum_relevant_risk_difference": 0.05,
+  "matching_cuts": {
+    "control": [
+      0,
+      0.3,
+      0.8,
+      1.3,
+      1.8,
+      2.3,
+      2.8,
+      3.5,
+      12
+    ],
+    "length": [
+      0,
+      2.3,
+      2.5,
+      2.7,
+      2.9,
+      3.1,
+      3.35,
+      3.6,
+      8
+    ],
+    "gc": [
+      0,
+      0.35,
+      0.42,
+      0.5,
+      0.58,
+      0.65,
+      1
+    ],
+    "mappability": [
+      0,
+      0.7,
+      0.9,
+      0.98,
+      1
+    ]
+  },
+  "notes": "All numbers from 05_bias_pilot/analysis_choices.json revision 4 (covariate-only choices on discovery; margin from discovery-only simulations); no validation data used. 'effects' is written by the derivation after the freeze. replay_tolerance 1e-6 as declared in 06_engineer (DESeq2/float noise vs 04 table is <=4.5e-7). Amendment 2026-12-06 (owner decision, metadata only): Zea_mays added to the index plan (same RefSeq CDS annotation that defines its features universe) and the single Zea contrast CL_2b20745e10_drought_or_osmotic added to expected_contrasts by the registered unannotated-control-time rule (single control group serves all treated samples of the stress in the cluster); no criterion changed; no validation expression accessed.",
+  "replay_tolerance": 1e-06
+}

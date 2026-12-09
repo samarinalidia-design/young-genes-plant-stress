@@ -1,0 +1,25 @@
+{
+  "status": "APPROVE",
+  "contract_checks": [
+    {
+      "field": "minimum_relevant_risk_difference",
+      "registered": 0.0,
+      "justified_in": "05_bias_pilot/analysis_choices.json",
+      "agrees": true
+    }
+  ],
+  "validation_manifest": {
+    "studies": 0,
+    "contrasts": 0,
+    "plant_families": 0,
+    "matches_cohort_manifest": true
+  },
+  "rehearsal": {
+    "read": true,
+    "concerns": []
+  },
+  "residual_risks": [
+    "what a referee could still object to"
+  ],
+  "note": "Use status REVISE together with revision_requests when anything must change."
+}

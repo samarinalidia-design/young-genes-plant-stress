@@ -1,0 +1,82 @@
+{
+ "status": "REGISTERED_PRE_VALIDATION",
+ "revision": "v2 (owner decision 2026-12-06, A1)",
+ "basis": "S03 (H1-H4, permitted conclusions), S09 (alternative explanations), 05_bias_pilot/analysis_choices.json rev 2, ygstress/analysis.py decision_from_interval. No validation expression used. No registered criterion is changed by this text.",
+ "disclosure": [
+  "Discovery risk-difference values existed before the revision-2 gate choices (coverage/SMD gates, C_fine cuts, margin) of 05_bias_pilot were fixed. The gate choices were made on covariate overlap, but they are not strictly outcome-blind with respect to discovery. Only validation is untouched. The discovery estimate is therefore not an independent test; the confirmatory test is the validation run.",
+  "The registered minimum is 6 taxonomic families (restored). The discovery covariate recheck yields 5 families passing the gates (Malus fails SMD 0.29). Any shortfall is reported as limited overlap support and, per the estimator, can yield not_estimable; no gate is relaxed."
+ ],
+ "primary_question": {
+  "id": "H1",
+  "text": "Among eligible primary genes, is the probability of observed induction (log2fc >= 1, padj <= 0.05) different for young (lineage-restricted candidate, no confident homolog beyond 70 Ma) genes than for ancient (>=430 Ma) genes matched on log10(1+control_mean), log10(CDS length), GC and mappability (C_fine cuts)?",
+  "estimand": "Induction risk difference standardized to matched young genes; contrasts -> experiment cluster -> species -> plant family; estimate = mean of family means, Student t interval; margin 0.05; gates: matched young genes >= 50, coverage >= 0.75, SMD <= 0.15, minimum 6 families.",
+  "reading": "Only decision.category of primary_result.json (see decision_rules.md). Not P(young | induced), not a share of responsive families."
+ },
+ "global_notes": [
+  "Simulated observed-scale RD is attenuated ~0.44x (05_bias_pilot). A true RD of 0.05 gives an estimate ~0.02, so positive_and_relevant is unreachable for true RD <= ~0.11 (0.05/0.44).",
+  "Equivalence reading (A1): an observed interval inside (-0.05, 0.05) is equivalence on the observed scale only. Given the ~0.44x attenuation, a true RD up to about 0.11 remains compatible with it. Do not state that true differences are below 0.05.",
+  "Power to exclude zero at true RD 0.05 is 0.71 (G=6; 0.61 at G=5); a null interval is usually wide.",
+  "Declarations: no cross-species orthogroup variant is computed in the primary or the E1-E6 interventions (family-level contrasts in E3 use the registered descriptive denominators only). Mappability is GenMap on canonical CDS, not genome-wide, so multimapping from UTRs/paralogs outside CDS is not captured (bears on E4).",
+  "Explanations are not mutually exclusive. Each is tested by an intervention on the analysis; variants are descriptive (no p-value selection, no replacement of the primary).",
+  "Young means lineage-restricted candidate only. It is not de novo, not unannotated, not stress-specific and not adaptive. Adaptive fitness needs separate existing mutant/overexpression/phenotype evidence (H4); RNA-seq induction cannot supply it."
+ ],
+ "explanations": [
+  {
+   "id": "E1",
+   "name": "Gene-age error (homology-detection limits)",
+   "claim": "Any young-vs-ancient difference arises because 'young' contains older genes whose homologs were missed (fast-evolving, short, poorly modelled), because outgroup density differs between lineages, or because the 70 / 430 Ma cut-offs and node ages are approximate.",
+   "intervention": "(a) Keep 'young' only where the revised S06 audit (profile search, miniprot to outgroup genomes, MCScanX synteny against the nearest annotated outgroup, species-tree reconciliation flagging patterns needing many losses) finds no older homolog; synteny-contradicted young genes become intermediate/unresolved. (b) Equal-density rule fixed before expression: young calls compared at matched outgroup density (eudicot outgroups subsampled to grass density in the 70-130 Ma bin) or density-limited young set to unresolved; n_Y reported per focal species. (c) Node ages from the cited published dated tree; shift the 70 Ma cut-off over the node-age uncertainty (and 50/100 Ma; ancient 430 -> 450). (d) Controlled age-class error injection (S09).",
+   "predictions_if_true": "RD moves toward 0 (or changes sign) monotonically as audit stringency rises; the strict/equal-density young set has RD closer to 0 than the full set; injected misclassification reproduces the shift.",
+   "negative_outcome": "RD of the strict equal-density set is within noise of the full set (|diff| < 0.02, intervals overlapping) and invariant over the node-age range: age error is not the main driver here. Audits are incomplete (no gene trees; empty synteny window does not show de novo origin), so E1 cannot be rejected beyond the audits done."
+  },
+  {
+   "id": "E2",
+   "name": "Expression detectability / power artifact",
+   "claim": "Differences in observed induction reflect lower expression, counts and higher dispersion of young genes (lower power to call DEGs), not different induction probability.",
+   "intervention": "(a) Tighter control-expression matching and a minimum control_mean (log10(1+control_mean) >= 1.3). (b) Compare lfc_se of matched young and ancient genes. (c) Downsample ancient counts to young depth; synthetic known-null / known-effect counts (S09). (d) Report the 0.44x attenuation and power per family.",
+   "predictions_if_true": "Loosely matched RD is negative and moves to ~0 with tight matching and downsampling; matched lfc_se of young > ancient; the effect vanishes at high expression.",
+   "negative_outcome": "RD unchanged by tight restriction and downsampling and lfc_se balanced after matching: detectability does not explain it. If balance fails (SMD > gate) the contrast is excluded and stated."
+  },
+  {
+   "id": "E3",
+   "name": "Denominator / family-size error",
+   "claim": "Apparent enrichment of young among responsive genes or families (P(young | induced), share of responsive orthogroups) arises because young genes/families are numerous or the denominator was only responsive units; it says nothing about P(induced | young).",
+   "intervention": "(a) Compute P(young | induced) and P(induced | young) with full-universe denominators (05_bias_pilot legacy_denominators.tsv). (b) Gene-level versus family-level responsiveness within the existing annotations (descriptive; no new cross-species orthogroups), family size as covariate. (c) Amplitude (median |log2fc| among DEGs) and breadth reported separately from frequency.",
+   "predictions_if_true": "A large young share among induced genes coexists with gene-level RD ~0 or negative; family responsiveness grows with family size irrespective of age.",
+   "negative_outcome": "Gene-level matched RD non-zero and family-size-matched contrast has the same direction: denominator choice alone does not explain it. Rare strong versus frequent moderate induction is a separate statement."
+  },
+  {
+   "id": "E4",
+   "name": "Technical gene-model artifact",
+   "claim": "Young-gene calls are inflated or distorted by spurious, fragmented, transposon-derived or multimapping models, short ORFs and non-coding models, which affect both age class and measured expression.",
+   "intervention": "(a) Exclude proteins < 80 aa and non-coding rows (include_primary=0), transposon-like/low-mappability genes. (b) Genes with independent support (control expression, annotation evidence). (c) Gene-model quality audit from 03_age. (d) Mappability (GenMap on canonical CDS only) and multimapping reads.",
+   "predictions_if_true": "RD moves toward 0 or stabilizes in the high-quality subset; the excess is concentrated in short, low-mappability, unsupported models.",
+   "negative_outcome": "The well-supported subset has the same RD as the full young set and quality covariates are balanced after matching. CDS-only mappability limits this conclusion."
+  },
+  {
+   "id": "E5",
+   "name": "Residual biological age-by-context association",
+   "claim": "After matching and the above controls, young genes have a different induction probability, possibly dependent on stress, tissue, duration, lineage or gene origin (H3).",
+   "intervention": "Primary interval on the registered set; leave-one-species/family/study-out (S10); stress types separately (pre-listed, descriptive); species-weighted mean; PGLS with the cited dated tree / family-clustered sensitivity (S14); unregistered subgroups exploratory.",
+   "predictions_if_true": "Same-sign RD across families that survives strict equal-density age, tight expression matching, quality filters and leave-one-out, and does not follow the age-error, detectability or quality gradients.",
+   "negative_outcome": "RD collapses toward 0 under E1, E2 or E4, or one family/study drives it, or signs differ between families: no evidence for a residual association. Even if present, it concerns observed induction, not function or adaptation."
+  },
+  {
+   "id": "E6",
+   "name": "Estimator support and attenuation",
+   "claim": "The estimate describes only the matched support (coverage >= 0.75) and observed RD is attenuated; a null interval partly reflects limited support, few families (t on G-1 df) and attenuation rather than absence of a biological difference.",
+   "intervention": "Report coverage, SMD, number of families, and the attenuation-adjusted reading from simulation (no new estimator); sensitivity to coverage 0.80, SMD 0.10/0.25, margin 0.03, log2fc 0.585/2, fdr 0.01, coarse cuts.",
+   "predictions_if_true": "Interval width and RD depend materially on gates; unsupported young genes differ in covariates and induction fraction; the width is dominated by the t quantile.",
+   "negative_outcome": "Intervals stable across variants and unsupported young genes few: support and attenuation do not change the reading."
+  }
+ ],
+ "mixture_rule": "A mixture is declared when interventions on two or more of E1-E4 each shift the RD by >= 0.02 toward 0 (or strict and full intervals do not overlap) but a non-zero same-sign RD remains in the strictest set; shares are not a causal decomposition because corrections are order-dependent (S03 H2). Order of steps is recorded.",
+ "evidence_types": {
+  "residual_biological_association": "Same-sign non-zero primary interval persisting in the strictest audited set (E1, E2, E4) and leave-one-family-out; claim limited to observed induction.",
+  "power_artifact": "RD negative/unstable and moving to ~0 with expression matching and downsampling; lfc_se imbalance; or interval too wide with power < ~0.7.",
+  "age_error": "RD depends on audit stringency, outgroup density and node-age cut-offs; injected misclassification reproduces it.",
+  "denominator_error": "High legacy P(young | induced) while gene-level P(induced | young) - P(induced | ancient) ~0; family-size-matched contrast removes family-level differences.",
+  "mixture": "See mixture_rule."
+ },
+ "adaptation_boundary": "H4 only: independent existing mutant/CRISPR/overexpression/phenotype data for a pre-selected set. None registered; no claim about the fraction of adaptive young genes."
+}

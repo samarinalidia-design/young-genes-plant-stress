@@ -1,0 +1,8 @@
+2026-12-07T19:26:50 vdb-validate.3.4.1 info: Database 'ERR1864461.sra' metadata: md5 ok
+2026-12-07T19:26:50 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-07T19:26:50 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-07T19:26:53 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-12-07T19:26:53 vdb-validate.3.4.1 info: Column 'RD_FILTER': md5 ok
+2026-12-07T19:26:54 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-07T19:26:54 vdb-validate.3.4.1 info: Database '/work/.scratch/ERR1864461.sra' contains only unaligned reads
+2026-12-07T19:26:54 vdb-validate.3.4.1 info: Database 'ERR1864461.sra' is consistent

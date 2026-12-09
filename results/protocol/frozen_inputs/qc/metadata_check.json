@@ -1,0 +1,74 @@
+{
+ "zea_fasta": "/datasets/reference/objects/742abafa71304d67002aa748a7266688963c2bccbacc636dfc60bdac8fd239e3.gz",
+ "zea_id_rules_tried": {
+  "transcript_strip_version": {
+   "coverage": 0.0,
+   "precision": 0.0,
+   "n_ids": 57345
+  },
+  "bracket_gene": {
+   "coverage": 0.6807936158723175,
+   "precision": 0.9932594105631748,
+   "n_ids": 34270
+  },
+  "locus_tag": {
+   "coverage": 0.005480109602192044,
+   "precision": 1.0,
+   "n_ids": 274
+  }
+ },
+ "zea_plan": {
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/145/GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0/GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.6807936158723175,
+  "precision": 0.9932594105631748,
+  "score": 0.6807936158723175
+ },
+ "download_species": [
+  "Beta_vulgaris",
+  "Brassica_napus",
+  "Citrus_sinensis",
+  "Glycine_max",
+  "Helianthus_annuus",
+  "Malus_domestica",
+  "Musa_acuminata",
+  "Populus_trichocarpa",
+  "Vitis_vinifera",
+  "Zea_mays"
+ ],
+ "species_without_index_plan": [],
+ "validation_clusters": 15,
+ "unresolved_strata": [],
+ "metadata_contrasts": 24,
+ "expected_contrasts": 24,
+ "expected_minus_metadata": [],
+ "metadata_minus_expected": [],
+ "families": [
+  "Amaranthaceae",
+  "Asteraceae",
+  "Brassicaceae",
+  "Fabaceae",
+  "Musaceae",
+  "Poaceae",
+  "Rosaceae",
+  "Rutaceae",
+  "Salicaceae",
+  "Vitaceae"
+ ],
+ "n_families": 10,
+ "rules": {
+  "single_time": 23,
+  "pooled_unannotated_control_time": 1
+ },
+ "zea_contrasts": [
+  {
+   "species": "Zea_mays",
+   "contrast_id": "CL_2b20745e10_drought_or_osmotic",
+   "family": "Poaceae",
+   "stress": "drought_or_osmotic",
+   "n_control": 3,
+   "n_treated": 6,
+   "rule": "pooled_unannotated_control_time"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "rehearsal_file": "/inputs/08_protocol/rehearsal.json",
+  "rehearsal_utc": "2026-12-06T20:25:50.901462+00:00",
+  "derivation_status": "ok",
+  "contrast_blocks": 7,
+  "reference_estimate": -0.03600040118749552,
+  "independent_abs_diff": 1.3877787807814457e-17,
+  "tolerance": 1e-06,
+  "rehearsal_passed": true,
+  "consumer_reviewed": {
+    "file": "/inputs/08_protocol/scripts/quant_one.py",
+    "frozen_sha256": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+    "offline_vdb_dump_layout": true,
+    "network_probe_removed": true,
+    "explicit_adapters_se_pe": true,
+    "layout_table_frozen_in_code_files": true,
+    "layout_table_in_contract_files": false,
+    "auditor_consumer_test": "qc/se_test2.json: byte-identical frozen consumer run by the auditor on discovery SRR18095201 and SRR18095200 (SRP360883, Sorghum; test-only index plan adding Sorghum NCBI CDS). Both processed: vdb-validate consistent; vdb-dump PAIRED (1000/1000 spots with 2 biological reads) = SRA XML PAIRED, no disagreement; fastp interleaved PE with explicit TruSeq adapters (48.5M->48.0M and 57.6M->56.9M reads); salmon mapping 80.4% and 79.5%; 28125 genes each; rerun reproducibility log1p Pearson 1.0 with identical sums. Comparison with the earlier-consumer quantifications failed (column 'num_reads' absent in old format), so no cross-consumer concordance for these runs; 08 reports 0.946 on SRR39029384.",
+    "single_end_or_disagreement_branch_tested": false,
+    "single_end_branch_code_reviewed": "lines 144-160: SE adds only --adapter_sequence (TruSeq R1), no --interleaved_in; vdb-dump wins on disagreement; XML only when vdb-dump empty. Logic correct on reading; untested on real data. All 206 validation units are XML PAIRED; a failure would surface as consumer_failed, not as a silent bias.",
+    "protocol_md_test_statement_accurate": false,
+    "premise_correction": "The auditor's earlier premise that SRR18095200/201 were processed single-end by the earlier consumer was wrong: earlier layout.json records paired=true (layout_source reads)."
+  },
+  "verdict": "rehearsal passed; consumer paired path verified on 3 discovery runs; protocol.md test sentence false for SRR18095202 -> recorded as erratum E1 in freeze_audit.json"
+}

@@ -1,0 +1,754 @@
+{
+ "rule": {
+  "hash": "sha256('cohort-v1|'+min SRA study accession of the entity)",
+  "entity": "union of studies sharing BioProject, GEO series or BioSample",
+  "assignment": "per family, entities sorted by hash cycle D,V,D,V,R; single-entity family D/V by hash of family; byte caps in hash order",
+  "caps_bytes": {
+   "discovery": 250000000000.0,
+   "validation": 500000000000.0
+  },
+  "min_units_per_group": 3,
+  "min_spots": 1000000,
+  "outcome_data_used": false
+ },
+ "funnel": {
+  "catalog_sra_runs": 16351,
+  "panel_species_runs": 16351,
+  "rnaseq_transcriptomic_runs": 16232
+ },
+ "strict_eligible": {
+  "contrasts": 99,
+  "entities": 49,
+  "families": 13,
+  "species": 18,
+  "by_stress_class": {
+   "cold": {
+    "families": 3,
+    "species": 3,
+    "contrasts": 7
+   },
+   "drought_or_osmotic": {
+    "families": 9,
+    "species": 14,
+    "contrasts": 38
+   },
+   "heat": {
+    "families": 4,
+    "species": 5,
+    "contrasts": 13
+   },
+   "nutrient_deficiency": {
+    "families": 1,
+    "species": 1,
+    "contrasts": 1
+   },
+   "salt": {
+    "families": 9,
+    "species": 14,
+    "contrasts": 40
+   }
+  },
+  "nutrient_subtypes": {
+   "N": {
+    "families": 1,
+    "species": 1,
+    "contrasts": 1
+   }
+  },
+  "time_unmatched_contrasts": 8
+ },
+ "lenient_eligible_if_repaired": {
+  "contrasts": 183,
+  "families": 16,
+  "by_stress_class": {
+   "cold": {
+    "families": 7,
+    "species": 8,
+    "contrasts": 18
+   },
+   "drought_or_osmotic": {
+    "families": 13,
+    "species": 20,
+    "contrasts": 82
+   },
+   "heat": {
+    "families": 6,
+    "species": 7,
+    "contrasts": 20
+   },
+   "nutrient_deficiency": {
+    "families": 2,
+    "species": 3,
+    "contrasts": 3
+   },
+   "salt": {
+    "families": 11,
+    "species": 17,
+    "contrasts": 60
+   }
+  }
+ },
+ "cohorts": {
+  "discovery": {
+   "entities": 9,
+   "bytes": 174323407384.0,
+   "families": [
+    "Amaranthaceae",
+    "Brassicaceae",
+    "Fabaceae",
+    "Pinaceae",
+    "Poaceae",
+    "Rosaceae",
+    "Rubiaceae",
+    "Solanaceae"
+   ],
+   "stress": {
+    "cold": {
+     "families": 1,
+     "species": 1,
+     "contrasts": 1
+    },
+    "drought_or_osmotic": {
+     "families": 4,
+     "species": 5,
+     "contrasts": 6
+    },
+    "heat": {
+     "families": 1,
+     "species": 1,
+     "contrasts": 1
+    },
+    "salt": {
+     "families": 2,
+     "species": 2,
+     "contrasts": 2
+    }
+   }
+  },
+  "validation": {
+   "entities": 10,
+   "bytes": 495796243544.0,
+   "families": [
+    "Amaranthaceae",
+    "Asteraceae",
+    "Brassicaceae",
+    "Fabaceae",
+    "Musaceae",
+    "Poaceae",
+    "Rosaceae",
+    "Rutaceae",
+    "Salicaceae",
+    "Vitaceae"
+   ],
+   "stress": {
+    "cold": {
+     "families": 2,
+     "species": 2,
+     "contrasts": 5
+    },
+    "drought_or_osmotic": {
+     "families": 4,
+     "species": 4,
+     "contrasts": 7
+    },
+    "heat": {
+     "families": 1,
+     "species": 1,
+     "contrasts": 3
+    },
+    "salt": {
+     "families": 6,
+     "species": 6,
+     "contrasts": 10
+    }
+   }
+  },
+  "reserve": {
+   "entities": 4,
+   "bytes": 132394651657.0,
+   "families": [
+    "Brassicaceae",
+    "Fabaceae",
+    "Poaceae",
+    "Solanaceae"
+   ],
+   "stress": {
+    "drought_or_osmotic": {
+     "families": 2,
+     "species": 2,
+     "contrasts": 3
+    },
+    "salt": {
+     "families": 3,
+     "species": 3,
+     "contrasts": 4
+    }
+   }
+  },
+  "not_selected_tractability": {
+   "entities": 26,
+   "bytes": 1621762970110.0,
+   "families": [
+    "Brassicaceae",
+    "Fabaceae",
+    "Poaceae",
+    "Solanaceae",
+    "Vitaceae"
+   ],
+   "stress": {
+    "cold": {
+     "families": 1,
+     "species": 1,
+     "contrasts": 1
+    },
+    "drought_or_osmotic": {
+     "families": 5,
+     "species": 9,
+     "contrasts": 22
+    },
+    "heat": {
+     "families": 2,
+     "species": 3,
+     "contrasts": 9
+    },
+    "nutrient_deficiency": {
+     "families": 1,
+     "species": 1,
+     "contrasts": 1
+    },
+    "salt": {
+     "families": 4,
+     "species": 8,
+     "contrasts": 24
+    }
+   }
+  }
+ },
+ "repair_candidates": [
+  {
+   "study": "DRP016922",
+   "lenient_arms": 3,
+   "species": [
+    "Medicago truncatula"
+   ],
+   "bioproject": [
+    "PRJDB12665"
+   ]
+  },
+  {
+   "study": "ERP013801",
+   "lenient_arms": 2,
+   "species": [
+    "Prunus persica"
+   ],
+   "bioproject": [
+    "PRJEB12334"
+   ]
+  },
+  {
+   "study": "ERP161126",
+   "lenient_arms": 3,
+   "species": [
+    "Solanum tuberosum"
+   ],
+   "bioproject": [
+    "PRJEB76620"
+   ]
+  },
+  {
+   "study": "ERP167378",
+   "lenient_arms": 1,
+   "species": [
+    "Solanum lycopersicum"
+   ],
+   "bioproject": [
+    "PRJEB83804"
+   ]
+  },
+  {
+   "study": "ERP184283",
+   "lenient_arms": 5,
+   "species": [
+    "Arabidopsis thaliana"
+   ],
+   "bioproject": [
+    "PRJEB102901"
+   ]
+  },
+  {
+   "study": "ERP186846",
+   "lenient_arms": 2,
+   "species": [
+    "Solanum lycopersicum"
+   ],
+   "bioproject": [
+    "PRJEB105695"
+   ]
+  },
+  {
+   "study": "SRP067207",
+   "lenient_arms": 2,
+   "species": [
+    "Musa acuminata"
+   ],
+   "bioproject": [
+    "PRJNA305241"
+   ]
+  },
+  {
+   "study": "SRP094509",
+   "lenient_arms": 4,
+   "species": [
+    "Brassica rapa"
+   ],
+   "bioproject": [
+    "PRJNA356124"
+   ]
+  },
+  {
+   "study": "SRP151341",
+   "lenient_arms": 1,
+   "species": [
+    "Cucumis sativus"
+   ],
+   "bioproject": [
+    "PRJNA477930"
+   ]
+  },
+  {
+   "study": "SRP242577",
+   "lenient_arms": 1,
+   "species": [
+    "Gossypium raimondii"
+   ],
+   "bioproject": [
+    "PRJNA601953"
+   ]
+  },
+  {
+   "study": "SRP254208",
+   "lenient_arms": 1,
+   "species": [
+    "Malus domestica"
+   ],
+   "bioproject": [
+    "PRJNA613874"
+   ]
+  },
+  {
+   "study": "SRP255755",
+   "lenient_arms": 2,
+   "species": [
+    "Sesamum indicum"
+   ],
+   "bioproject": [
+    "PRJNA623932"
+   ]
+  },
+  {
+   "study": "SRP262962",
+   "lenient_arms": 2,
+   "species": [
+    "Cucumis sativus"
+   ],
+   "bioproject": [
+    "PRJNA634519"
+   ]
+  },
+  {
+   "study": "SRP375972",
+   "lenient_arms": 4,
+   "species": [
+    "Citrus sinensis"
+   ],
+   "bioproject": [
+    "PRJNA839431"
+   ]
+  },
+  {
+   "study": "SRP378076",
+   "lenient_arms": 1,
+   "species": [
+    "Beta vulgaris"
+   ],
+   "bioproject": [
+    "PRJNA844388"
+   ]
+  },
+  {
+   "study": "SRP412970",
+   "lenient_arms": 1,
+   "species": [
+    "Picea abies"
+   ],
+   "bioproject": [
+    "PRJNA912094"
+   ]
+  },
+  {
+   "study": "SRP414215",
+   "lenient_arms": 1,
+   "species": [
+    "Populus trichocarpa"
+   ],
+   "bioproject": [
+    "PRJNA914521"
+   ]
+  },
+  {
+   "study": "SRP426863",
+   "lenient_arms": 1,
+   "species": [
+    "Cucumis sativus"
+   ],
+   "bioproject": [
+    "PRJNA943509"
+   ]
+  },
+  {
+   "study": "SRP430922",
+   "lenient_arms": 2,
+   "species": [
+    "Sorghum bicolor"
+   ],
+   "bioproject": [
+    "PRJNA952350"
+   ]
+  },
+  {
+   "study": "SRP469237",
+   "lenient_arms": 1,
+   "species": [
+    "Sorghum bicolor"
+   ],
+   "bioproject": [
+    "PRJNA1033776"
+   ]
+  },
+  {
+   "study": "SRP496732",
+   "lenient_arms": 2,
+   "species": [
+    "Sorghum bicolor"
+   ],
+   "bioproject": [
+    "PRJNA1090110"
+   ]
+  },
+  {
+   "study": "SRP523679",
+   "lenient_arms": 1,
+   "species": [
+    "Sorghum bicolor"
+   ],
+   "bioproject": [
+    "PRJNA1143049"
+   ]
+  },
+  {
+   "study": "SRP529828",
+   "lenient_arms": 2,
+   "species": [
+    "Sorghum bicolor"
+   ],
+   "bioproject": [
+    "PRJNA1154941"
+   ]
+  },
+  {
+   "study": "SRP537738",
+   "lenient_arms": 2,
+   "species": [
+    "Lactuca sativa"
+   ],
+   "bioproject": [
+    "PRJNA1171397"
+   ]
+  },
+  {
+   "study": "SRP542344",
+   "lenient_arms": 2,
+   "species": [
+    "Prunus persica"
+   ],
+   "bioproject": [
+    "PRJNA1180494"
+   ]
+  },
+  {
+   "study": "SRP567200",
+   "lenient_arms": 3,
+   "species": [
+    "Brassica napus"
+   ],
+   "bioproject": [
+    "PRJNA1230093"
+   ]
+  },
+  {
+   "study": "SRP570058",
+   "lenient_arms": 1,
+   "species": [
+    "Prunus persica"
+   ],
+   "bioproject": [
+    "PRJNA1235434"
+   ]
+  },
+  {
+   "study": "SRP576524",
+   "lenient_arms": 4,
+   "species": [
+    "Solanum lycopersicum"
+   ],
+   "bioproject": [
+    "PRJNA1244605"
+   ]
+  },
+  {
+   "study": "SRP583624",
+   "lenient_arms": 1,
+   "species": [
+    "Citrus sinensis"
+   ],
+   "bioproject": [
+    "PRJNA1076468"
+   ]
+  },
+  {
+   "study": "SRP587222",
+   "lenient_arms": 2,
+   "species": [
+    "Brassica napus"
+   ],
+   "bioproject": [
+    "PRJNA1267018"
+   ]
+  },
+  {
+   "study": "SRP604388",
+   "lenient_arms": 1,
+   "species": [
+    "Solanum lycopersicum"
+   ],
+   "bioproject": [
+    "PRJNA1298269"
+   ]
+  },
+  {
+   "study": "SRP606820",
+   "lenient_arms": 1,
+   "species": [
+    "Solanum lycopersicum"
+   ],
+   "bioproject": [
+    "PRJNA1284635"
+   ]
+  },
+  {
+   "study": "SRP610792",
+   "lenient_arms": 2,
+   "species": [
+    "Malus domestica"
+   ],
+   "bioproject": [
+    "PRJNA1309715"
+   ]
+  },
+  {
+   "study": "SRP653242",
+   "lenient_arms": 1,
+   "species": [
+    "Glycine max"
+   ],
+   "bioproject": [
+    "PRJNA1377429"
+   ]
+  },
+  {
+   "study": "SRP656980",
+   "lenient_arms": 1,
+   "species": [
+    "Solanum lycopersicum"
+   ],
+   "bioproject": [
+    "PRJNA1381306"
+   ]
+  },
+  {
+   "study": "SRP665799",
+   "lenient_arms": 1,
+   "species": [
+    "Citrus sinensis"
+   ],
+   "bioproject": [
+    "PRJNA1412470"
+   ]
+  },
+  {
+   "study": "SRP676975",
+   "lenient_arms": 2,
+   "species": [
+    "Oryza sativa"
+   ],
+   "bioproject": [
+    "PRJNA1423483"
+   ]
+  },
+  {
+   "study": "SRP680778",
+   "lenient_arms": 2,
+   "species": [
+    "Zea mays"
+   ],
+   "bioproject": [
+    "PRJNA1423364"
+   ]
+  },
+  {
+   "study": "SRP687295",
+   "lenient_arms": 1,
+   "species": [
+    "Vitis vinifera"
+   ],
+   "bioproject": [
+    "PRJNA1444213"
+   ]
+  },
+  {
+   "study": "SRP688107",
+   "lenient_arms": 1,
+   "species": [
+    "Arabidopsis thaliana"
+   ],
+   "bioproject": [
+    "PRJNA1445888"
+   ]
+  },
+  {
+   "study": "SRP689980",
+   "lenient_arms": 1,
+   "species": [
+    "Zea mays"
+   ],
+   "bioproject": [
+    "PRJNA1449242"
+   ]
+  },
+  {
+   "study": "SRP690057",
+   "lenient_arms": 1,
+   "species": [
+    "Sorghum bicolor"
+   ],
+   "bioproject": [
+    "PRJNA1450217"
+   ]
+  },
+  {
+   "study": "SRP714919",
+   "lenient_arms": 1,
+   "species": [
+    "Arabidopsis thaliana"
+   ],
+   "bioproject": [
+    "PRJNA1489336"
+   ]
+  },
+  {
+   "study": "SRP723216",
+   "lenient_arms": 1,
+   "species": [
+    "Solanum lycopersicum"
+   ],
+   "bioproject": [
+    "PRJNA1505649"
+   ]
+  },
+  {
+   "study": "SRP734790",
+   "lenient_arms": 1,
+   "species": [
+    "Oryza sativa"
+   ],
+   "bioproject": [
+    "PRJNA1525746"
+   ]
+  },
+  {
+   "study": "SRP746675",
+   "lenient_arms": 1,
+   "species": [
+    "Cucumis sativus"
+   ],
+   "bioproject": [
+    "PRJNA1545331"
+   ]
+  }
+ ],
+ "unrepairable_note": "pending BioSample/SRA record requests for repair_candidates; none declared unrepairable yet",
+ "eligibility": {
+  "rule": "species enter a cohort only if a canonical features.tsv with young-eligible genes is expected from 03_age; bryophyte families and 03_age-conditional species excluded until features exist",
+  "excluded_species": [
+   "Camellia sinensis",
+   "Marchantia polymorpha",
+   "Phoenix dactylifera",
+   "Physcomitrium patens"
+  ],
+  "removed_from_strict_set": [
+   "Camellia sinensis",
+   "Marchantia polymorpha",
+   "Phoenix dactylifera",
+   "Physcomitrium patens"
+  ],
+  "v1_strict": {
+   "strict_contrasts": 133,
+   "strict_families": 17,
+   "strict_species": 22
+  },
+  "discovery_entities_kept_from_v1": 9,
+  "caps_bytes": {
+   "discovery": 250000000000.0,
+   "validation": 500000000000.0,
+   "reserve": 150000000000.0
+  },
+  "validation_redraw": "pass 1: one lowest-hash entity per family (families with fewest entities first) if it fits the byte cap; pass 2: remaining entities in hash order up to the cap; reserve: lowest-hash remaining entity per family up to cap"
+ },
+ "expected_contributing_families_per_cohort": {
+  "discovery": [
+   "Amaranthaceae",
+   "Brassicaceae",
+   "Fabaceae",
+   "Pinaceae",
+   "Poaceae",
+   "Rosaceae",
+   "Rubiaceae",
+   "Solanaceae"
+  ],
+  "validation": [
+   "Amaranthaceae",
+   "Asteraceae",
+   "Brassicaceae",
+   "Fabaceae",
+   "Musaceae",
+   "Poaceae",
+   "Rosaceae",
+   "Rutaceae",
+   "Salicaceae",
+   "Vitaceae"
+  ],
+  "reserve": [
+   "Brassicaceae",
+   "Fabaceae",
+   "Poaceae",
+   "Solanaceae"
+  ]
+ },
+ "expected_contributing_family_count": {
+  "discovery": 8,
+  "validation": 10,
+  "reserve": 4
+ },
+ "registered_minimum_taxonomic_families_check": "validation count must be >= 6 (value in protocol unchanged)",
+ "nonprimary_replication_strata": "Marchantiaceae, Funariaceae: declared non-primary, outside all primary cohorts in this version"
+}

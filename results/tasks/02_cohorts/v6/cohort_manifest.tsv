@@ -1,0 +1,327 @@
+run_accession	study_id	study_accessions	experiment_cluster	biological_unit	control_group	cohort	species	tissue	genotype	time_hours	stress	taxonomic_family	duplicate_of
+DRR895162	DRP016973	DRP016973;PRJDB39904	CL_33c0cb6645	SAMD01789801	CG_b357afdf83	discovery	Arabidopsis thaliana	tissue=whole seedling	ecotype=col-0 | genotype=wild-type col-0	168.0	heat	Brassicaceae	
+DRR895163	DRP016973	DRP016973;PRJDB39904	CL_33c0cb6645	SAMD01789802	CG_b357afdf83	discovery	Arabidopsis thaliana	tissue=whole seedling	ecotype=col-0 | genotype=wild-type col-0	168.0	heat	Brassicaceae	
+DRR895164	DRP016973	DRP016973;PRJDB39904	CL_33c0cb6645	SAMD01789803	CG_b357afdf83	discovery	Arabidopsis thaliana	tissue=whole seedling	ecotype=col-0 | genotype=wild-type col-0	168.0	heat	Brassicaceae	
+DRR895156	DRP016973	DRP016973;PRJDB39904	CL_33c0cb6645	SAMD01789795	CG_b357afdf83	discovery	Arabidopsis thaliana	tissue=whole seedling	ecotype=col-0 | genotype=wild-type col-0	168.0	control	Brassicaceae	
+DRR895157	DRP016973	DRP016973;PRJDB39904	CL_33c0cb6645	SAMD01789796	CG_b357afdf83	discovery	Arabidopsis thaliana	tissue=whole seedling	ecotype=col-0 | genotype=wild-type col-0	168.0	control	Brassicaceae	
+DRR895158	DRP016973	DRP016973;PRJDB39904	CL_33c0cb6645	SAMD01789797	CG_b357afdf83	discovery	Arabidopsis thaliana	tissue=whole seedling	ecotype=col-0 | genotype=wild-type col-0	168.0	control	Brassicaceae	
+DRR989938	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887386	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		drought_or_osmotic	Fabaceae	
+DRR989939	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887387	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		drought_or_osmotic	Fabaceae	
+DRR989940	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887388	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		drought_or_osmotic	Fabaceae	
+DRR989941	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887389	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		drought_or_osmotic	Fabaceae	
+DRR989942	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887390	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		drought_or_osmotic	Fabaceae	
+DRR989943	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887391	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		drought_or_osmotic	Fabaceae	
+DRR989929	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887377	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		control	Fabaceae	
+DRR989930	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887378	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		control	Fabaceae	
+DRR989931	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887379	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		control	Fabaceae	
+DRR989932	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887380	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		control	Fabaceae	
+DRR989933	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887381	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		control	Fabaceae	
+DRR989934	DRP017538	DRP017538;PRJDB29788	CL_3aa061eb42	SAMD01887382	CG_bde49837b9	validation	Glycine max	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing		control	Fabaceae	
+DRR1000033	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896077	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	salt	Poaceae	
+DRR1000034	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896078	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	salt	Poaceae	
+DRR1000035	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896079	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	salt	Poaceae	
+DRR1000039	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896083	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	salt	Poaceae	
+DRR1000040	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896084	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	salt	Poaceae	
+DRR1000041	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896085	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	salt	Poaceae	
+DRR1000030	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896074	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	control	Poaceae	
+DRR1000031	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896075	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	control	Poaceae	
+DRR1000032	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896076	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	control	Poaceae	
+DRR1000036	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896080	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	control	Poaceae	
+DRR1000037	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896081	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	control	Poaceae	
+DRR1000038	DRP017729	DRP017729;PRJDB41526	CL_84a7f212f8	SAMD01896082	CG_20ac623e8f	reserve	Oryza sativa	tissue=leaf	cultivar=zh11 | ecotype=missing | strain=missing	336.0	control	Poaceae	
+DRR1168571	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098191	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	drought_or_osmotic	Brassicaceae	
+DRR1168572	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098192	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	drought_or_osmotic	Brassicaceae	
+DRR1168573	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098193	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	drought_or_osmotic	Brassicaceae	
+DRR1168559	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098179	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	control	Brassicaceae	
+DRR1168560	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098180	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	control	Brassicaceae	
+DRR1168561	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098181	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	control	Brassicaceae	
+DRR1168568	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098188	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	drought_or_osmotic	Brassicaceae	
+DRR1168569	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098189	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	drought_or_osmotic	Brassicaceae	
+DRR1168570	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098190	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	drought_or_osmotic	Brassicaceae	
+DRR1168556	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098176	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	control	Brassicaceae	
+DRR1168557	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098177	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	control	Brassicaceae	
+DRR1168558	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098178	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	control	Brassicaceae	
+DRR1168565	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098185	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	salt	Brassicaceae	
+DRR1168566	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098186	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	salt	Brassicaceae	
+DRR1168567	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098187	CG_12deaa3541	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	12.0	salt	Brassicaceae	
+DRR1168562	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098182	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	salt	Brassicaceae	
+DRR1168563	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098183	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	salt	Brassicaceae	
+DRR1168564	DRP020530	DRP020530;PRJDB44693	CL_355908bcdb	SAMD02098184	CG_5c16aaa04b	reserve	Brassica napus	tissue=leaf	cultivar=zs11 | ecotype=missing | strain=missing	4.0	salt	Brassicaceae	
+DRR1191482	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099740	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191483	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099741	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191484	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099742	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191485	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099743	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191486	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099744	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191487	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099745	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191488	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099746	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191489	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099747	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191490	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099748	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191491	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099749	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191492	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099750	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191493	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099751	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191494	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099752	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191495	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099753	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191496	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099754	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	salt	Asteraceae	
+DRR1191479	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099737	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	control	Asteraceae	
+DRR1191480	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099738	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	control	Asteraceae	
+DRR1191481	DRP020848	DRP020848;PRJDB44847	CL_33e491b863	SAMD02099739	CG_5820e54e6f	validation	Helianthus annuus	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	336.0	control	Asteraceae	
+DRR1191500	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099758	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191501	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099759	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191502	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099760	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191503	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099761	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191504	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099762	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191505	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099763	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191506	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099764	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191507	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099765	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191508	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099766	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191509	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099767	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191510	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099768	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191511	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099769	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191512	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099770	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191513	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099771	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191514	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099772	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	salt	Asteraceae	
+DRR1191497	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099755	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	control	Asteraceae	
+DRR1191498	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099756	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	control	Asteraceae	
+DRR1191499	DRP020848	DRP020848;PRJDB44847	CL_cea0e35d5a	SAMD02099757	CG_30ed8020d1	validation	Helianthus annuus	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	336.0	control	Asteraceae	
+ERR1864441	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102893668	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864442	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102894418	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864443	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102895168	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864453	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102902668	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864454	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102903418	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864455	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102904168	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864438	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102891418	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		control	Salicaceae	
+ERR1864439	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102892168	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		control	Salicaceae	
+ERR1864440	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102892918	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		control	Salicaceae	
+ERR1864444	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102895918	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864445	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102896668	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864446	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102897418	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864456	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102904918	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864457	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102905668	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864458	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102906418	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864447	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102898168	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864448	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102898918	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864449	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102899668	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864459	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102907168	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864460	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102907918	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864461	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102908668	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864450	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102900418	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864451	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102901168	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864452	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102901918	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864462	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102909418	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864463	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102910168	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864464	ERP021848	ERP021848;PRJEB19784	CL_8d5842c3ad	SAMEA102910918	CG_6eb99ee419	validation	Populus trichocarpa	organism part=root	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864468	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102913918	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864469	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102914668	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864470	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102915418	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864480	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102922918	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864481	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102923668	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864482	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102924418	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864465	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102911668	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		control	Salicaceae	
+ERR1864466	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102912418	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		control	Salicaceae	
+ERR1864467	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102913168	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		control	Salicaceae	
+ERR1864471	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102916168	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864472	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102916918	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864473	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102917668	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864483	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102925168	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864484	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102925918	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864485	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102926668	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864474	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102918418	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864475	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102919168	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864476	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102919918	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864486	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102927418	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864487	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102928168	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864488	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102928918	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864477	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102920668	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864478	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102921418	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864479	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102922168	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864489	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102929668	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864490	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102930418	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864491	ERP021848	ERP021848;PRJEB19784	CL_2b042c13b4	SAMEA102931168	CG_571a89a0e7	validation	Populus trichocarpa	organism part=stem xylem	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864414	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102873418	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864415	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102874168	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864416	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102874918	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864426	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102882418	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864427	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102883168	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864428	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102883918	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		cold	Salicaceae	
+ERR1864411	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102871168	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		control	Salicaceae	
+ERR1864412	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102871918	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		control	Salicaceae	
+ERR1864413	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102872668	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		control	Salicaceae	
+ERR1864417	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102875668	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864418	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102876418	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864419	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102877168	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864429	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102884668	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864430	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102885418	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		drought_or_osmotic	Salicaceae	
+ERR1864420	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102877918	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864421	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102878668	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864422	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102879418	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864432	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102886918	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864433	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102887668	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864434	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102888418	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		heat	Salicaceae	
+ERR1864423	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102880168	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864424	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102880918	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864425	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102881668	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864435	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102889168	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864436	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102889918	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		salt	Salicaceae	
+ERR1864437	ERP021848	ERP021848;PRJEB19784	CL_2c4aa9aebe	SAMEA102890668	CG_a0a6adf35d	validation	Populus trichocarpa	organism part=vascular leaf	cultivar=nisqually-1		salt	Salicaceae	
+SRR5074358	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009929	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		drought_or_osmotic	Rubiaceae	
+SRR5074362	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009928	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		drought_or_osmotic	Rubiaceae	
+SRR5074363	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009932	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		drought_or_osmotic	Rubiaceae	
+SRR5074368	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009931	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		drought_or_osmotic	Rubiaceae	
+SRR5074370	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009927	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		drought_or_osmotic	Rubiaceae	
+SRR5074371	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009930	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		drought_or_osmotic	Rubiaceae	
+SRR5074360	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009925	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		control	Rubiaceae	
+SRR5074361	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009926	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		control	Rubiaceae	
+SRR5074365	SRP094506	PRJNA353111;SRP094506	CL_8324924ff1	SAMN06009924	CG_3f8b702142	discovery	Coffea canephora	tissue=leaves	cultivar=clone 120		control	Rubiaceae	
+SRR13709474	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915110	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709473	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915111	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709462	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915112	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709451	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915113	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709450	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915114	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709449	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915115	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709448	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915116	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709447	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915117	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709446	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915118	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		salt	Fabaceae	
+SRR13709472	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915120	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709471	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915121	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709470	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915122	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709469	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915123	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709468	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915124	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709467	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915125	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709466	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915126	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709465	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915127	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709464	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915128	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709463	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915129	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709461	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915130	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR13709445	SRP306387	PRJNA701852;SRP306387	CL_9b0f3dd569	SAMN17915119	CG_17e75eb9ae	reserve	Medicago truncatula	tissue=leaf	ecotype=medicago truncatula ecotype r108		control	Fabaceae	
+SRR18095202	SRP360883	PRJNA809121;SRP360883	CL_c0cc657915	SAMN26143433	CG_3439008614	discovery	Sorghum bicolor	tissue=leaf	cultivar=cv.hongyingzi		drought_or_osmotic	Poaceae	
+SRR18095201	SRP360883	PRJNA809121;SRP360883	CL_c0cc657915	SAMN26143434	CG_3439008614	discovery	Sorghum bicolor	tissue=leaf	cultivar=cv.hongyingzi		drought_or_osmotic	Poaceae	
+SRR18095200	SRP360883	PRJNA809121;SRP360883	CL_c0cc657915	SAMN26143435	CG_3439008614	discovery	Sorghum bicolor	tissue=leaf	cultivar=cv.hongyingzi		drought_or_osmotic	Poaceae	
+SRR18095205	SRP360883	PRJNA809121;SRP360883	CL_c0cc657915	SAMN26143431	CG_3439008614	discovery	Sorghum bicolor	tissue=leaf	cultivar=cv.hongyingzi		control	Poaceae	
+SRR18095204	SRP360883	PRJNA809121;SRP360883	CL_c0cc657915	SAMN26143430	CG_3439008614	discovery	Sorghum bicolor	tissue=leaf	cultivar=cv.hongyingzi		control	Poaceae	
+SRR18095203	SRP360883	PRJNA809121;SRP360883	CL_c0cc657915	SAMN26143432	CG_3439008614	discovery	Sorghum bicolor	tissue=leaf	cultivar=cv.hongyingzi		control	Poaceae	
+SRR23501950	SRP423106	PRJNA935929;SRP423106	CL_4fc7121b4d	SAMN33329856	CG_7935c764a4	validation	Beta vulgaris	tissue=leaves	cultivar=o68	16.0	salt	Amaranthaceae	
+SRR23501944	SRP423106	PRJNA935929;SRP423106	CL_4fc7121b4d	SAMN33329852	CG_7935c764a4	validation	Beta vulgaris	tissue=leaves	cultivar=o68	16.0	salt	Amaranthaceae	
+SRR23501942	SRP423106	PRJNA935929;SRP423106	CL_4fc7121b4d	SAMN33329854	CG_7935c764a4	validation	Beta vulgaris	tissue=leaves	cultivar=o68	16.0	salt	Amaranthaceae	
+SRR23501952	SRP423106	PRJNA935929;SRP423106	CL_4fc7121b4d	SAMN33329846	CG_7935c764a4	validation	Beta vulgaris	tissue=leaves	cultivar=o68	16.0	control	Amaranthaceae	
+SRR23501948	SRP423106	PRJNA935929;SRP423106	CL_4fc7121b4d	SAMN33329848	CG_7935c764a4	validation	Beta vulgaris	tissue=leaves	cultivar=o68	16.0	control	Amaranthaceae	
+SRR23501946	SRP423106	PRJNA935929;SRP423106	CL_4fc7121b4d	SAMN33329850	CG_7935c764a4	validation	Beta vulgaris	tissue=leaves	cultivar=o68	16.0	control	Amaranthaceae	
+SRR23508037	SRP423168	PRJNA936097;SRP423168	CL_6b22db313c	SAMN33336707	CG_9e0bf7a306	discovery	Beta vulgaris	tissue=roots	cultivar=o68	16.0	salt	Amaranthaceae	
+SRR23508031	SRP423168	PRJNA936097;SRP423168	CL_6b22db313c	SAMN33336703	CG_9e0bf7a306	discovery	Beta vulgaris	tissue=roots	cultivar=o68	16.0	salt	Amaranthaceae	
+SRR23508029	SRP423168	PRJNA936097;SRP423168	CL_6b22db313c	SAMN33336705	CG_9e0bf7a306	discovery	Beta vulgaris	tissue=roots	cultivar=o68	16.0	salt	Amaranthaceae	
+SRR23508039	SRP423168	PRJNA936097;SRP423168	CL_6b22db313c	SAMN33336697	CG_9e0bf7a306	discovery	Beta vulgaris	tissue=roots	cultivar=o68	16.0	control	Amaranthaceae	
+SRR23508035	SRP423168	PRJNA936097;SRP423168	CL_6b22db313c	SAMN33336699	CG_9e0bf7a306	discovery	Beta vulgaris	tissue=roots	cultivar=o68	16.0	control	Amaranthaceae	
+SRR23508033	SRP423168	PRJNA936097;SRP423168	CL_6b22db313c	SAMN33336701	CG_9e0bf7a306	discovery	Beta vulgaris	tissue=roots	cultivar=o68	16.0	control	Amaranthaceae	
+SRR26901267	SRP473269	PRJNA1043659;SRP473269	CL_7a3a11d8d2	SAMN38348616	CG_29fc7c0852	discovery	Picea abies	tissue=shoot	cultivar=mp/2/31276/05	1704.0	drought_or_osmotic	Pinaceae	
+SRR26901266	SRP473269	PRJNA1043659;SRP473269	CL_7a3a11d8d2	SAMN38348617	CG_29fc7c0852	discovery	Picea abies	tissue=shoot	cultivar=mp/2/31276/05	1704.0	drought_or_osmotic	Pinaceae	
+SRR26901258	SRP473269	PRJNA1043659;SRP473269	CL_7a3a11d8d2	SAMN38348615	CG_29fc7c0852	discovery	Picea abies	tissue=shoot	cultivar=mp/2/31276/05	1704.0	drought_or_osmotic	Pinaceae	
+SRR26901261	SRP473269	PRJNA1043659;SRP473269	CL_7a3a11d8d2	SAMN38348612	CG_29fc7c0852	discovery	Picea abies	tissue=shoot	cultivar=mp/2/31276/05	1704.0	control	Pinaceae	
+SRR26901260	SRP473269	PRJNA1043659;SRP473269	CL_7a3a11d8d2	SAMN38348613	CG_29fc7c0852	discovery	Picea abies	tissue=shoot	cultivar=mp/2/31276/05	1704.0	control	Pinaceae	
+SRR26901259	SRP473269	PRJNA1043659;SRP473269	CL_7a3a11d8d2	SAMN38348614	CG_29fc7c0852	discovery	Picea abies	tissue=shoot	cultivar=mp/2/31276/05	1704.0	control	Pinaceae	
+SRR26901264	SRP473269	PRJNA1043659;SRP473269	CL_116ee7a5ef	SAMN38348609	CG_8af2e55195	discovery	Picea abies	tissue=shoot	cultivar=mp2/31040/05	1704.0	drought_or_osmotic	Pinaceae	
+SRR26901263	SRP473269	PRJNA1043659;SRP473269	CL_116ee7a5ef	SAMN38348610	CG_8af2e55195	discovery	Picea abies	tissue=shoot	cultivar=mp2/31040/05	1704.0	drought_or_osmotic	Pinaceae	
+SRR26901262	SRP473269	PRJNA1043659;SRP473269	CL_116ee7a5ef	SAMN38348611	CG_8af2e55195	discovery	Picea abies	tissue=shoot	cultivar=mp2/31040/05	1704.0	drought_or_osmotic	Pinaceae	
+SRR26901269	SRP473269	PRJNA1043659;SRP473269	CL_116ee7a5ef	SAMN38348606	CG_8af2e55195	discovery	Picea abies	tissue=shoot	cultivar=mp2/31040/05	1704.0	control	Pinaceae	
+SRR26901268	SRP473269	PRJNA1043659;SRP473269	CL_116ee7a5ef	SAMN38348607	CG_8af2e55195	discovery	Picea abies	tissue=shoot	cultivar=mp2/31040/05	1704.0	control	Pinaceae	
+SRR26901265	SRP473269	PRJNA1043659;SRP473269	CL_116ee7a5ef	SAMN38348608	CG_8af2e55195	discovery	Picea abies	tissue=shoot	cultivar=mp2/31040/05	1704.0	control	Pinaceae	
+SRR27050451	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646016	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	salt	Vitaceae	
+SRR27050450	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646017	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	salt	Vitaceae	
+SRR27050449	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646018	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	salt	Vitaceae	
+SRR27050441	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646010	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	salt	Vitaceae	
+SRR27050440	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646011	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	salt	Vitaceae	
+SRR27050439	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646012	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	salt	Vitaceae	
+SRR27050455	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646004	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	control	Vitaceae	
+SRR27050454	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646005	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	control	Vitaceae	
+SRR27050445	SRP475721	PRJNA1048521;SRP475721	CL_5047c8d0db	SAMN38646006	CG_40c3e5aa31	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	96.0	control	Vitaceae	
+SRR27050453	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646014	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	salt	Vitaceae	
+SRR27050452	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646015	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	salt	Vitaceae	
+SRR27050448	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646019	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	salt	Vitaceae	
+SRR27050447	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646020	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	salt	Vitaceae	
+SRR27050446	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646021	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	salt	Vitaceae	
+SRR27050438	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646013	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	salt	Vitaceae	
+SRR27050444	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646007	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	control	Vitaceae	
+SRR27050443	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646008	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	control	Vitaceae	
+SRR27050442	SRP475721	PRJNA1048521;SRP475721	CL_383be3cb5c	SAMN38646009	CG_8d915f5704	validation	Vitis vinifera	tissue=suspension cells	cultivar=cabernet sauvignon	168.0	control	Vitaceae	
+SRR27554390	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447711	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554389	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447710	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554391	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447709	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554388	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447708	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554392	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447707	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554387	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447706	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554386	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447705	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554385	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447704	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554384	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447703	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		drought_or_osmotic	Rutaceae	
+SRR27554401	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447720	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554400	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447719	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554397	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447718	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554396	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447717	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554398	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447716	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554395	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447715	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554399	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447714	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554394	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447713	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR27554393	SRP483818	GSE253283;PRJNA1064964;SRP483818	CL_439dd21035	SAMN39447712	CG_ca28ef8213	validation	Citrus sinensis	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange		control	Rutaceae	
+SRR31641431	SRP550025	PRJNA1195404;SRP550025	CL_3f2cbe2271	SAMN45220071	CG_c393582594	discovery	Malus domestica	tissue=leaf	cultivar=not collected | ecotype=wild type plants		cold	Rosaceae	
+SRR31641430	SRP550025	PRJNA1195404;SRP550025	CL_3f2cbe2271	SAMN45220072	CG_c393582594	discovery	Malus domestica	tissue=leaf	cultivar=not collected | ecotype=wild type plants		cold	Rosaceae	
+SRR31641429	SRP550025	PRJNA1195404;SRP550025	CL_3f2cbe2271	SAMN45220073	CG_c393582594	discovery	Malus domestica	tissue=leaf	cultivar=not collected | ecotype=wild type plants		cold	Rosaceae	
+SRR31641434	SRP550025	PRJNA1195404;SRP550025	CL_3f2cbe2271	SAMN45220078	CG_c393582594	discovery	Malus domestica	tissue=leaf	cultivar=not collected | ecotype=wild type plants		control	Rosaceae	
+SRR31641433	SRP550025	PRJNA1195404;SRP550025	CL_3f2cbe2271	SAMN45220079	CG_c393582594	discovery	Malus domestica	tissue=leaf	cultivar=not collected | ecotype=wild type plants		control	Rosaceae	
+SRR31641425	SRP550025	PRJNA1195404;SRP550025	CL_3f2cbe2271	SAMN45220077	CG_c393582594	discovery	Malus domestica	tissue=leaf	cultivar=not collected | ecotype=wild type plants		control	Rosaceae	
+SRR33824011	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890115	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	salt	Brassicaceae	
+SRR33824010	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890116	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	salt	Brassicaceae	
+SRR33824009	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890117	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	salt	Brassicaceae	
+SRR33824008	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890118	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	salt	Brassicaceae	
+SRR33824007	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890119	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	salt	Brassicaceae	
+SRR33824006	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890120	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	salt	Brassicaceae	
+SRR33824019	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890112	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	control	Brassicaceae	
+SRR33824018	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890113	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	control	Brassicaceae	
+SRR33824012	SRP589820	PRJNA1271985;SRP589820	CL_2da8c3186a	SAMN48890114	CG_ddafd65cea	validation	Brassica napus	tissue=leave	cultivar=darmor	720.0	control	Brassicaceae	
+SRR34288671	SRP595868	PRJNA1283911;SRP595868	CL_81acc6633c	SAMN49704248	CG_3217dc9bb3	reserve	Solanum lycopersicum	tissue=terminal leaflets of the third fully expanded leaf (counting from the apex)	cultivar=m82 | ecotype=not applicable | genotype=wt m82		drought_or_osmotic	Solanaceae	
+SRR34288670	SRP595868	PRJNA1283911;SRP595868	CL_81acc6633c	SAMN49704249	CG_3217dc9bb3	reserve	Solanum lycopersicum	tissue=terminal leaflets of the third fully expanded leaf (counting from the apex)	cultivar=m82 | ecotype=not applicable | genotype=wt m82		drought_or_osmotic	Solanaceae	
+SRR34288666	SRP595868	PRJNA1283911;SRP595868	CL_81acc6633c	SAMN49704250	CG_3217dc9bb3	reserve	Solanum lycopersicum	tissue=terminal leaflets of the third fully expanded leaf (counting from the apex)	cultivar=m82 | ecotype=not applicable | genotype=wt m82		drought_or_osmotic	Solanaceae	
+SRR34288665	SRP595868	PRJNA1283911;SRP595868	CL_81acc6633c	SAMN49704251	CG_3217dc9bb3	reserve	Solanum lycopersicum	tissue=terminal leaflets of the third fully expanded leaf (counting from the apex)	cultivar=m82 | ecotype=not applicable | genotype=wt m82		control	Solanaceae	
+SRR34288664	SRP595868	PRJNA1283911;SRP595868	CL_81acc6633c	SAMN49704252	CG_3217dc9bb3	reserve	Solanum lycopersicum	tissue=terminal leaflets of the third fully expanded leaf (counting from the apex)	cultivar=m82 | ecotype=not applicable | genotype=wt m82		control	Solanaceae	
+SRR34288667	SRP595868	PRJNA1283911;SRP595868	CL_81acc6633c	SAMN49704253	CG_3217dc9bb3	reserve	Solanum lycopersicum	tissue=terminal leaflets of the third fully expanded leaf (counting from the apex)	cultivar=m82 | ecotype=not applicable | genotype=wt m82		control	Solanaceae	
+SRR37670804	SRP684638	GSE325371;PRJNA1438885;SRP684638	CL_21d138ab04	SAMN56550454	CG_beecda8309	discovery	Solanum lycopersicum	tissue=leaf	cultivar=m82 | ecotype=xinjiang		salt	Solanaceae	
+SRR37670803	SRP684638	GSE325371;PRJNA1438885;SRP684638	CL_21d138ab04	SAMN56550455	CG_beecda8309	discovery	Solanum lycopersicum	tissue=leaf	cultivar=m82 | ecotype=xinjiang		salt	Solanaceae	
+SRR37670802	SRP684638	GSE325371;PRJNA1438885;SRP684638	CL_21d138ab04	SAMN56550456	CG_beecda8309	discovery	Solanum lycopersicum	tissue=leaf	cultivar=m82 | ecotype=xinjiang		salt	Solanaceae	
+SRR37670807	SRP684638	GSE325371;PRJNA1438885;SRP684638	CL_21d138ab04	SAMN56550451	CG_beecda8309	discovery	Solanum lycopersicum	tissue=leaf	cultivar=m82 | ecotype=xinjiang		control	Solanaceae	
+SRR37670806	SRP684638	GSE325371;PRJNA1438885;SRP684638	CL_21d138ab04	SAMN56550452	CG_beecda8309	discovery	Solanum lycopersicum	tissue=leaf	cultivar=m82 | ecotype=xinjiang		control	Solanaceae	
+SRR37670805	SRP684638	GSE325371;PRJNA1438885;SRP684638	CL_21d138ab04	SAMN56550453	CG_beecda8309	discovery	Solanum lycopersicum	tissue=leaf	cultivar=m82 | ecotype=xinjiang		control	Solanaceae	
+SRR39029386	SRP707346	PRJNA1475561;SRP707346	CL_82b015fb32	SAMN60647004	CG_cdbb6b58be	discovery	Glycine max	tissue=leaf	cultivar=zhongdou 32 | ecotype=wild type		drought_or_osmotic	Fabaceae	
+SRR39029385	SRP707346	PRJNA1475561;SRP707346	CL_82b015fb32	SAMN60647005	CG_cdbb6b58be	discovery	Glycine max	tissue=leaf	cultivar=zhongdou 32 | ecotype=wild type		drought_or_osmotic	Fabaceae	
+SRR39029384	SRP707346	PRJNA1475561;SRP707346	CL_82b015fb32	SAMN60647006	CG_cdbb6b58be	discovery	Glycine max	tissue=leaf	cultivar=zhongdou 32 | ecotype=wild type		drought_or_osmotic	Fabaceae	
+SRR39029391	SRP707346	PRJNA1475561;SRP707346	CL_82b015fb32	SAMN60647001	CG_cdbb6b58be	discovery	Glycine max	tissue=leaf	cultivar=zhongdou 32 | ecotype=wild type		control	Fabaceae	
+SRR39029390	SRP707346	PRJNA1475561;SRP707346	CL_82b015fb32	SAMN60647002	CG_cdbb6b58be	discovery	Glycine max	tissue=leaf	cultivar=zhongdou 32 | ecotype=wild type		control	Fabaceae	
+SRR39029387	SRP707346	PRJNA1475561;SRP707346	CL_82b015fb32	SAMN60647003	CG_cdbb6b58be	discovery	Glycine max	tissue=leaf	cultivar=zhongdou 32 | ecotype=wild type		control	Fabaceae	
+SRR39073918	SRP708137	PRJNA1476668;SRP708137	CL_6ea5343c8e	SAMN60723899	CG_1d9d62d97b	validation	Malus domestica	tissue=mesocarp	cultivar=king roat		cold	Rosaceae	
+SRR39073917	SRP708137	PRJNA1476668;SRP708137	CL_6ea5343c8e	SAMN60723900	CG_1d9d62d97b	validation	Malus domestica	tissue=mesocarp	cultivar=king roat		cold	Rosaceae	
+SRR39073916	SRP708137	PRJNA1476668;SRP708137	CL_6ea5343c8e	SAMN60723901	CG_1d9d62d97b	validation	Malus domestica	tissue=mesocarp	cultivar=king roat		cold	Rosaceae	
+SRR39073922	SRP708137	PRJNA1476668;SRP708137	CL_6ea5343c8e	SAMN60723896	CG_1d9d62d97b	validation	Malus domestica	tissue=mesocarp	cultivar=king roat		control	Rosaceae	
+SRR39073921	SRP708137	PRJNA1476668;SRP708137	CL_6ea5343c8e	SAMN60723897	CG_1d9d62d97b	validation	Malus domestica	tissue=mesocarp	cultivar=king roat		control	Rosaceae	
+SRR39073919	SRP708137	PRJNA1476668;SRP708137	CL_6ea5343c8e	SAMN60723898	CG_1d9d62d97b	validation	Malus domestica	tissue=mesocarp	cultivar=king roat		control	Rosaceae	
+SRR39073925	SRP708137	PRJNA1476668;SRP708137	CL_98ab65947d	SAMN60723893	CG_8a5a676da2	validation	Malus domestica	tissue=peel	cultivar=king roat		cold	Rosaceae	
+SRR39073924	SRP708137	PRJNA1476668;SRP708137	CL_98ab65947d	SAMN60723894	CG_8a5a676da2	validation	Malus domestica	tissue=peel	cultivar=king roat		cold	Rosaceae	
+SRR39073923	SRP708137	PRJNA1476668;SRP708137	CL_98ab65947d	SAMN60723895	CG_8a5a676da2	validation	Malus domestica	tissue=peel	cultivar=king roat		cold	Rosaceae	
+SRR39073928	SRP708137	PRJNA1476668;SRP708137	CL_98ab65947d	SAMN60723890	CG_8a5a676da2	validation	Malus domestica	tissue=peel	cultivar=king roat		control	Rosaceae	
+SRR39073927	SRP708137	PRJNA1476668;SRP708137	CL_98ab65947d	SAMN60723891	CG_8a5a676da2	validation	Malus domestica	tissue=peel	cultivar=king roat		control	Rosaceae	
+SRR39073926	SRP708137	PRJNA1476668;SRP708137	CL_98ab65947d	SAMN60723892	CG_8a5a676da2	validation	Malus domestica	tissue=peel	cultivar=king roat		control	Rosaceae	
+SRR39575316	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554194	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)	240.0	drought_or_osmotic	Poaceae	
+SRR39575315	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554195	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)	240.0	drought_or_osmotic	Poaceae	
+SRR39575314	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554196	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)	240.0	drought_or_osmotic	Poaceae	
+SRR39575336	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554191	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)		control	Poaceae	
+SRR39575335	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554192	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)		control	Poaceae	
+SRR39575324	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554193	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)		control	Poaceae	
+SRR39575313	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554197	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)	312.0	drought_or_osmotic	Poaceae	
+SRR39575312	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554198	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)	312.0	drought_or_osmotic	Poaceae	
+SRR39575311	SRP717202	PRJNA1493269;SRP717202	CL_2b20745e10	SAMN61554199	CG_3c4eb74803	validation	Zea mays	tissue=leaf	cultivar=b104(wild)	312.0	drought_or_osmotic	Poaceae	
+SRR40191491	SRP727458	PRJNA1513480;SRP727458	CL_ff0d034891	SAMN62452030	CG_51fb5c9043	discovery	Medicago truncatula	tissue=leaf	cultivar=r108 | ecotype=r108 | genotype=r108 wild type	672.0	drought_or_osmotic	Fabaceae	
+SRR40191490	SRP727458	PRJNA1513480;SRP727458	CL_ff0d034891	SAMN62452031	CG_51fb5c9043	discovery	Medicago truncatula	tissue=leaf	cultivar=r108 | ecotype=r108 | genotype=r108 wild type	672.0	drought_or_osmotic	Fabaceae	
+SRR40191476	SRP727458	PRJNA1513480;SRP727458	CL_ff0d034891	SAMN62452029	CG_51fb5c9043	discovery	Medicago truncatula	tissue=leaf	cultivar=r108 | ecotype=r108 | genotype=r108 wild type	672.0	drought_or_osmotic	Fabaceae	
+SRR40191493	SRP727458	PRJNA1513480;SRP727458	CL_ff0d034891	SAMN62452020	CG_51fb5c9043	discovery	Medicago truncatula	tissue=leaf	cultivar=r108 | ecotype=r108 | genotype=r108 wild type	672.0	control	Fabaceae	
+SRR40191492	SRP727458	PRJNA1513480;SRP727458	CL_ff0d034891	SAMN62452021	CG_51fb5c9043	discovery	Medicago truncatula	tissue=leaf	cultivar=r108 | ecotype=r108 | genotype=r108 wild type	672.0	control	Fabaceae	
+SRR40191483	SRP727458	PRJNA1513480;SRP727458	CL_ff0d034891	SAMN62452022	CG_51fb5c9043	discovery	Medicago truncatula	tissue=leaf	cultivar=r108 | ecotype=r108 | genotype=r108 wild type	672.0	control	Fabaceae	
+SRR40712657	SRP737369	PRJNA1299623;SRP737369	CL_40e47389ea	SAMN63138747	CG_e6c8fcac25	validation	Musa acuminata	tissue=leaf	cultivar=mas		salt	Musaceae	
+SRR40712799	SRP737369	PRJNA1299623;SRP737369	CL_40e47389ea	SAMN63141965	CG_e6c8fcac25	validation	Musa acuminata	tissue=leaf	cultivar=mas		salt	Musaceae	
+SRR40712882	SRP737369	PRJNA1299623;SRP737369	CL_40e47389ea	SAMN63157986	CG_e6c8fcac25	validation	Musa acuminata	tissue=leaf	cultivar=mas		salt	Musaceae	
+SRR40712289	SRP737369	PRJNA1299623;SRP737369	CL_40e47389ea	SAMN63118735	CG_e6c8fcac25	validation	Musa acuminata	tissue=leaf	cultivar=mas		control	Musaceae	
+SRR40712290	SRP737369	PRJNA1299623;SRP737369	CL_40e47389ea	SAMN63125342	CG_e6c8fcac25	validation	Musa acuminata	tissue=leaf	cultivar=mas		control	Musaceae	
+SRR40712816	SRP737369	PRJNA1299623;SRP737369	CL_40e47389ea	SAMN63128457	CG_e6c8fcac25	validation	Musa acuminata	tissue=leaf	cultivar=mas		control	Musaceae	

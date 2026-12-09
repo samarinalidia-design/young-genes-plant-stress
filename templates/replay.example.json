@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "fresh_container": true,
+  "numeric_outputs_match": true,
+  "compared": [
+    {
+      "quantity": "primary estimate",
+      "frozen": 0.0,
+      "replayed": 0.0,
+      "tolerance": 1e-09
+    }
+  ],
+  "science_image_id": "sha256:...",
+  "inputs_sha256": {
+    "features.tsv": "SHA256",
+    "effects.tsv": "SHA256"
+  },
+  "controller_independent_replay": "passed",
+  "note": "Report failed honestly; status is 'passed' or 'failed'."
+}

@@ -1,0 +1,3216 @@
+[
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "DRR989938",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989938/DRR989938",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2428354782,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989939",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989939/DRR989939",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2354179759,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989940",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989940/DRR989940",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2711263619,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989941",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989941/DRR989941",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2518712703,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989942",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989942/DRR989942",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2593819813,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989943",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989943/DRR989943",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2533120613,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989929",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989929/DRR989929",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2891949662,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989930",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989930/DRR989930",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2595102369,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989931",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989931/DRR989931",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2380431705,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989932",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989932/DRR989932",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2724047902,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989933",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989933/DRR989933",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2612451939,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR989934",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR989934/DRR989934",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP017538",
+      "expected_bytes": 2556008994,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "DRR1191482",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191482/DRR1191482",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 1973545815,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191483",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191483/DRR1191483",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2071548732,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191484",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191484/DRR1191484",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2291085153,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191485",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191485/DRR1191485",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2307602840,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191486",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191486/DRR1191486",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2068242285,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191487",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191487/DRR1191487",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2071375040,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191488",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191488/DRR1191488",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2185626734,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191489",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191489/DRR1191489",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2215374240,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191490",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191490/DRR1191490",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2211162502,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191491",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191491/DRR1191491",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2042757725,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191492",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191492/DRR1191492",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2171828096,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191493",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191493/DRR1191493",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2173460761,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191494",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191494/DRR1191494",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2170119200,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191495",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191495/DRR1191495",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2061045254,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191496",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191496/DRR1191496",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2030595064,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191479",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191479/DRR1191479",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2161270976,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191480",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191480/DRR1191480",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2232235221,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191481",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191481/DRR1191481",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2000349148,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191500",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191500/DRR1191500",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2014039605,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191501",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191501/DRR1191501",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2179995429,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191502",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191502/DRR1191502",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2007759841,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191503",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191503/DRR1191503",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2098695187,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191504",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191504/DRR1191504",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 1980677417,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191505",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191505/DRR1191505",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 1975526544,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191506",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191506/DRR1191506",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2188852097,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191507",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191507/DRR1191507",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 1944316922,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191508",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191508/DRR1191508",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2236371242,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191509",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191509/DRR1191509",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2253984792,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191510",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191510/DRR1191510",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2011775233,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191511",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191511/DRR1191511",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2021668473,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191512",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191512/DRR1191512",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2248756860,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191513",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191513/DRR1191513",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2218527136,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191514",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191514/DRR1191514",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 1952982168,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191497",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191497/DRR1191497",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2208785452,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191498",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191498/DRR1191498",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 1989458748,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "DRR1191499",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/DRR1191499/DRR1191499",
+      "asset_type": "rna_fastq",
+      "source_study_id": "DRP020848",
+      "expected_bytes": 2096204987,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "ERR1864441",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864441/ERR1864441",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1595396156,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864442",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864442/ERR1864442",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1675350872,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864443",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864443/ERR1864443",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1714456569,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864453",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864453/ERR1864453",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1540445387,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864454",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864454/ERR1864454",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1394850623,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864455",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864455/ERR1864455",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1683665720,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864438",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864438/ERR1864438",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2378055180,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864439",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864439/ERR1864439",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2192977138,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864440",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864440/ERR1864440",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2276117442,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864444",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864444/ERR1864444",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2406819122,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864445",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864445/ERR1864445",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2231984239,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864446",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864446/ERR1864446",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2378421704,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864456",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864456/ERR1864456",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2046898854,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864457",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864457/ERR1864457",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2126852402,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864458",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864458/ERR1864458",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2411737109,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864447",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864447/ERR1864447",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2293225754,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864448",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864448/ERR1864448",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2059041307,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864449",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864449/ERR1864449",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2268897222,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864459",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864459/ERR1864459",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2216840593,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864460",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864460/ERR1864460",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2132581932,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864461",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864461/ERR1864461",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2536699321,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864450",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864450/ERR1864450",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2382307537,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864451",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864451/ERR1864451",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2196378564,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864452",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864452/ERR1864452",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2223795500,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864462",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864462/ERR1864462",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2284207088,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864463",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864463/ERR1864463",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2341970046,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864464",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864464/ERR1864464",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2423710776,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864468",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864468/ERR1864468",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1589344093,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864469",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864469/ERR1864469",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1644706578,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864470",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864470/ERR1864470",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1588382468,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864480",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864480/ERR1864480",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1160610876,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864481",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864481/ERR1864481",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1095761116,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864482",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864482/ERR1864482",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1189006786,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864465",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864465/ERR1864465",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2250437164,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864466",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864466/ERR1864466",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2510555294,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864467",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864467/ERR1864467",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2588209778,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864471",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864471/ERR1864471",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2435967765,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864472",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864472/ERR1864472",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2281672280,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864473",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864473/ERR1864473",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2524416355,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864483",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864483/ERR1864483",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1987681418,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864484",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864484/ERR1864484",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2414971396,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864485",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864485/ERR1864485",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2296763490,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864474",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864474/ERR1864474",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2094910151,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864475",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864475/ERR1864475",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1904388595,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864476",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864476/ERR1864476",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1862416698,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864486",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864486/ERR1864486",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1905994760,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864487",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864487/ERR1864487",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1936579255,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864488",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864488/ERR1864488",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1716227006,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864477",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864477/ERR1864477",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2511342859,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864478",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864478/ERR1864478",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2754720567,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864479",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864479/ERR1864479",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2312830058,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864489",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864489/ERR1864489",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2272578296,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864490",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864490/ERR1864490",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2244551988,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864491",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864491/ERR1864491",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2168616576,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864414",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864414/ERR1864414",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1533733399,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864415",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864415/ERR1864415",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1345922305,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864416",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864416/ERR1864416",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1478916987,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864426",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864426/ERR1864426",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1057741732,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864427",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864427/ERR1864427",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1072658125,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864428",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864428/ERR1864428",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1172878611,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864411",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864411/ERR1864411",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2175853341,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864412",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864412/ERR1864412",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2241540194,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864413",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864413/ERR1864413",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2586861695,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864417",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864417/ERR1864417",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2360225367,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864418",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864418/ERR1864418",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2233869048,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864419",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864419/ERR1864419",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2160142158,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864429",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864429/ERR1864429",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2990055582,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864430",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864430/ERR1864430",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2384429516,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864420",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864420/ERR1864420",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2025738208,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864421",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864421/ERR1864421",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1865400150,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864422",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864422/ERR1864422",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2140862739,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864432",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864432/ERR1864432",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1455027748,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864433",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864433/ERR1864433",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1660493263,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864434",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864434/ERR1864434",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 1805657969,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864423",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864423/ERR1864423",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2178135952,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864424",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864424/ERR1864424",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2387025706,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864425",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864425/ERR1864425",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2249999415,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864435",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864435/ERR1864435",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2201669424,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864436",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864436/ERR1864436",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2458695912,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "ERR1864437",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864437/ERR1864437",
+      "asset_type": "rna_fastq",
+      "source_study_id": "ERP021848",
+      "expected_bytes": 2150923972,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "SRR23501950",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23501950/SRR23501950",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP423106",
+      "expected_bytes": 2370145224,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR23501944",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23501944/SRR23501944",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP423106",
+      "expected_bytes": 1408284611,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR23501942",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23501942/SRR23501942",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP423106",
+      "expected_bytes": 1825350115,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR23501952",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23501952/SRR23501952",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP423106",
+      "expected_bytes": 1484088476,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR23501948",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23501948/SRR23501948",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP423106",
+      "expected_bytes": 2117901536,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR23501946",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR23501946/SRR23501946",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP423106",
+      "expected_bytes": 1912955566,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "SRR27050451",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050451/SRR27050451",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2201406279,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050450",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050450/SRR27050450",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2188914298,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050449",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050449/SRR27050449",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2094178442,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050441",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050441/SRR27050441",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2079480335,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050440",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050440/SRR27050440",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 1950759471,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050439",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050439/SRR27050439",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2004592307,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050455",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050455/SRR27050455",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2233684107,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050454",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050454/SRR27050454",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 1928232938,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050445",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050445/SRR27050445",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 1964411745,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050453",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050453/SRR27050453",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2216765622,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050452",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050452/SRR27050452",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2213729900,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050448",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050448/SRR27050448",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 1968721733,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050447",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050447/SRR27050447",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2456413059,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050446",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050446/SRR27050446",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2024363039,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050438",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050438/SRR27050438",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2046438741,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050444",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050444/SRR27050444",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 2079949029,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050443",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050443/SRR27050443",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 1964987035,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27050442",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27050442/SRR27050442",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP475721",
+      "expected_bytes": 1936669786,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "SRR27554390",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554390/SRR27554390",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 1924027689,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554389",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554389/SRR27554389",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2334318541,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554391",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554391/SRR27554391",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2083441320,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554388",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554388/SRR27554388",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2161533205,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554392",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554392/SRR27554392",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2061927510,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554387",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554387/SRR27554387",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2199300162,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554386",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554386/SRR27554386",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2067108990,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554385",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554385/SRR27554385",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2455674965,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554384",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554384/SRR27554384",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2013003500,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554401",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554401/SRR27554401",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2233141699,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554400",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554400/SRR27554400",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2208510478,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554397",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554397/SRR27554397",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2416067876,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554396",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554396/SRR27554396",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2478348334,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554398",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554398/SRR27554398",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2393629707,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554395",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554395/SRR27554395",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2324654679,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554399",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554399/SRR27554399",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2399653585,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554394",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554394/SRR27554394",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2367919860,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR27554393",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554393/SRR27554393",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP483818",
+      "expected_bytes": 2489316066,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "SRR33824011",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824011/SRR33824011",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 1890369896,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824010",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824010/SRR33824010",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 1891639992,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824009",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824009/SRR33824009",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 2089269377,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824008",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824008/SRR33824008",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 2137947150,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824007",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824007/SRR33824007",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 2148797060,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824006",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824006/SRR33824006",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 2120530120,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824019",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824019/SRR33824019",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 2043980256,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824018",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824018/SRR33824018",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 2017906538,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR33824012",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR33824012/SRR33824012",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP589820",
+      "expected_bytes": 2133970890,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "SRR39073918",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073918/SRR39073918",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2319023543,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073917",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073917/SRR39073917",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2148547478,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073916",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073916/SRR39073916",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2083059214,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073922",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073922/SRR39073922",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2069687319,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073921",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073921/SRR39073921",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2151935116,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073919",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073919/SRR39073919",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2082577612,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073925",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073925/SRR39073925",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2128015706,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073924",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073924/SRR39073924",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2150003779,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073923",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073923/SRR39073923",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2148049374,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073928",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073928/SRR39073928",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2189622253,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073927",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073927/SRR39073927",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2047428131,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39073926",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39073926/SRR39073926",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP708137",
+      "expected_bytes": 2084777620,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "SRR39575316",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575316/SRR39575316",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5677356397,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575315",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575315/SRR39575315",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5501447742,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575314",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575314/SRR39575314",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5557694194,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575336",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575336/SRR39575336",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5654410151,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575335",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575335/SRR39575335",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5687146674,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575324",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575324/SRR39575324",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5564667063,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575313",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575313/SRR39575313",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5497735321,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575312",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575312/SRR39575312",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5642896686,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR39575311",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39575311/SRR39575311",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP717202",
+      "expected_bytes": 5619991231,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stream_quant",
+  "reason": "technical_failure",
+  "selection_rationale": "Locked validation runs without a published raw-count matrix with verified crosswalk; reads processed one run at a time (SRA mirror object where listed, else ENA FASTQ with MD5).",
+  "consumer": {
+   "runtime": "python",
+   "script": "scripts/quant_one.py",
+   "args": [
+    "--manifest",
+    "{manifest}",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/{unit}",
+    "--unit",
+    "{unit}",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+   ],
+   "outputs": [
+    "quant/{unit}/gene_counts.tsv",
+    "quant/{unit}/fastp.json",
+    "quant/{unit}/salmon_meta_info.json",
+    "quant/{unit}/layout.json",
+    "quant/{unit}/vdb_validate.txt"
+   ],
+   "timeout_seconds": 14400
+  },
+  "units": [
+   {
+    "unit": "SRR40712657",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40712657/SRR40712657",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP737369",
+      "expected_bytes": 6863422234,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR40712799",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40712799/SRR40712799",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP737369",
+      "expected_bytes": 6975225791,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR40712882",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40712882/SRR40712882",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP737369",
+      "expected_bytes": 6852841919,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR40712289",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40712289/SRR40712289",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP737369",
+      "expected_bytes": 6677586617,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR40712290",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40712290/SRR40712290",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP737369",
+      "expected_bytes": 6764874807,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   },
+   {
+    "unit": "SRR40712816",
+    "downloads": [
+     {
+      "kind": "download",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR40712816/SRR40712816",
+      "asset_type": "rna_fastq",
+      "source_study_id": "SRP737369",
+      "expected_bytes": 6899354863,
+      "reason": "technical_failure",
+      "selection_rationale": "Locked validation run; NCBI SRA open-data mirror object (vdb-validate internal checksums), processed once by the frozen consumer."
+     }
+    ]
+   }
+  ]
+ }
+]

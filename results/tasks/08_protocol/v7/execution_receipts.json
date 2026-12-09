@@ -1,0 +1,23 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/test_consumer.py",
+          "status": "passed",
+          "outputs": {
+            "qc/consumer_test.json": "977b0cc6ae8dbe15ba42df017a40bf1e5cf5b26a14b4913467fde467e964135a"
+          }
+        }
+      ]
+    },
+    {
+      "call": 2,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

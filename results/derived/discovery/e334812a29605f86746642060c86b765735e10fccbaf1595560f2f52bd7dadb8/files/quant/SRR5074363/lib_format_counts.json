@@ -1,0 +1,26 @@
+{
+  "read_files": [
+    "/work/.scratch/q_SRR5074363/trim_1.fq.gz",
+    "/work/.scratch/q_SRR5074363/trim_2.fq.gz"
+  ],
+  "expected_format": "ISF",
+  "compatible_fragment_ratio": 0.9799791268973115,
+  "num_compatible_fragments": 36060876,
+  "num_incompatible_fragments": 736720,
+  "num_assigned_fragments": 36060876,
+  "num_frags_with_concordant_consistent_mappings": 32361192,
+  "num_frags_with_inconsistent_or_orphan_mappings": 4558664,
+  "strand_mapping_bias": 0.9877072216440801,
+  "IU": 0,
+  "ISF": 32361192,
+  "ISR": 402760,
+  "OU": 0,
+  "OSF": 0,
+  "OSR": 0,
+  "MU": 0,
+  "MSF": 0,
+  "MSR": 0,
+  "U": 0,
+  "SF": 2307634,
+  "SR": 1848270
+}

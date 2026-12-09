@@ -1,0 +1,23 @@
+{
+ "status": "PRE_FREEZE_DRAFT",
+ "revision": 2,
+ "purpose": "Offline derivation of effects (S07), independent primary recomputation (S08/S18), registered secondary sensitivities.",
+ "scripts": {
+  "derive_effects.py": {
+   "cli": "--group discovery|validation --manifest /work/dataset_manifest.json --features features.tsv --samples sample_manifest.tsv [--cohort-manifest cohort_manifest.tsv] [--contract contract.json] --out effects.tsv",
+   "inputs": ["dataset_manifest.json: entries kind=stream_quant, storage_group == group, unit = run accession (gene_counts.tsv, salmon_meta_info.json); alternatively request.source_study_id + request.asset_type in {expression_matrix, raw_counts}",
+              "features.tsv (frozen 03_age)", "sample_manifest.tsv (= 02_cohorts sample_contract.tsv format; condition = 'control' or the stress label)", "cohort_manifest.tsv (rows with cohort == group give runs, species, cluster, family, biological units)", "effects_from_counts.R (reference copy, unchanged)"],
+   "outputs": ["effects table (header of effects.template.tsv), blocks sorted by (species, contrast_id), genes sorted, full universe", "<out>_derivation_audit.json"],
+   "determinism": "no random numbers; DESeq2 deterministic; two runs compared byte-wise in pilot_replay.json",
+   "limits": "needs gene_counts.tsv per run from the stream_quant consumer scripts/quant_one.py of 04_discovery_rna; the salmon indices that consumer reads (/work/index, /work/plan/runs.tsv) are NOT frozen code and must be provided by task 08 for validation units (blocker to resolve in 08). Species without a features universe are listed as unprocessable, never zero-imputed. A validation run fails on any problem."
+  },
+  "independent_primary.py": {"cli": "--features F --effects E --contract C --out O", "output": "{\"estimate\": number|null}", "imports": "numpy, pandas only (no ygstress)"},
+  "prespecified_secondary.py": {"cli": "--features F --effects E --contract C --out-dir D [--tree-json T] [--strict-young FILE]",
+   "outputs": ["secondary_results.json", "denominators_unmatched.tsv"],
+   "content": ["S01-S07, S11, S12, S13 contract/comparator variants via the reference contrast estimator", "S10 leave-one-family-out", "S14 PGLS (lambda ML, Brownian, star; branch-length transform rho 0.5/1/2) and species-level measurement-error model", "continuous bounded log2fc difference and suppression endpoint", "age-error injection 10/20/30 percent (seeded), ancient>=450 Ma, audit-strict list hook", "min control expression 1.3, unmatched RD, P(induced|young), P(young|induced), lfc_se balance", "orthogroup/family-size contrast (reports unavailable when orthogroup is NA)", "plug-in power / equivalence table with 0.44 attenuation"]}
+ },
+ "helpers": {"effects_from_counts.R": "copy of /reference/science/effects_from_counts.R", "age_tree.py": "copy of 03_age/scripts/common.py (approximate calibrated node ages in Ma; only divergence_table() is used)", "replay_check.py": "pilot replay driver (not frozen with the package; produces pilot_replay.json)"},
+ "tree_note": "TimeTree is not on the controller's allowed host list, so no cited versioned TimeTree file could be fetched in this call. The PGLS uses the approximate 03_age node ages (hash in pilot_replay.json), declared approximate; sensitivity to branch-length transform and lambda is reported. A species_tree.json (pairs [a,b,Ma] + source) placed beside the scripts overrides it. Open item for a later call/owner decision.",
+ "pinned": {"reference_estimator": "/reference/ygstress/analysis.py (sha256 in pilot_replay.json versions)", "R_script": "effects_from_counts.R (sha256 in pilot_replay.json versions)", "python_stack": "numpy 2.5, pandas 3.0, scipy 1.18 (container); exact versions in pilot_replay.json", "R_stack": "R 4.4 + DESeq2 (exact versions in pilot_replay.json)", "seed": 20261128, "analysis_choices": "05_bias_pilot/analysis_choices.json revision 2 (sha256 in pilot_replay.json)", "features": "03_age/features.tsv (sha256 in pilot_replay.json)", "cohorts": "02_cohorts/cohort_manifest.tsv + sample_contract.tsv (sha256 in pilot_replay.json)", "discovery_effects": "04_discovery_rna/discovery_effects.tsv (sha256 in pilot_replay.json)"},
+ "upstream_open_items": ["03_age: Phoenix/Camellia features, S06 steps 2-5, mappability by genmap are in an owner revision request; effects/features hashes will change when redone and the replay must be rerun", "04_discovery_rna: v7 consumer reuse is requested; derive_effects uses the same derived cache"]
+}

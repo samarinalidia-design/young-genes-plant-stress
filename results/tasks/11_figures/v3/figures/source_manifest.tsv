@@ -1,0 +1,6 @@
+figure	source_data	sha256	upstream
+Fig. 1	figures/fig1_source.tsv	269f02202b31c997a3fdc3ff86f751bfea4b26c44fd60e472a25b193838517ad	10_synthesis/analysis/registered_tests.tsv; precision_and_scope.json; 08_protocol/cohort_manifest.tsv; features.tsv
+Fig. 2	figures/fig2_source.tsv	12c8d37326b2c5d7c4b21e55497939a5f5b283081f703692148ada422b91dc12	10_synthesis/analysis/registered_tests.tsv; precision_and_scope.json
+Fig. 3	figures/fig3_source.tsv	ffd3be6efedc7ff89876f75bc7a2e558a4c9fb6bd987416247d7c4a6eaeb7d9f	10_synthesis/analysis/registered_tests.tsv; precision_and_scope.json
+Fig. 4	figures/fig4_source.tsv	dd73c6bb885e067f59dd729f04a8fb64135199d305e31f0f85ab328047fd6dde	10_synthesis/analysis/registered_tests.tsv; precision_and_scope.json
+Fig. 5	figures/fig5_source.tsv	3373985ec23712d5010f2afa47ed20b53d8516aca2aa5fc7406505ee0dba72d3	10_synthesis/analysis/registered_tests.tsv; precision_and_scope.json

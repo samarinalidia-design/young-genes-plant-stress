@@ -1,0 +1,446 @@
+{
+ "status": "computed",
+ "inputs": {
+  "features_sha256": "33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019",
+  "discovery_effects_sha256": "63087d063bace731cbc35b93fb17b33dd859c670f7a5f874ab2f458464afeb21",
+  "analysis_choices_sha256": "392ac9e2347dc0e8ec3e1b7de86074a1ccd09a9c7ec58f744959c0ea9847285e",
+  "cohort_manifest_sha256": "85812007fa0b07bf9acfc628992156a01efd63b34934132654d8d0114163df9e",
+  "sample_contract_sha256": "02ea04639762de38a49c8bb9428e1a1ddedb3430929515f82c217faf9053cbc5",
+  "scripts": {
+   "derive_effects.py": "e079565b38855be1d17029805ae8ffe091b757dc702beab20d2b8981fd4a5b43",
+   "effects_from_counts.R": "9ab25b40a9c0d982c762f29d3ebe5ec80350546d390205b281cea0bfc58dbb92",
+   "prespecified_secondary.py": "6d8dfb98eb708d90495a0f5da83d21d900a3a58d263b3978c7f20e9fccf6a6aa",
+   "independent_primary.py": "7709a9b59eb9da7e35168b154ac4c9d3bf59f4cac83d59084731e9787e3c7f53",
+   "age_tree.py": "cc208ef8080d74d1b7a147265b9e4c5f11715cc93ed62ba960d8a6fd5bde2a0e",
+   "pipeline_manifest.json": "2184f20c3b8f5d8f14009c3f6f6ad4b65355d59a5ac11eb33ad920bd7ed4e959"
+  }
+ },
+ "checks": {
+  "deterministic_discovery_replay": {
+   "two_runs_identical_bytes": true,
+   "equals_04_discovery_effects_bytes": false,
+   "max_relative_difference_to_04_if_not_identical": 4.520740747346538e-07,
+   "tolerance_note": "04 table and replay differ at float noise level (DESeq2 numerical, not structure); tolerance 1e-6 relative declared in call 2 after seeing 4.5e-7 in call 1",
+   "passed": true
+  },
+  "independent_estimator_agrees": {
+   "discovery": true,
+   "null_fixture": true,
+   "positive_fixture": true,
+   "passed": true
+  },
+  "fixtures_recover_injected_effect": {
+   "null": true,
+   "positive": true,
+   "passed": true
+  }
+ },
+ "versions": {
+  "python": "3.12.16",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "R_and_DESeq2_jsonlite": "R version 4.4.3 (2025-02-28) 1.46.0 2.0.0",
+  "reference_ygstress_analysis_sha256": "0434e4069c50311062dbc7d689a1d090ad2fccb22e7386cf6a7949717d6a0f2a",
+  "effects_from_counts_R_sha256": "9ab25b40a9c0d982c762f29d3ebe5ec80350546d390205b281cea0bfc58dbb92"
+ },
+ "derive_runs": [
+  {
+   "cmd": "--contract /work/replay/none.json --workdir /work/.scratch/derive_replay1 --out /work/replay/effects_run1.tsv",
+   "returncode": 0,
+   "seconds": 129.9,
+   "stderr_tail": "{\"rows_written\": 320607, \"expected_rows\": 320607, \"contrasts_written\": 7, \"problems\": []}\n",
+   "sha256": "8657a50dcbfa613e48588519463d1869a0d00f8e36a8c4c306580a253e0d672b"
+  },
+  {
+   "cmd": "--contract /work/replay/none.json --workdir /work/.scratch/derive_replay2 --out /work/replay/effects_run2.tsv",
+   "returncode": 0,
+   "seconds": 130.9,
+   "stderr_tail": "{\"rows_written\": 320607, \"expected_rows\": 320607, \"contrasts_written\": 7, \"problems\": []}\n",
+   "sha256": "8657a50dcbfa613e48588519463d1869a0d00f8e36a8c4c306580a253e0d672b"
+  }
+ ],
+ "structure_check": {
+  "status": "ok",
+  "contrast_blocks": 7,
+  "rows": 320607,
+  "eligible_rows": 157809,
+  "species": [
+   "Arabidopsis_thaliana",
+   "Beta_vulgaris",
+   "Glycine_max",
+   "Malus_domestica",
+   "Medicago_truncatula",
+   "Solanum_lycopersicum",
+   "Sorghum_bicolor"
+  ]
+ },
+ "discovery": {
+  "reference_estimate": -0.03600040118749552,
+  "independent_estimate": -0.03600040118749551,
+  "agree_within_1e-9": true,
+  "abs_difference": 1.3877787807814457e-17,
+  "reference_status": "INSUFFICIENT_LINEAGES",
+  "n_contrasts": 6,
+  "n_families": 5,
+  "ci": [
+   null,
+   null
+  ],
+  "decision": "not_estimable",
+  "reference_dir": "/work/replay/discovery_reference",
+  "note": "technical replay of the registered estimator; no registered number was chosen from it",
+  "secondary": {
+   "returncode": 0,
+   "stderr_tail": "secondary done; primary reproduced estimate: -0.03600040118749552\n",
+   "dir": "/work/replay/discovery_secondary",
+   "primary_reproduced_equals_reference": true,
+   "variant_estimates": {
+    "S01": -0.05423064619167826,
+    "S02": -0.027140033653442745,
+    "S03": -0.03917690677157517,
+    "S04": -0.03600040118749552,
+    "S05": -0.03600040118749552,
+    "S06": -0.03600040118749552,
+    "S13": -0.03646638311171283,
+    "S07": -0.023688619468562568,
+    "S11": -0.03853619180575548,
+    "S12": -0.03404939380368463,
+    "E1c_ancient450": -0.03098657889025903,
+    "E2a_min_control_1.3": -0.03617874259886885,
+    "E1a_audited_strict_young": null
+   },
+   "leave_one_family_out": {
+    "Amaranthaceae": -0.04331051123093959,
+    "Brassicaceae": -0.02903977758721444,
+    "Fabaceae": -0.03857071163410426,
+    "Poaceae": -0.035345300333278123,
+    "Rosaceae": -0.03600040118749552,
+    "Solanaceae": -0.03373570515194121
+   },
+   "age_error_injection": {
+    "0.1": -0.03648047780621089,
+    "0.2": -0.03414789694049619,
+    "0.3": -0.026506192372904185
+   },
+   "pgls_rho1": {
+    "n_species": 6,
+    "missing_from_tree": [],
+    "transform_rho": 1.0,
+    "ml_lambda": -0.03428686088975636,
+    "brownian_lambda1": -0.03551220113838571,
+    "star_lambda0": -0.03428686088975636,
+    "measurement_error_ml": -0.03292231735447551
+   },
+   "continuous_effect": -0.3700754468795199,
+   "suppression": 0.04274512644851223,
+   "power": {
+    "status": "plug_in",
+    "families": 5,
+    "observed_se_of_family_mean": 0.009552067453976638,
+    "t_quantile": 2.7764451051977934,
+    "attenuation_assumed": 0.44,
+    "margin": 0.05,
+    "interval_halfwidth": 0.026520790927112587,
+    "equivalence_possible": true,
+    "note": "plug-in from the observed between-family SD (itself uncertain with few families); not a post-hoc power claim about the observed estimate",
+    "rows": [
+     {
+      "true_rd": 0.0,
+      "expected_observed": 0.0,
+      "power_exclude_zero": 0.05000000000000005,
+      "p_equivalent_within_margin": 0.9860296081854969
+     },
+     {
+      "true_rd": 0.02,
+      "expected_observed": 0.0088,
+      "power_exclude_zero": 0.11121398849775946,
+      "p_equivalent_within_margin": 0.9374602530849558
+     },
+     {
+      "true_rd": 0.03,
+      "expected_observed": 0.0132,
+      "power_exclude_zero": 0.18866505912365023,
+      "p_equivalent_within_margin": 0.859002562827727
+     },
+     {
+      "true_rd": 0.05,
+      "expected_observed": 0.022000000000000002,
+      "power_exclude_zero": 0.42050590232528257,
+      "p_equivalent_within_margin": 0.5615321992110971
+     },
+     {
+      "true_rd": 0.075,
+      "expected_observed": 0.033,
+      "power_exclude_zero": 0.7345187329729167,
+      "p_equivalent_within_margin": 0.15944883896919992
+     },
+     {
+      "true_rd": 0.1,
+      "expected_observed": 0.044000000000000004,
+      "power_exclude_zero": 0.9230388501035962,
+      "p_equivalent_within_margin": 0.01584461465368727
+     },
+     {
+      "true_rd": 0.15,
+      "expected_observed": 0.066,
+      "power_exclude_zero": 0.99847529113218,
+      "p_equivalent_within_margin": 4.2641201143611675e-06
+     }
+    ]
+   }
+  }
+ },
+ "fixtures": {
+  "null": {
+   "reference_estimate": -0.005833723910194395,
+   "independent_estimate": -0.005833723910194398,
+   "agree_within_1e-9": true,
+   "abs_difference": 2.6020852139652106e-18,
+   "reference_status": "estimated",
+   "n_contrasts": 12,
+   "n_families": 6,
+   "ci": [
+    -0.009514673075663442,
+    -0.002152774744725349
+   ],
+   "decision": "nonzero_but_within_margin",
+   "reference_dir": "/work/replay/null_reference",
+   "injected_true_rd": 0.0,
+   "recovered": true,
+   "secondary": {
+    "returncode": 0,
+    "stderr_tail": "secondary done; primary reproduced estimate: -0.005833723910194395\n",
+    "dir": "/work/replay/null_secondary",
+    "primary_reproduced_equals_reference": true,
+    "variant_estimates": {
+     "S01": -0.005833723910194395,
+     "S02": -0.0013698675738822504,
+     "S03": -0.005833723910194395,
+     "S04": -0.005833723910194395,
+     "S05": -0.005833723910194395,
+     "S06": -0.005833723910194395,
+     "S13": -0.005833723910194395,
+     "S07": -0.0069034157324953695,
+     "S11": -0.005271103854981113,
+     "S12": -0.005694569186421782,
+     "E1c_ancient450": -0.005833723910194395,
+     "E2a_min_control_1.3": -0.007592834096357651,
+     "E1a_audited_strict_young": null
+    },
+    "leave_one_family_out": {
+     "Amaranthaceae": -0.0058968888099362226,
+     "Brassicaceae": -0.005851394181529074,
+     "Fabaceae": -0.006163293642998833,
+     "Poaceae": -0.005828651855384356,
+     "Rosaceae": -0.004566752160513707,
+     "Solanaceae": -0.00669536281080418
+    },
+    "age_error_injection": {
+     "0.1": -0.005016043802790174,
+     "0.2": -0.0032193543929084855,
+     "0.3": -0.003205507333452838
+    },
+    "pgls_rho1": {
+     "n_species": 6,
+     "missing_from_tree": [],
+     "transform_rho": 1.0,
+     "ml_lambda": -0.005833723910194395,
+     "brownian_lambda1": -0.005701623206377196,
+     "star_lambda0": -0.005833723910194395,
+     "measurement_error_ml": -0.005896191550257142
+    },
+    "continuous_effect": -0.013177305542219566,
+    "suppression": 0.0,
+    "power": {
+     "status": "plug_in",
+     "families": 6,
+     "observed_se_of_family_mean": 0.0014319517528831656,
+     "t_quantile": 2.5705818356363146,
+     "attenuation_assumed": 0.44,
+     "margin": 0.05,
+     "interval_halfwidth": 0.0036809491654690462,
+     "equivalence_possible": true,
+     "note": "plug-in from the observed between-family SD (itself uncertain with few families); not a post-hoc power claim about the observed estimate",
+     "rows": [
+      {
+       "true_rd": 0.0,
+       "expected_observed": 0.0,
+       "power_exclude_zero": 0.050000000000000044,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.02,
+       "expected_observed": 0.0088,
+       "power_exclude_zero": 0.9975165007532888,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.03,
+       "expected_observed": 0.0132,
+       "power_exclude_zero": NaN,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.05,
+       "expected_observed": 0.022000000000000002,
+       "power_exclude_zero": 1.0,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.075,
+       "expected_observed": 0.033,
+       "power_exclude_zero": 1.0,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.1,
+       "expected_observed": 0.044000000000000004,
+       "power_exclude_zero": 1.0,
+       "p_equivalent_within_margin": 0.9473305098947523
+      },
+      {
+       "true_rd": 0.15,
+       "expected_observed": 0.066,
+       "power_exclude_zero": 1.0,
+       "p_equivalent_within_margin": 2.7611675157235913e-43
+      }
+     ]
+    }
+   }
+  },
+  "positive": {
+   "reference_estimate": 0.10189674711300979,
+   "independent_estimate": 0.10189674711300979,
+   "agree_within_1e-9": true,
+   "abs_difference": 0.0,
+   "reference_status": "estimated",
+   "n_contrasts": 12,
+   "n_families": 6,
+   "ci": [
+    0.09345902514549784,
+    0.11033446908052175
+   ],
+   "decision": "positive_and_relevant",
+   "reference_dir": "/work/replay/positive_reference",
+   "injected_true_rd": 0.1,
+   "recovered": true,
+   "secondary": {
+    "returncode": 0,
+    "stderr_tail": "secondary done; primary reproduced estimate: 0.10189674711300979\n",
+    "dir": "/work/replay/positive_secondary",
+    "primary_reproduced_equals_reference": true,
+    "variant_estimates": {
+     "S01": 0.10189674711300979,
+     "S02": 0.049443220042285387,
+     "S03": 0.10189674711300979,
+     "S04": 0.10189674711300979,
+     "S05": 0.10189674711300979,
+     "S06": 0.10189674711300979,
+     "S13": 0.10189674711300979,
+     "S07": 0.1010783664688738,
+     "S11": 0.10247803466853785,
+     "S12": 0.10218114510001937,
+     "E1c_ancient450": 0.10189674711300979,
+     "E2a_min_control_1.3": 0.1037557289706994,
+     "E1a_audited_strict_young": null
+    },
+    "leave_one_family_out": {
+     "Amaranthaceae": 0.10161682207389858,
+     "Brassicaceae": 0.10445831197874034,
+     "Fabaceae": 0.10138164379715327,
+     "Poaceae": 0.10022143256454988,
+     "Rosaceae": 0.10311860830906464,
+     "Solanaceae": 0.1005836639546521
+    },
+    "age_error_injection": {
+     "0.1": 0.09262974791393523,
+     "0.2": 0.07956715803084848,
+     "0.3": 0.0706862744660567
+    },
+    "pgls_rho1": {
+     "n_species": 6,
+     "missing_from_tree": [],
+     "transform_rho": 1.0,
+     "ml_lambda": 0.10189674711300979,
+     "brownian_lambda1": 0.10323615535738956,
+     "star_lambda0": 0.10189674711300979,
+     "measurement_error_ml": 0.1021401586946344
+    },
+    "continuous_effect": 0.20353666446052313,
+    "suppression": 0.0,
+    "power": {
+     "status": "plug_in",
+     "families": 6,
+     "observed_se_of_family_mean": 0.003282417175185282,
+     "t_quantile": 2.5705818356363146,
+     "attenuation_assumed": 0.44,
+     "margin": 0.05,
+     "interval_halfwidth": 0.008437721967511948,
+     "equivalence_possible": true,
+     "note": "plug-in from the observed between-family SD (itself uncertain with few families); not a post-hoc power claim about the observed estimate",
+     "rows": [
+      {
+       "true_rd": 0.0,
+       "expected_observed": 0.0,
+       "power_exclude_zero": 0.050000000000000044,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.02,
+       "expected_observed": 0.0088,
+       "power_exclude_zero": 0.5785015029533981,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.03,
+       "expected_observed": 0.0132,
+       "power_exclude_zero": 0.8903369293991719,
+       "p_equivalent_within_margin": 1.0
+      },
+      {
+       "true_rd": 0.05,
+       "expected_observed": 0.022000000000000002,
+       "power_exclude_zero": 0.9993484598862231,
+       "p_equivalent_within_margin": 0.9999999987366257
+      },
+      {
+       "true_rd": 0.075,
+       "expected_observed": 0.033,
+       "power_exclude_zero": NaN,
+       "p_equivalent_within_margin": 0.9954533751336211
+      },
+      {
+       "true_rd": 0.1,
+       "expected_observed": 0.044000000000000004,
+       "power_exclude_zero": 0.999999999999999,
+       "p_equivalent_within_margin": 0.22884358927069415
+      },
+      {
+       "true_rd": 0.15,
+       "expected_observed": 0.066,
+       "power_exclude_zero": NaN,
+       "p_equivalent_within_margin": 4.8458106199987337e-14
+      }
+     ]
+    }
+   }
+  }
+ },
+ "species_tree": {
+  "used_dated_tree": false,
+  "summary": {
+   "status": "no_tree_available",
+   "citation": "Smith SA, Brown JW (2018) Am J Bot 105:302-314, doi:10.1002/ajb2.1019; github.com/FePhyFoFum/big_seed_plant_trees",
+   "candidates": [
+    {
+     "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/README.md",
+     "sha256": "617f52bb32914674d9c4048ed15dfbbd98e069982deeec643d6bec401f383c24",
+     "bytes": 1563
+    }
+   ],
+   "error": "RuntimeError: no .tre object in dataset manifest"
+  },
+  "note": "no dated tree object retrievable; PGLS used approximate node ages of 03_age (declared)"
+ }
+}

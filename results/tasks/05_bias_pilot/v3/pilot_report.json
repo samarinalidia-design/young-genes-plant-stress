@@ -1,0 +1,12 @@
+{
+ "status": "complete",
+ "legacy_denominators": {
+  "artifact": "qc/legacy_denominators.tsv",
+  "reading": "Per discovery contrast on repaired inputs: P(young|induced)=0.005-0.046 vs base young share 0.007-0.035; P(induced|young)=0.033-0.240 vs P(induced|ancient)=0.064-0.159; crude ratio 0.48-2.42 (<1 in Malus, Medicago, Sorghum). Gene and orthogroup units coincide (orthogroup size ~1). A share of responsive genes that are young is not enrichment without the young base share; the legacy statistic P(young|response) is kept separate from P(response|young). Breadth and amplitude (median |log2FC| among induced young 1.6-3.7) are separate and not primary. Convention differences from the legacy 87% statistic are not a biological contradiction."
+ },
+ "estimator_check": "qc/fast_estimator_check.json: fast reimplementation equals reference contrast_estimate to <1e-16 for 7 contrasts.",
+ "overlap": "Rechecked on revised 03_age classes (overlap_power.tsv, qc/gate_summary.json): C_fine with gates 50/0.75/0.15 passes 6/7 contrasts, 5 families; Malus fails (SMD 0.29). Registered 6 families kept; shortfall in discovery is a limitation of overlap support. Simulation tables (qc/simulation_results.tsv, qc/revision_summary.json) come from revision 2 and depend on covariates/dispersion, not age labels; not rerun.",
+ "discovery_reading_not_used_for_choices": "qc/discovery_pilot_reading.json was run with the previous gate (50/0.80/0.15): 4 contrasts, 3 families, INSUFFICIENT_LINEAGES, not_estimable. This prompted the covariate-only revision of coverage to 0.75 and families to 5; the RD values (all negative, -0.02 to -0.05) were not the basis of this choice and are not interpreted.",
+ "simulation": "overlap_power.tsv / qc/revision_summary.json: known-null CI excludes 0 in 0.04-0.08 (nominal 0.05); injected RD recovered with attenuation ratio ~0.44 (0.39-0.50). Power to exclude zero at true RD 0.05: 0.61 (G=5), 0.71 (G=6), 0.86 (G=8), 0.97 (G=12). P(positive_and_relevant at margin 0.05)=0 for true RD<=0.05. Null equivalence within 0.05 at G=6: 0.83-1.0.",
+ "caveat": "Simulated observed-scale RD is attenuated ~0.44x relative to injected delta; powers refer to observed scale. Family-level dependence (tau) and 5 families make intervals wide. Detection-power, downsampling and age-misclassification sensitivities are in overlap_power.tsv."
+}

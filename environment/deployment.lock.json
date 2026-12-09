@@ -1,0 +1,23 @@
+{
+  "claude_code_version": "2.1.332",
+  "base_images": {
+    "node": "node@sha256:7c400d78797d8cbe3f6bb21d2227b86af4cd24b0014cc9f62ff989cc16de988e",
+    "python": "python@sha256:5f0cc9bc924d72614831d2b1575de5d7c4114609a0d42ca60dfc2f0abca10dd6",
+    "mamba": "mambaorg/micromamba@sha256:e1476182cd40eb1f7c0cfae4adec9bfd78f3d7f05c61368306abfdc8939c1198"
+  },
+  "built_image_ids": {
+    "claude": "sha256:93a74ac43ec24b04bc10b049347a563ad7c664a99960edae8b2e31babe1636f4",
+    "science": "sha256:9e88402dacbb98b4434ead33455674fc236db8accdf69ff49fa225ed6087154d"
+  },
+  "bio_lock_sha256": "1ee2ca5b979483f478b615d1fb17cdc6b70d20f0351c20a84d34cd08861e2324",
+  "pip_lock_sha256": "00771f137dbd8d43481f1bb9c9e3d7e392d2d0edd051b7e2223f74c78514f3b8",
+  "optional_tools_not_installed": [],
+  "sra_layer": {
+    "date": "2026-12-03",
+    "base_science_image": "sha256:41b72a3af3c92f3ec148b918e4e3fb95fc2fa6323e9085e232ef64a77039050c",
+    "dockerfile": "environment/Dockerfile.science-sra",
+    "sra_lock_sha256": "dbce6746e03254c13cf9a8a567faa95ab676138912fad13b7acb7ef1d1805709",
+    "sra_tools": "3.4.1",
+    "build": "docker build -f environment/Dockerfile.science-sra --build-arg BASE_IMAGE=yg-science:locked -t yg-science:sra ."
+  }
+}

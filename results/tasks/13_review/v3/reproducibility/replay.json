@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "fresh_container": true,
+  "numeric_outputs_match": true,
+  "compared": [
+    {"quantity": "primary estimate (reference estimator rerun)", "frozen": -0.022579457739513427, "replayed": -0.022579457739513427, "tolerance": 1e-09},
+    {"quantity": "primary estimate (frozen independent_primary.py)", "frozen": -0.022579457739513427, "replayed": -0.02257945773951341, "tolerance": 1e-09},
+    {"quantity": "primary estimate (reviewer's own family-mean aggregation of contrast_estimates.tsv)", "frozen": -0.022579457739513427, "replayed": -0.022579457739513403, "tolerance": 1e-09},
+    {"quantity": "primary 95% t-CI low", "frozen": -0.04950504850348862, "replayed": -0.04950504850348862, "tolerance": 1e-09},
+    {"quantity": "primary 95% t-CI high", "frozen": 0.004346133024461768, "replayed": 0.004346133024461768, "tolerance": 1e-09},
+    {"quantity": "decision category", "frozen": "equivalent_within_margin", "replayed": "equivalent_within_margin", "tolerance": 0},
+    {"quantity": "n families / contrasts / clusters / species, df", "frozen": "9/22/13/9, df 8", "replayed": "9/22/13/9, df 8", "tolerance": 0},
+    {"quantity": "primary_result.json sha256", "frozen": "6570ee65b963f4a277d2d436a1c6a560edcea8a3a52658908dad313bfab0d367", "replayed": "6570ee65b963f4a277d2d436a1c6a560edcea8a3a52658908dad313bfab0d367", "tolerance": 0},
+    {"quantity": "contrast_estimates.tsv sha256 (24 rows)", "frozen": "e90da030842f8c2ffacebfbc1e74022004da004983bcc4342953f93e93f4f34e", "replayed": "e90da030842f8c2ffacebfbc1e74022004da004983bcc4342953f93e93f4f34e", "tolerance": 0},
+    {"quantity": "registered_tests.tsv (48 rows), precision_and_scope.json, claims.json, sensitivity_manifest.json from frozen synthesize.py (sha256 26863d93...)", "frozen": "accepted 10_synthesis files", "replayed": "byte-identical", "tolerance": 0},
+    {"quantity": "fig1-fig5 source TSVs (186/14/27/28/7 rows) and PNGs from revised make_figures_patched.py (sha256 de488559...)", "frozen": "accepted revised 11_figures files", "replayed": "byte-identical; captions identical; SVG/PDF differ only in embedded metadata (not compared numerically)", "tolerance": 0},
+    {"quantity": "11_figures manifest sha256 entries (25)", "frozen": "manifest.json", "replayed": "25/25 match; visually_reviewed true x5", "tolerance": 0},
+    {"quantity": "revised article (sha256 1abba5e8...) claims_to_text rows (11)", "frozen": "claims_to_text.tsv", "replayed": "11/11 verbatim and equal to source; 67/77 decimals traced to analysis sources; 10 untraced are software versions (checked against runtime/tools.json), thresholds 0.75 and 0.585, and the 08_protocol consumer correlation 0.946", "tolerance": 1e-08}
+  ],
+  "science_image_id": "not exposed inside the job container (no image digest visible); container hostname a54350611d7b, Python 3.12.16, numpy 2.5.3, pandas 3.0.5, runtime/tools.json sha256 4306e600400e8659581e7d9c93a65205f75aa5f085d9cead0cfc0eab8bfdf501",
+  "inputs_sha256": {
+    "features.tsv": "33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019",
+    "effects.tsv": "bcdd6c77c69a5dc5fb945d432279506c27ca5e6d6ea827a22cb7cd451ddcdbb2",
+    "contract.json": "5b65ce08d8b40f9023705d190c6213fee2f052c1d8dfce41521855c4b5b92303",
+    "independent_primary.py": "7709a9b59eb9da7e35168b154ac4c9d3bf59f4cac83d59084731e9787e3c7f53",
+    "reference ygstress analysis code": "0434e4069c50311062dbc7d689a1d090ad2fccb22e7386cf6a7949717d6a0f2a",
+    "synthesize.py": "26863d93e35c2c787bd429b60a07e5c2ac1475ed96feb0a1f9f0d2070a3e781a",
+    "make_figures_patched.py": "de48855922ef15a15adc9cf37622ca7d552ad91b555fb3865b768b496e261a85",
+    "release/independent_replay.json": "e927f0f31e7a9ca29b0eecf364e55c864d1c48fc42983cc9783b057071ea9bcb",
+    "release/receipt.json": "623a6654143bf22525497133c6dd5c1a776574c0e8767c55ae755929c9f60927",
+    "manuscript/article.md": "1abba5e8fda6401056dcf670a41f828a25ae3845ae68c35d17c58b7db36553fe"
+  },
+  "controller_independent_replay": "passed",
+  "note": "v3: three jobs (call 1) ran in fresh containers; outputs read in call 2: reproducibility/replay_primary.json, replay_figures.json, text_trace.json. Max |diff| vs release 2.4e-17 (tolerance 1e-9). The controller's release/independent_replay.json passed (|diff| 1.7e-17 at its tolerance of 1e-6) and agrees with this replay. Revision items F1 (Fig. 2 observed-scale qualifier) and A3 (Fig. 5 symmetry) were detected in the regenerated captions. Replay reproduces the computation only. It does not validate age assignment, quantification or the 0.44 attenuation assumption."
+}

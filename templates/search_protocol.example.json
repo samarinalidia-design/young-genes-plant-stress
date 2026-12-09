@@ -1,0 +1,37 @@
+{
+  "species_rule": {
+    "lineage": "land plants",
+    "assembly": "chromosome- or scaffold-level with a pinned release",
+    "annotation": "public gene models with CDS and proteins",
+    "target_families": 6,
+    "note": "rule only; no species is chosen for its results"
+  },
+  "stress_classes": [
+    "cold",
+    "drought_or_osmotic",
+    "salt",
+    "heat",
+    "nutrient_deficiency"
+  ],
+  "queries": [
+    {
+      "kind": "ncbi_search",
+      "db": "gds",
+      "query": "REPLACE",
+      "retmax": 200,
+      "paging": "retstart += retmax until exhausted or 1000 records"
+    }
+  ],
+  "inclusion": [
+    "matched untreated control from the same experiment",
+    "at least three biological units per group",
+    "complete raw counts with provenance or raw reads"
+  ],
+  "exclusion": [
+    "DEG-only tables",
+    "pooled samples without replicates",
+    "treatment confounded with batch"
+  ],
+  "replicate_definition": "independent plants or independently grown pools; lanes and re-sequenced libraries are technical",
+  "stopping_rule": "all registered queries executed for all candidate species"
+}

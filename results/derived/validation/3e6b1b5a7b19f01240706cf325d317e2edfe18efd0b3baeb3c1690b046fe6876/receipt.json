@@ -1,0 +1,43 @@
+{
+  "unit": "ERR1864442",
+  "group": "validation",
+  "key": "3e6b1b5a7b19f01240706cf325d317e2edfe18efd0b3baeb3c1690b046fe6876",
+  "script": "scripts/quant_one.py",
+  "script_sha256": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+  "runtime": "python",
+  "args": [
+    "--manifest",
+    "/work/.stream/ERR1864442.json",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/ERR1864442",
+    "--unit",
+    "ERR1864442",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+  ],
+  "outputs": {
+    "quant/ERR1864442/gene_counts.tsv": "73f1ffd27e373bc7c319dbb095ed551ab844ccbc01569641aeb74523b7c1b542",
+    "quant/ERR1864442/fastp.json": "e9918b0bcbf2913c0862e7f8c09e379f8b5a2ae1be76c183ecff915ee75f3619",
+    "quant/ERR1864442/salmon_meta_info.json": "fa1ed718b23cbb854843e58bca4e0004c12770f02544ac30d9d479e3b0c3d0a4",
+    "quant/ERR1864442/layout.json": "8c33e998eb9d3b938cdead86cbb233cc9c60220af8e9b2027082891a74153d57",
+    "quant/ERR1864442/vdb_validate.txt": "71407b698b732022723ebbd25692222bbcd6d078c6a0d38a3591f278862964c5"
+  },
+  "sources": [
+    {
+      "key": "1f48713041393120deec91dd9472e882226fd05a621067d0b67a91aac084ff53",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR1864442/ERR1864442",
+      "accession": null,
+      "expected_md5": null,
+      "sha256": "a8ec689874013ce31777cc524fbd9fe0dfd2ef09ec69e4501b3f712fcb3f3a8c",
+      "bytes": 1675350872,
+      "upstream_checksum_verified": false
+    }
+  ],
+  "derived_utc": "2026-12-07T16:49:59.842447+00:00",
+  "task": "09_confirmation",
+  "phase": "validation"
+}

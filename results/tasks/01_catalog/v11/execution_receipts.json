@@ -1,0 +1,56 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [
+        {
+          "key": "cdfb150d2b418de8a8231e228d8424ed33d3b0316976405b8649e9331a73abbb",
+          "sha256": "cb78174f18eeaccdbda4504059cdfc708c10bd8ecd35fa70091e749de01c390b",
+          "bytes": 121961,
+          "kind": "protocol_harvest",
+          "reason": "missing_metadata",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "source_host": "controller",
+          "request": {
+            "kind": "protocol_harvest",
+            "reason": "missing_metadata",
+            "selection_rationale": "registered search protocol"
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-11-29T20:27:15.196685+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/cdfb150d2b418de8a8231e228d8424ed33d3b0316976405b8649e9331a73abbb.json",
+          "queries": 144,
+          "failed_requests": 0,
+          "metadata_file": "/work/incoming/cdfb150d2b418de8a8231e228d8424ed33d3b0316976405b8649e9331a73abbb.json"
+        }
+      ],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/parse_harvest.py",
+          "status": "passed",
+          "outputs": {
+            "archive_catalog.tsv": "e7a715a1f23803c6e8f2f36fbe5d8801fa972a06723e99d47418ec5d405cb3ab",
+            "search_audit.json": "db65dd3add78058b6bde20419a234b83871c3e07f2a0453bd5a45cb65c655c1b",
+            "missing_fields.json": "d1b72a141e37efd6ae7982298b5062927b4640c083bc2aa886f25e42892a496b"
+          }
+        },
+        {
+          "job": 1,
+          "script": "scripts/check_catalog.py",
+          "status": "passed",
+          "outputs": {
+            "qc/accession_check.json": "2c826a22c3b4ea940e8d3f95bb1c341b631f367809dcb827a25fc151427ecd45"
+          }
+        }
+      ]
+    },
+    {
+      "call": 2,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

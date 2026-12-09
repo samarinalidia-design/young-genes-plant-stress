@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-06T20:25:50.901462+00:00",
+  "data": "discovery",
+  "derivation": {
+    "status": "ok",
+    "contrast_blocks": 7,
+    "rows": 320607,
+    "eligible_rows": 157809,
+    "species": [
+      "Arabidopsis_thaliana",
+      "Beta_vulgaris",
+      "Glycine_max",
+      "Malus_domestica",
+      "Medicago_truncatula",
+      "Solanum_lycopersicum",
+      "Sorghum_bicolor"
+    ]
+  },
+  "reference_status": "INSUFFICIENT_LINEAGES",
+  "reference_estimate": -0.03600040118749552,
+  "independent": {
+    "status": "passed",
+    "reference_estimate": -0.03600040118749552,
+    "independent_estimate": -0.03600040118749551,
+    "absolute_difference": 1.3877787807814457e-17,
+    "tolerance": 1e-06
+  }
+}

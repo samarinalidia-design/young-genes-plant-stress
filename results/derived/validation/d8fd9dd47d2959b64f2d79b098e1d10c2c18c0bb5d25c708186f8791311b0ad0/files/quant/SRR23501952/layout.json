@@ -1,0 +1,30 @@
+{
+ "unit": "SRR23501952",
+ "species": "Beta_vulgaris",
+ "id_type": "bracket_gene",
+ "files": 1,
+ "sra_xml_layout": "PAIRED",
+ "vdb_dump_layout": "SINGLE",
+ "vdb_dump_bio_reads_per_spot": {
+  "1": 1000
+ },
+ "vdb_dump_head": " READ_LEN: 141, 0\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_TECHNICAL\n\n READ_LEN: 141, 0\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_TECHNICAL\n\n READ_LEN: 141, 0\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_TECHNICAL\n\n READ_LEN: 141, 0\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_TECHNICAL\n\n READ_LEN: 77, 0\nREAD_TYPE: SRA_READ_TYPE_BIOLOGICAL, SRA_READ_TYPE_TECHNICAL\n\n ",
+ "layout_source": "vdb_dump",
+ "layout_disagreement": true,
+ "fastp_args": [
+  "--stdin",
+  "-o",
+  "/work/.scratch/SRR23501952_t1.fq.gz",
+  "-j",
+  "/work/quant/SRR23501952/fastp.json",
+  "-h",
+  "/work/.scratch/SRR23501952_fastp.html",
+  "-z",
+  "1",
+  "-w",
+  "4",
+  "--adapter_sequence",
+  "AGATCGGAAGAGCACACGTCTGAACTCCAGTCA"
+ ],
+ "paired": false
+}

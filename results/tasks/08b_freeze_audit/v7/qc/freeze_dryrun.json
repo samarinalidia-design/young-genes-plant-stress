@@ -1,0 +1,913 @@
+{
+ "inputs_sha256": {
+  "age_tree.py": "cc208ef8080d74d1b7a147265b9e4c5f11715cc93ed62ba960d8a6fd5bde2a0e",
+  "cohort_manifest.tsv": "85812007fa0b07bf9acfc628992156a01efd63b34934132654d8d0114163df9e",
+  "contract.proposed.json": "86ebf31af841992a6d1a8beabe73e8b0cc3da7531d50f0d44c156712b4a0da74",
+  "derivation_job.json": "54d4a7d3f3a73c1eff7d4ffeb7c4056696af20d93767767b2c66635f5b41d2c0",
+  "derive_effects.py": "c2528008536a8acda6b3d0da93e033ead6f7d85db7b24bc7014c0b0fcf2b398d",
+  "effects_from_counts.R": "9ab25b40a9c0d982c762f29d3ebe5ec80350546d390205b281cea0bfc58dbb92",
+  "features.tsv": "33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019",
+  "independent_primary.py": "7709a9b59eb9da7e35168b154ac4c9d3bf59f4cac83d59084731e9787e3c7f53",
+  "index_plan.json": "b0769a4dc99d3cc75a71eab53c487c663e2e13640eb9ca85096bcc46df51a1f2",
+  "prespecified_secondary.py": "6d8dfb98eb708d90495a0f5da83d21d900a3a58d263b3978c7f20e9fccf6a6aa",
+  "protocol.md": "69f64301896de06249c06e98d7b1f2cdf108664153a0a8b7051701eaa8ca336d",
+  "rehearsal.json": "76173db9251df4e27fc59ab212ed433835cb5147a02105358c174722b29c341f",
+  "sample_manifest.tsv": "02ea04639762de38a49c8bb9428e1a1ddedb3430929515f82c217faf9053cbc5",
+  "scripts/quant_one.py": "8a490c50309c18ac67932602e26c8f5b7fb7446fec0e8a57b5aa0196dd7a37d4",
+  "validation_downloads.json": "cd9e8ae986db3959b62fbee2e46fda4ac77401f58dd1beb6cccc17664a952043"
+ },
+ "cohort_manifest_equals_02": true,
+ "features_sha_equals_contract_text": true,
+ "result_like_files_in_package": [],
+ "zea_universe_composition": {
+  "intermediate|1": 9382,
+  "ancient|1": 21235,
+  "young|0": 41,
+  "young|1": 2727,
+  "unresolved|0": 15695,
+  "unresolved|1": 516,
+  "ancient|0": 263,
+  "intermediate|0": 140
+ },
+ "validation": {
+  "n_contrasts": 24,
+  "families": [
+   "Amaranthaceae",
+   "Asteraceae",
+   "Brassicaceae",
+   "Fabaceae",
+   "Musaceae",
+   "Poaceae",
+   "Rosaceae",
+   "Rutaceae",
+   "Salicaceae",
+   "Vitaceae"
+  ],
+  "studies": [
+   "DRP017538",
+   "DRP020848",
+   "ERP021848",
+   "SRP423106",
+   "SRP475721",
+   "SRP483818",
+   "SRP589820",
+   "SRP708137",
+   "SRP717202",
+   "SRP737369"
+  ],
+  "problems": [],
+  "rules": {
+   "single_time": 23,
+   "pooled_unannotated_control_time": 1
+  },
+  "contrasts": [
+   {
+    "species": "Glycine_max",
+    "contrast_id": "CL_3aa061eb42_drought_or_osmotic",
+    "study": "DRP017538",
+    "family": "Fabaceae",
+    "n_control": 6,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_bde49837b9"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Helianthus_annuus",
+    "contrast_id": "CL_33e491b863_salt",
+    "study": "DRP020848",
+    "family": "Asteraceae",
+    "n_control": 3,
+    "n_treated": 15,
+    "rule": "single_time",
+    "times": [
+     "336.0"
+    ],
+    "control_groups": [
+     "CG_5820e54e6f"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Helianthus_annuus",
+    "contrast_id": "CL_cea0e35d5a_salt",
+    "study": "DRP020848",
+    "family": "Asteraceae",
+    "n_control": 3,
+    "n_treated": 15,
+    "rule": "single_time",
+    "times": [
+     "336.0"
+    ],
+    "control_groups": [
+     "CG_30ed8020d1"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_8d5842c3ad_cold",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_6eb99ee419"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_8d5842c3ad_drought_or_osmotic",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_6eb99ee419"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_8d5842c3ad_heat",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_6eb99ee419"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_8d5842c3ad_salt",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_6eb99ee419"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2b042c13b4_cold",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_571a89a0e7"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2b042c13b4_drought_or_osmotic",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_571a89a0e7"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2b042c13b4_heat",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_571a89a0e7"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2b042c13b4_salt",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_571a89a0e7"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2c4aa9aebe_cold",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_a0a6adf35d"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2c4aa9aebe_drought_or_osmotic",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 5,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_a0a6adf35d"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2c4aa9aebe_heat",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_a0a6adf35d"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Populus_trichocarpa",
+    "contrast_id": "CL_2c4aa9aebe_salt",
+    "study": "ERP021848",
+    "family": "Salicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_a0a6adf35d"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Beta_vulgaris",
+    "contrast_id": "CL_4fc7121b4d_salt",
+    "study": "SRP423106",
+    "family": "Amaranthaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     "16.0"
+    ],
+    "control_groups": [
+     "CG_7935c764a4"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Vitis_vinifera",
+    "contrast_id": "CL_5047c8d0db_salt",
+    "study": "SRP475721",
+    "family": "Vitaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     "96.0"
+    ],
+    "control_groups": [
+     "CG_40c3e5aa31"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Vitis_vinifera",
+    "contrast_id": "CL_383be3cb5c_salt",
+    "study": "SRP475721",
+    "family": "Vitaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     "168.0"
+    ],
+    "control_groups": [
+     "CG_8d915f5704"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Citrus_sinensis",
+    "contrast_id": "CL_439dd21035_drought_or_osmotic",
+    "study": "SRP483818",
+    "family": "Rutaceae",
+    "n_control": 9,
+    "n_treated": 9,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_ca28ef8213"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Brassica_napus",
+    "contrast_id": "CL_2da8c3186a_salt",
+    "study": "SRP589820",
+    "family": "Brassicaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "single_time",
+    "times": [
+     "720.0"
+    ],
+    "control_groups": [
+     "CG_ddafd65cea"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Malus_domestica",
+    "contrast_id": "CL_6ea5343c8e_cold",
+    "study": "SRP708137",
+    "family": "Rosaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_1d9d62d97b"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Malus_domestica",
+    "contrast_id": "CL_98ab65947d_cold",
+    "study": "SRP708137",
+    "family": "Rosaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_8a5a676da2"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Zea_mays",
+    "contrast_id": "CL_2b20745e10_drought_or_osmotic",
+    "study": "SRP717202",
+    "family": "Poaceae",
+    "n_control": 3,
+    "n_treated": 6,
+    "rule": "pooled_unannotated_control_time",
+    "times": [
+     "",
+     "240.0",
+     "312.0"
+    ],
+    "control_groups": [
+     "CG_3c4eb74803"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Musa_acuminata",
+    "contrast_id": "CL_40e47389ea_salt",
+    "study": "SRP737369",
+    "family": "Musaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_e6c8fcac25"
+    ],
+    "problems": []
+   }
+  ]
+ },
+ "discovery": {
+  "n_contrasts": 7,
+  "families": [
+   "Amaranthaceae",
+   "Brassicaceae",
+   "Fabaceae",
+   "Poaceae",
+   "Rosaceae",
+   "Solanaceae"
+  ],
+  "studies": [
+   "DRP016973",
+   "SRP360883",
+   "SRP423168",
+   "SRP550025",
+   "SRP684638",
+   "SRP707346",
+   "SRP727458"
+  ],
+  "problems": [
+   [
+    "SRR5074358",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074362",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074363",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074368",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074370",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074371",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074360",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074361",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR5074365",
+    "Coffea_canephora",
+    "no universe"
+   ],
+   [
+    "SRR26901267",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901266",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901258",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901261",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901260",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901259",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901264",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901263",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901262",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901269",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901268",
+    "Picea_abies",
+    "no universe"
+   ],
+   [
+    "SRR26901265",
+    "Picea_abies",
+    "no universe"
+   ],
+   "CL_33c0cb6645_heat: species not in index_plan",
+   "CL_c0cc657915_drought_or_osmotic: species not in index_plan",
+   "CL_21d138ab04_salt: species not in index_plan",
+   "CL_ff0d034891_drought_or_osmotic: species not in index_plan"
+  ],
+  "rules": {
+   "single_time": 7
+  },
+  "contrasts": [
+   {
+    "species": "Arabidopsis_thaliana",
+    "contrast_id": "CL_33c0cb6645_heat",
+    "study": "DRP016973",
+    "family": "Brassicaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     "168.0"
+    ],
+    "control_groups": [
+     "CG_b357afdf83"
+    ],
+    "problems": [
+     "species not in index_plan"
+    ]
+   },
+   {
+    "species": "Sorghum_bicolor",
+    "contrast_id": "CL_c0cc657915_drought_or_osmotic",
+    "study": "SRP360883",
+    "family": "Poaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_3439008614"
+    ],
+    "problems": [
+     "species not in index_plan"
+    ]
+   },
+   {
+    "species": "Beta_vulgaris",
+    "contrast_id": "CL_6b22db313c_salt",
+    "study": "SRP423168",
+    "family": "Amaranthaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     "16.0"
+    ],
+    "control_groups": [
+     "CG_9e0bf7a306"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Malus_domestica",
+    "contrast_id": "CL_3f2cbe2271_cold",
+    "study": "SRP550025",
+    "family": "Rosaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_c393582594"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Solanum_lycopersicum",
+    "contrast_id": "CL_21d138ab04_salt",
+    "study": "SRP684638",
+    "family": "Solanaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_beecda8309"
+    ],
+    "problems": [
+     "species not in index_plan"
+    ]
+   },
+   {
+    "species": "Glycine_max",
+    "contrast_id": "CL_82b015fb32_drought_or_osmotic",
+    "study": "SRP707346",
+    "family": "Fabaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     ""
+    ],
+    "control_groups": [
+     "CG_cdbb6b58be"
+    ],
+    "problems": []
+   },
+   {
+    "species": "Medicago_truncatula",
+    "contrast_id": "CL_ff0d034891_drought_or_osmotic",
+    "study": "SRP727458",
+    "family": "Fabaceae",
+    "n_control": 3,
+    "n_treated": 3,
+    "rule": "single_time",
+    "times": [
+     "672.0"
+    ],
+    "control_groups": [
+     "CG_51fb5c9043"
+    ],
+    "problems": [
+     "species not in index_plan"
+    ]
+   }
+  ]
+ },
+ "validation_cohort_studies": [
+  "DRP017538",
+  "DRP020848",
+  "ERP021848",
+  "SRP423106",
+  "SRP475721",
+  "SRP483818",
+  "SRP589820",
+  "SRP708137",
+  "SRP717202",
+  "SRP737369"
+ ],
+ "validation_cohort_families": [
+  "Amaranthaceae",
+  "Asteraceae",
+  "Brassicaceae",
+  "Fabaceae",
+  "Musaceae",
+  "Poaceae",
+  "Rosaceae",
+  "Rutaceae",
+  "Salicaceae",
+  "Vitaceae"
+ ],
+ "expected_vs_enumerated": {
+  "expected": 24,
+  "expected_unique": true,
+  "enumerated": 24,
+  "expected_not_enumerated": [],
+  "enumerated_not_expected": [],
+  "expected_in_discovery": []
+ },
+ "validation_downloads": {
+  "entries": 10,
+  "units": 206,
+  "unique_units": 206,
+  "units_eq_validation_runs": true,
+  "units_not_validation": [],
+  "validation_runs_missing": [],
+  "studies": [
+   "DRP017538",
+   "DRP020848",
+   "ERP021848",
+   "SRP423106",
+   "SRP475721",
+   "SRP483818",
+   "SRP589820",
+   "SRP708137",
+   "SRP717202",
+   "SRP737369"
+  ],
+  "asset_types": {
+   "rna_fastq": 206
+  },
+  "consumers": [
+   "scripts/quant_one.py"
+  ],
+  "consumers_frozen": true,
+  "defects": [],
+  "units_per_species": {
+   "Glycine_max": 12,
+   "Helianthus_annuus": 36,
+   "Populus_trichocarpa": 80,
+   "Beta_vulgaris": 6,
+   "Vitis_vinifera": 18,
+   "Citrus_sinensis": 18,
+   "Brassica_napus": 9,
+   "Malus_domestica": 12,
+   "Zea_mays": 9,
+   "Musa_acuminata": 6
+  },
+  "unit_species_without_index_plan": []
+ },
+ "index_coverage_by_age": {
+  "Beta_vulgaris": {
+   "fasta_sha256": "3a83f16aa774760d7137e4f879d9fadd19f2975301137fb469457e044b65a240",
+   "index_genes": 24221,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9924,
+   "universe_covered": 0.791,
+   "n_young": 756,
+   "covered_young": 0.9193,
+   "n_covered_young": 695,
+   "n_ancient": 13499,
+   "covered_ancient": 0.9979,
+   "n_covered_ancient": 13470
+  },
+  "Brassica_napus": {
+   "fasta_sha256": "2fb4a9c9063533118b3c4b5aa789f7d6bbe59c04a93375e521f30955b205e0ea",
+   "index_genes": 90883,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9983,
+   "universe_covered": 0.7363,
+   "n_young": 4104,
+   "covered_young": 0.9939,
+   "n_covered_young": 4079,
+   "n_ancient": 52875,
+   "covered_ancient": 0.9983,
+   "n_covered_ancient": 52786
+  },
+  "Citrus_sinensis": {
+   "fasta_sha256": "98bc1c11f0f786e6f514a77d5b720a3bf649463720c78319b6aa7bbc42f613e0",
+   "index_genes": 23541,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9956,
+   "universe_covered": 0.799,
+   "n_young": 404,
+   "covered_young": 1.0,
+   "n_covered_young": 404,
+   "n_ancient": 15373,
+   "covered_ancient": 0.9941,
+   "n_covered_ancient": 15282
+  },
+  "Glycine_max": {
+   "fasta_sha256": "33170b2162121e38f42a49326f0ce0131cbc5f85dc21376abc9fc5e1bab3c54a",
+   "index_genes": 47056,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9965,
+   "universe_covered": 0.7941,
+   "n_young": 675,
+   "covered_young": 0.9452,
+   "n_covered_young": 638,
+   "n_ancient": 31359,
+   "covered_ancient": 0.997,
+   "n_covered_ancient": 31266
+  },
+  "Helianthus_annuus": {
+   "fasta_sha256": "07b843044b5995c59174ce2a32c88cf6576a0580f53901b892e16dc523cfe31d",
+   "index_genes": 57227,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9982,
+   "universe_covered": 0.6857,
+   "n_young": 4756,
+   "covered_young": 1.0,
+   "n_covered_young": 4756,
+   "n_ancient": 25864,
+   "covered_ancient": 0.9968,
+   "n_covered_ancient": 25782
+  },
+  "Malus_domestica": {
+   "fasta_sha256": "2467c7b0e341d695765619df52dcf51e051e187a364e6ac48113ed52b8d13638",
+   "index_genes": 39329,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9973,
+   "universe_covered": 0.7571,
+   "n_young": 754,
+   "covered_young": 1.0,
+   "n_covered_young": 754,
+   "n_ancient": 25108,
+   "covered_ancient": 0.9966,
+   "n_covered_ancient": 25022
+  },
+  "Musa_acuminata": {
+   "fasta_sha256": "274446588d832c409ec4764a0bf335a48dd93a4806cc815194589d94b637cf8b",
+   "index_genes": 91526,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 1.0,
+   "universe_covered": 0.6887,
+   "n_young": 545,
+   "covered_young": 1.0,
+   "n_covered_young": 545,
+   "n_ancient": 68515,
+   "covered_ancient": 1.0,
+   "n_covered_ancient": 68515
+  },
+  "Populus_trichocarpa": {
+   "fasta_sha256": "9c355af2520359276010fcc860f5f5f649bd007e0c836c7349828cfe125e5782",
+   "index_genes": 29610,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9969,
+   "universe_covered": 0.8526,
+   "n_young": 221,
+   "covered_young": 0.991,
+   "n_covered_young": 219,
+   "n_ancient": 21417,
+   "covered_ancient": 0.9971,
+   "n_covered_ancient": 21354
+  },
+  "Vitis_vinifera": {
+   "fasta_sha256": "b1028c82d40dbfa530bb1984b9e368d8d6080f1ea65582bd363f9cce91d62d68",
+   "index_genes": 25146,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.995,
+   "universe_covered": 0.8455,
+   "n_young": 378,
+   "covered_young": 1.0,
+   "n_covered_young": 378,
+   "n_ancient": 16594,
+   "covered_ancient": 0.9931,
+   "n_covered_ancient": 16480
+  },
+  "Zea_mays": {
+   "fasta_sha256": "8edd5027e71548a5595bb53809ab289022ba8f5439e7773a4bd06cf2a0475451",
+   "index_genes": 34299,
+   "crosswalk": "identity",
+   "crosswalk_fraction_of_index": 0.9924,
+   "universe_covered": 0.6808,
+   "n_young": 2727,
+   "covered_young": 0.9666,
+   "n_covered_young": 2636,
+   "n_ancient": 21235,
+   "covered_ancient": 0.9958,
+   "n_covered_ancient": 21145
+  }
+ }
+}

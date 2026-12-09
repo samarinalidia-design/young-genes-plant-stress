@@ -1,0 +1,26 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/synthesize.py",
+          "status": "passed",
+          "outputs": {
+            "analysis/claims.json": "9296c05efa7646d46ddc5f5777f26480617274f8b236377f0f084c55c8b2a83f",
+            "analysis/registered_tests.tsv": "04b76e046e38b4eadbcb9193b4c9eb4286082a852e9a42d2c355df4fd01253e3",
+            "analysis/sensitivity_manifest.json": "20c29a452a82ac0b15b1c6999343ffd5a5c3f246457932a180861605afbe544a",
+            "analysis/precision_and_scope.json": "43f85c80b763d7f76efafa2874b68620ae5adf76ab8a03ce5d4588035894d627"
+          }
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

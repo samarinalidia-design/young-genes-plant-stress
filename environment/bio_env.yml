@@ -1,0 +1,34 @@
+name: bio
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - pip
+  - r-base=4.4
+  - r-jsonlite
+  - r-ape
+  - r-nlme
+  - r-metafor
+  - r-brglm2
+  - bioconductor-deseq2
+  - bioconductor-apeglm
+  - bioconductor-tximport
+  - fastp
+  - fastqc
+  - multiqc
+  - salmon
+  - star
+  - subread
+  - samtools
+  - bedtools
+  - minimap2
+  - gffread
+  - orthofinder
+  - diamond
+  - mmseqs2
+  - hmmer
+  - mafft
+  - iqtree
+  - miniprot
+  - snakemake-minimal

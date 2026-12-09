@@ -1,0 +1,9 @@
+.venv/
+runtime/
+project.local.json
+author_info.local.json
+.env
+__pycache__/
+*.pyc
+user_supplied/*
+!user_supplied/README.txt

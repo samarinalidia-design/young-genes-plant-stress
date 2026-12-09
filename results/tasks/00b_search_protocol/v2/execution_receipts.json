@@ -1,0 +1,23 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/gen_protocol.py",
+          "status": "passed",
+          "outputs": {
+            "search_protocol.json": "c1171b4be2d8cbd626cfaabd2341da44d924d54ea97fd669615443925a42017c"
+          }
+        }
+      ]
+    },
+    {
+      "call": 2,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

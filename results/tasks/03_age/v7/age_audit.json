@@ -1,0 +1,3049 @@
+{
+ "species": {
+  "Arabidopsis_thaliana": {
+   "n_genes": 65352,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 36,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 20292,
+    "intermediate": 8807,
+    "young": 1954,
+    "unresolved": 34299
+   },
+   "unresolved_reasons": {
+    "protein_shorter_than_detection_limit": 517,
+    "single_distant_hit": 48,
+    "no_coding_model": 33564
+   },
+   "primary_rows": 31655,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 34085
+    },
+    "60-99": {
+     "ancient": 293,
+     "intermediate": 401,
+     "young": 1040,
+     "unresolved": 15
+    },
+    "100-199": {
+     "ancient": 2505,
+     "young": 1194,
+     "intermediate": 1615,
+     "unresolved": 20
+    },
+    "200-399": {
+     "ancient": 7507,
+     "intermediate": 2758,
+     "young": 528,
+     "unresolved": 9
+    },
+    ">=400": {
+     "ancient": 9914,
+     "intermediate": 3183,
+     "young": 285
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young_kept": 1969,
+     "young->intermediate": 840,
+     "young->unresolved_single_support": 165,
+     "young->ancient": 73
+    },
+    "final_class_counts": {
+     "ancient": 20292,
+     "intermediate": 8797,
+     "young": 1969,
+     "unresolved": 34294
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 20219,
+    "intermediate": 7957,
+    "young": 3047,
+    "unresolved": 34129
+   },
+   "class_counts_pass2": {
+    "ancient": 20292,
+    "intermediate": 8797,
+    "young": 1969,
+    "unresolved": 34294
+   },
+   "synteny": {
+    "young->intermediate": 10,
+    "young_kept_empty_window": 1527,
+    "young_kept_no_informative_window": 427,
+    "young->unresolved_weak_syntenic_hit": 5
+   },
+   "dollo_loss": {
+    "genes_with_support": 30767,
+    "loss_histogram(8=>=8)": {
+     "0": 15718,
+     "1": 5912,
+     "2": 2319,
+     "3": 1117,
+     "4": 750,
+     "5": 536,
+     "6": 447,
+     "7": 460,
+     "8": 3508
+    },
+    "flagged_losses>=4": 5701
+   }
+  },
+  "Beta_vulgaris": {
+   "n_genes": 30391,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 39,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 13877,
+    "unresolved": 6341,
+    "intermediate": 9369,
+    "young": 804
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 6153,
+    "protein_shorter_than_detection_limit": 46,
+    "single_distant_hit": 62
+   },
+   "primary_rows": 23632,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 6200
+    },
+    "60-99": {
+     "ancient": 184,
+     "intermediate": 135,
+     "young": 35,
+     "unresolved": 7
+    },
+    "100-199": {
+     "ancient": 1701,
+     "intermediate": 1867,
+     "young": 717,
+     "unresolved": 39
+    },
+    "200-399": {
+     "intermediate": 3619,
+     "ancient": 4972,
+     "young": 427,
+     "unresolved": 12
+    },
+    ">=400": {
+     "ancient": 6978,
+     "intermediate": 3267,
+     "young": 228,
+     "unresolved": 3
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young_kept": 808,
+     "young->intermediate": 478,
+     "young->unresolved_single_support": 79,
+     "young->ancient": 42
+    },
+    "final_class_counts": {
+     "ancient": 13877,
+     "unresolved": 6340,
+     "intermediate": 9366,
+     "young": 808
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 13835,
+    "unresolved": 6261,
+    "intermediate": 8888,
+    "young": 1407
+   },
+   "class_counts_pass2": {
+    "ancient": 13877,
+    "unresolved": 6340,
+    "intermediate": 9366,
+    "young": 808
+   },
+   "synteny": {
+    "young_kept_no_informative_window": 503,
+    "young_kept_empty_window": 266,
+    "young->intermediate": 3,
+    "young->unresolved_weak_syntenic_hit": 1
+   },
+   "dollo_loss": {
+    "genes_with_support": 23738,
+    "loss_histogram(8=>=8)": {
+     "0": 9967,
+     "1": 4055,
+     "2": 1606,
+     "3": 798,
+     "4": 511,
+     "5": 443,
+     "6": 409,
+     "7": 382,
+     "8": 5567
+    },
+    "flagged_losses>=4": 7312
+   }
+  },
+  "Brassica_napus": {
+   "n_genes": 123214,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 36,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 53678,
+    "young": 4160,
+    "intermediate": 32125,
+    "unresolved": 33251
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 32317,
+    "protein_shorter_than_detection_limit": 245,
+    "single_distant_hit": 124
+   },
+   "primary_rows": 89549,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 32562
+    },
+    "60-99": {
+     "intermediate": 1097,
+     "ancient": 793,
+     "young": 716,
+     "unresolved": 22
+    },
+    "100-199": {
+     "young": 3050,
+     "ancient": 7703,
+     "intermediate": 6050,
+     "unresolved": 77
+    },
+    "200-399": {
+     "ancient": 20560,
+     "intermediate": 11262,
+     "young": 2494,
+     "unresolved": 19
+    },
+    ">=400": {
+     "ancient": 24435,
+     "intermediate": 11099,
+     "young": 1269,
+     "unresolved": 6
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young_kept": 4178,
+     "young->unresolved_single_support": 561,
+     "young->intermediate": 2603,
+     "young->ancient": 187
+    },
+    "final_class_counts": {
+     "ancient": 53678,
+     "young": 4178,
+     "intermediate": 32111,
+     "unresolved": 33247
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 53491,
+    "young": 7529,
+    "intermediate": 29508,
+    "unresolved": 32686
+   },
+   "class_counts_pass2": {
+    "ancient": 53678,
+    "young": 4178,
+    "intermediate": 32111,
+    "unresolved": 33247
+   },
+   "synteny": {
+    "young_kept_no_informative_window": 1038,
+    "young_kept_empty_window": 3122,
+    "young->intermediate": 14,
+    "young->unresolved_weak_syntenic_hit": 4
+   },
+   "dollo_loss": {
+    "genes_with_support": 90314,
+    "loss_histogram(8=>=8)": {
+     "0": 42075,
+     "1": 15332,
+     "2": 5920,
+     "3": 2880,
+     "4": 2002,
+     "5": 1525,
+     "6": 1355,
+     "7": 1506,
+     "8": 17719
+    },
+    "flagged_losses>=4": 24107
+   }
+  },
+  "Citrus_sinensis": {
+   "n_genes": 29332,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 41,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 15532,
+    "intermediate": 7439,
+    "unresolved": 5957,
+    "young": 404
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 5776,
+    "single_distant_hit": 91,
+    "protein_shorter_than_detection_limit": 51
+   },
+   "primary_rows": 23316,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 5827
+    },
+    "60-99": {
+     "intermediate": 185,
+     "ancient": 200,
+     "young": 10,
+     "unresolved": 4
+    },
+    "100-199": {
+     "ancient": 1956,
+     "intermediate": 1282,
+     "unresolved": 37,
+     "young": 255
+    },
+    "200-399": {
+     "ancient": 5623,
+     "intermediate": 2449,
+     "young": 199,
+     "unresolved": 29
+    },
+    ">=400": {
+     "ancient": 7732,
+     "intermediate": 3348,
+     "young": 175,
+     "unresolved": 21
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->intermediate": 175,
+     "young_kept": 404,
+     "young->ancient": 21,
+     "young->unresolved_single_support": 39
+    },
+    "final_class_counts": {
+     "ancient": 15532,
+     "intermediate": 7439,
+     "unresolved": 5957,
+     "young": 404
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 15511,
+    "intermediate": 7264,
+    "unresolved": 5918,
+    "young": 639
+   },
+   "class_counts_pass2": {
+    "ancient": 15532,
+    "intermediate": 7439,
+    "unresolved": 5957,
+    "young": 404
+   },
+   "synteny": {
+    "young_kept_no_informative_window": 326,
+    "young_kept_empty_window": 78
+   },
+   "dollo_loss": {
+    "genes_with_support": 23152,
+    "loss_histogram(8=>=8)": {
+     "0": 11169,
+     "1": 4600,
+     "2": 1877,
+     "3": 864,
+     "4": 615,
+     "5": 488,
+     "6": 347,
+     "7": 364,
+     "8": 2828
+    },
+    "flagged_losses>=4": 4642
+   }
+  },
+  "Glycine_max": {
+   "n_genes": 59048,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 37,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 31834,
+    "intermediate": 14276,
+    "unresolved": 12256,
+    "young": 682
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 11980,
+    "protein_shorter_than_detection_limit": 82,
+    "single_distant_hit": 105
+   },
+   "primary_rows": 46359,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 12062
+    },
+    "60-99": {
+     "ancient": 431,
+     "intermediate": 547,
+     "young": 142,
+     "unresolved": 17
+    },
+    "100-199": {
+     "intermediate": 3525,
+     "ancient": 4403,
+     "young": 788,
+     "unresolved": 65
+    },
+    "200-399": {
+     "ancient": 11466,
+     "intermediate": 4929,
+     "young": 295,
+     "unresolved": 22
+    },
+    ">=400": {
+     "ancient": 15482,
+     "intermediate": 4712,
+     "young": 161,
+     "unresolved": 1
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->intermediate": 556,
+     "young->unresolved_single_support": 89,
+     "young_kept": 689,
+     "young->ancient": 52
+    },
+    "final_class_counts": {
+     "ancient": 31834,
+     "intermediate": 14269,
+     "unresolved": 12256,
+     "young": 689
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 31782,
+    "intermediate": 13713,
+    "unresolved": 12167,
+    "young": 1386
+   },
+   "class_counts_pass2": {
+    "ancient": 31834,
+    "intermediate": 14269,
+    "unresolved": 12256,
+    "young": 689
+   },
+   "synteny": {
+    "young_kept_empty_window": 404,
+    "young_kept_no_informative_window": 278,
+    "young->intermediate": 7
+   },
+   "dollo_loss": {
+    "genes_with_support": 46571,
+    "loss_histogram(8=>=8)": {
+     "0": 23222,
+     "1": 8982,
+     "2": 3560,
+     "3": 1626,
+     "4": 1014,
+     "5": 875,
+     "6": 720,
+     "7": 697,
+     "8": 5875
+    },
+    "flagged_losses>=4": 9181
+   }
+  },
+  "Helianthus_annuus": {
+   "n_genes": 83308,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 40,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "intermediate": 25586,
+    "ancient": 26136,
+    "unresolved": 26824,
+    "young": 4762
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 26071,
+    "protein_shorter_than_detection_limit": 66,
+    "single_distant_hit": 373
+   },
+   "primary_rows": 56837,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 26137
+    },
+    "60-99": {
+     "intermediate": 335,
+     "young": 114,
+     "ancient": 357,
+     "unresolved": 42
+    },
+    "100-199": {
+     "young": 2630,
+     "ancient": 4019,
+     "intermediate": 4880,
+     "unresolved": 190
+    },
+    "200-399": {
+     "intermediate": 9782,
+     "unresolved": 101,
+     "young": 2161,
+     "ancient": 9712
+    },
+    ">=400": {
+     "ancient": 11959,
+     "young": 1378,
+     "intermediate": 9471,
+     "unresolved": 40
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young_kept": 4778,
+     "young->unresolved_single_support": 311,
+     "young->intermediate": 1105,
+     "young->ancient": 89
+    },
+    "final_class_counts": {
+     "intermediate": 25573,
+     "ancient": 26136,
+     "unresolved": 26821,
+     "young": 4778
+    }
+   },
+   "class_counts_pass1": {
+    "intermediate": 24468,
+    "ancient": 26047,
+    "unresolved": 26510,
+    "young": 6283
+   },
+   "class_counts_pass2": {
+    "intermediate": 25573,
+    "ancient": 26136,
+    "unresolved": 26821,
+    "young": 4778
+   },
+   "synteny": {
+    "young_kept_empty_window": 2473,
+    "young_kept_no_informative_window": 2289,
+    "young->intermediate": 13,
+    "young->unresolved_weak_syntenic_hit": 3
+   },
+   "dollo_loss": {
+    "genes_with_support": 52815,
+    "loss_histogram(8=>=8)": {
+     "0": 19094,
+     "1": 7693,
+     "2": 3029,
+     "3": 1739,
+     "4": 1236,
+     "5": 1103,
+     "6": 937,
+     "7": 887,
+     "8": 17097
+    },
+    "flagged_losses>=4": 21260
+   }
+  },
+  "Malus_domestica": {
+   "n_genes": 51804,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 39,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "unresolved": 12775,
+    "ancient": 25363,
+    "intermediate": 12910,
+    "young": 756
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 12464,
+    "single_distant_hit": 158,
+    "protein_shorter_than_detection_limit": 67
+   },
+   "primary_rows": 39014,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 12531
+    },
+    "60-99": {
+     "ancient": 340,
+     "intermediate": 265,
+     "young": 48,
+     "unresolved": 19
+    },
+    "100-199": {
+     "ancient": 3361,
+     "intermediate": 2889,
+     "young": 665,
+     "unresolved": 94
+    },
+    "200-399": {
+     "ancient": 9199,
+     "intermediate": 4413,
+     "young": 381,
+     "unresolved": 32
+    },
+    ">=400": {
+     "ancient": 12412,
+     "intermediate": 4966,
+     "young": 176,
+     "unresolved": 13
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young_kept": 767,
+     "young->intermediate": 369,
+     "young->ancient": 51,
+     "young->unresolved_single_support": 83
+    },
+    "final_class_counts": {
+     "unresolved": 12772,
+     "ancient": 25363,
+     "intermediate": 12902,
+     "young": 767
+    }
+   },
+   "class_counts_pass1": {
+    "unresolved": 12689,
+    "ancient": 25312,
+    "intermediate": 12533,
+    "young": 1270
+   },
+   "class_counts_pass2": {
+    "unresolved": 12772,
+    "ancient": 25363,
+    "intermediate": 12902,
+    "young": 767
+   },
+   "synteny": {
+    "young_kept_empty_window": 358,
+    "young_kept_no_informative_window": 398,
+    "young->intermediate": 8,
+    "young->unresolved_weak_syntenic_hit": 3
+   },
+   "dollo_loss": {
+    "genes_with_support": 38698,
+    "loss_histogram(8=>=8)": {
+     "0": 18037,
+     "1": 7340,
+     "2": 2772,
+     "3": 1451,
+     "4": 926,
+     "5": 879,
+     "6": 702,
+     "7": 674,
+     "8": 5917
+    },
+    "flagged_losses>=4": 9098
+   }
+  },
+  "Medicago_truncatula": {
+   "n_genes": 39591,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 37,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 19808,
+    "intermediate": 11290,
+    "unresolved": 7833,
+    "young": 660
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 7663,
+    "single_distant_hit": 64,
+    "protein_shorter_than_detection_limit": 51
+   },
+   "primary_rows": 31499,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 7714
+    },
+    "60-99": {
+     "ancient": 260,
+     "young": 58,
+     "intermediate": 268,
+     "unresolved": 5
+    },
+    "100-199": {
+     "ancient": 2621,
+     "intermediate": 1922,
+     "young": 650,
+     "unresolved": 36
+    },
+    "200-399": {
+     "ancient": 7241,
+     "intermediate": 3798,
+     "young": 394,
+     "unresolved": 15
+    },
+    ">=400": {
+     "intermediate": 4726,
+     "ancient": 9635,
+     "young": 240,
+     "unresolved": 8
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->ancient": 51,
+     "young->intermediate": 575,
+     "young_kept": 661,
+     "young->unresolved_single_support": 55
+    },
+    "final_class_counts": {
+     "ancient": 19808,
+     "intermediate": 11289,
+     "unresolved": 7833,
+     "young": 661
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 19757,
+    "intermediate": 10714,
+    "unresolved": 7778,
+    "young": 1342
+   },
+   "class_counts_pass2": {
+    "ancient": 19808,
+    "intermediate": 11289,
+    "unresolved": 7833,
+    "young": 661
+   },
+   "synteny": {
+    "young_kept_empty_window": 362,
+    "young_kept_no_informative_window": 298,
+    "young->intermediate": 1
+   },
+   "dollo_loss": {
+    "genes_with_support": 31458,
+    "loss_histogram(8=>=8)": {
+     "0": 14480,
+     "1": 6116,
+     "2": 2562,
+     "3": 1256,
+     "4": 883,
+     "5": 660,
+     "6": 560,
+     "7": 555,
+     "8": 4386
+    },
+    "flagged_losses>=4": 7044
+   }
+  },
+  "Musa_acuminata": {
+   "n_genes": 132906,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 10,
+    "130-300Ma": 44,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "intermediate": 21775,
+    "ancient": 68797,
+    "unresolved": 41788,
+    "young": 546
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 41380,
+    "single_distant_hit": 224,
+    "protein_shorter_than_detection_limit": 97
+   },
+   "primary_rows": 91158,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 41477
+    },
+    "60-99": {
+     "intermediate": 441,
+     "ancient": 771,
+     "young": 39,
+     "unresolved": 15
+    },
+    "100-199": {
+     "intermediate": 4489,
+     "ancient": 8686,
+     "young": 548,
+     "unresolved": 96
+    },
+    "200-399": {
+     "intermediate": 8219,
+     "ancient": 25557,
+     "unresolved": 75,
+     "young": 345
+    },
+    ">=400": {
+     "intermediate": 8172,
+     "ancient": 33723,
+     "young": 215,
+     "unresolved": 38
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->intermediate": 436,
+     "young_kept": 565,
+     "young->unresolved_single_support": 86,
+     "young->ancient": 60
+    },
+    "final_class_counts": {
+     "intermediate": 21757,
+     "ancient": 68797,
+     "unresolved": 41787,
+     "young": 565
+    }
+   },
+   "class_counts_pass1": {
+    "intermediate": 21321,
+    "ancient": 68737,
+    "unresolved": 41701,
+    "young": 1147
+   },
+   "class_counts_pass2": {
+    "intermediate": 21757,
+    "ancient": 68797,
+    "unresolved": 41787,
+    "young": 565
+   },
+   "synteny": {
+    "young_kept_no_informative_window": 448,
+    "young_kept_empty_window": 98,
+    "young->intermediate": 18,
+    "young->unresolved_weak_syntenic_hit": 1
+   },
+   "dollo_loss": {
+    "genes_with_support": 90960,
+    "loss_histogram(8=>=8)": {
+     "0": 50896,
+     "1": 20111,
+     "2": 7319,
+     "3": 3033,
+     "4": 1588,
+     "5": 1036,
+     "6": 757,
+     "7": 695,
+     "8": 5525
+    },
+    "flagged_losses>=4": 9601
+   }
+  },
+  "Oryza_sativa": {
+   "n_genes": 39497,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 5,
+    "130-300Ma": 44,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "unresolved": 10367,
+    "ancient": 18157,
+    "intermediate": 9278,
+    "young": 1695
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 10068,
+    "single_distant_hit": 32,
+    "protein_shorter_than_detection_limit": 68
+   },
+   "primary_rows": 29054,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 10137
+    },
+    "60-99": {
+     "ancient": 258,
+     "intermediate": 200,
+     "young": 131,
+     "unresolved": 2
+    },
+    "100-199": {
+     "young": 1019,
+     "ancient": 2169,
+     "intermediate": 1221,
+     "unresolved": 13
+    },
+    "200-399": {
+     "ancient": 6441,
+     "intermediate": 2786,
+     "young": 1145,
+     "unresolved": 9
+    },
+    ">=400": {
+     "intermediate": 4020,
+     "ancient": 9182,
+     "young": 757,
+     "unresolved": 7
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->unresolved_single_support": 190,
+     "young_kept": 1720,
+     "young->intermediate": 1035,
+     "young->ancient": 107
+    },
+    "final_class_counts": {
+     "unresolved": 10358,
+     "ancient": 18157,
+     "intermediate": 9262,
+     "young": 1720
+    }
+   },
+   "class_counts_pass1": {
+    "young": 3052,
+    "ancient": 18050,
+    "intermediate": 8227,
+    "unresolved": 10168
+   },
+   "class_counts_pass2": {
+    "unresolved": 10358,
+    "ancient": 18157,
+    "intermediate": 9262,
+    "young": 1720
+   },
+   "synteny": {
+    "young_kept_empty_window": 1439,
+    "young_kept_no_informative_window": 254,
+    "young->intermediate": 16,
+    "young->unresolved_weak_syntenic_hit": 9
+   },
+   "dollo_loss": {
+    "genes_with_support": 28496,
+    "loss_histogram(8=>=8)": {
+     "0": 13413,
+     "1": 5594,
+     "2": 2400,
+     "3": 1134,
+     "4": 591,
+     "5": 444,
+     "6": 350,
+     "7": 332,
+     "8": 4238
+    },
+    "flagged_losses>=4": 5955
+   }
+  },
+  "Populus_trichocarpa": {
+   "n_genes": 34621,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 39,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 21698,
+    "intermediate": 7547,
+    "unresolved": 5155,
+    "young": 221
+   },
+   "unresolved_reasons": {
+    "single_distant_hit": 60,
+    "no_coding_model": 5004,
+    "protein_shorter_than_detection_limit": 75
+   },
+   "primary_rows": 29198,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 5079
+    },
+    "60-99": {
+     "intermediate": 240,
+     "young": 45,
+     "ancient": 284,
+     "unresolved": 9
+    },
+    "100-199": {
+     "ancient": 2661,
+     "unresolved": 34,
+     "young": 259,
+     "intermediate": 1364
+    },
+    "200-399": {
+     "ancient": 7730,
+     "intermediate": 2469,
+     "unresolved": 13,
+     "young": 134
+    },
+    ">=400": {
+     "ancient": 10988,
+     "intermediate": 3217,
+     "young": 91,
+     "unresolved": 4
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young_kept": 236,
+     "young->intermediate": 243,
+     "young->ancient": 35,
+     "young->unresolved_single_support": 15
+    },
+    "final_class_counts": {
+     "ancient": 21698,
+     "intermediate": 7533,
+     "unresolved": 5154,
+     "young": 236
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 21663,
+    "intermediate": 7290,
+    "unresolved": 5139,
+    "young": 529
+   },
+   "class_counts_pass2": {
+    "ancient": 21698,
+    "intermediate": 7533,
+    "unresolved": 5154,
+    "young": 236
+   },
+   "synteny": {
+    "young_kept_empty_window": 66,
+    "young_kept_no_informative_window": 155,
+    "young->intermediate": 14,
+    "young->unresolved_weak_syntenic_hit": 1
+   },
+   "dollo_loss": {
+    "genes_with_support": 29394,
+    "loss_histogram(8=>=8)": {
+     "0": 15793,
+     "1": 6126,
+     "2": 2312,
+     "3": 1113,
+     "4": 700,
+     "5": 591,
+     "6": 417,
+     "7": 365,
+     "8": 1977
+    },
+    "flagged_losses>=4": 4050
+   }
+  },
+  "Solanum_lycopersicum": {
+   "n_genes": 41476,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 37,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 17927,
+    "intermediate": 9859,
+    "unresolved": 13089,
+    "young": 601
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 12865,
+    "single_distant_hit": 17,
+    "protein_shorter_than_detection_limit": 49
+   },
+   "primary_rows": 28397,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 12914
+    },
+    "60-99": {
+     "young": 25,
+     "intermediate": 182,
+     "ancient": 234,
+     "unresolved": 7
+    },
+    "100-199": {
+     "ancient": 2307,
+     "young": 502,
+     "intermediate": 2430,
+     "unresolved": 8
+    },
+    "200-399": {
+     "ancient": 6532,
+     "intermediate": 3490,
+     "young": 425,
+     "unresolved": 2
+    },
+    ">=400": {
+     "ancient": 8817,
+     "intermediate": 3394,
+     "young": 207
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->intermediate": 360,
+     "young_kept": 604,
+     "young->unresolved_single_support": 158,
+     "young->ancient": 37
+    },
+    "final_class_counts": {
+     "ancient": 17927,
+     "intermediate": 9856,
+     "unresolved": 13089,
+     "young": 604
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 17890,
+    "intermediate": 9496,
+    "young": 1159,
+    "unresolved": 12931
+   },
+   "class_counts_pass2": {
+    "ancient": 17927,
+    "intermediate": 9856,
+    "unresolved": 13089,
+    "young": 604
+   },
+   "synteny": {
+    "young_kept_empty_window": 114,
+    "young_kept_no_informative_window": 487,
+    "young->intermediate": 3
+   },
+   "dollo_loss": {
+    "genes_with_support": 28340,
+    "loss_histogram(8=>=8)": {
+     "0": 13146,
+     "1": 5061,
+     "2": 1938,
+     "3": 887,
+     "4": 591,
+     "5": 465,
+     "6": 439,
+     "7": 455,
+     "8": 5358
+    },
+    "flagged_losses>=4": 7308
+   }
+  },
+  "Sorghum_bicolor": {
+   "n_genes": 32945,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 5,
+    "130-300Ma": 44,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "intermediate": 8273,
+    "ancient": 17685,
+    "young": 2006,
+    "unresolved": 4981
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 4709,
+    "single_distant_hit": 27,
+    "protein_shorter_than_detection_limit": 42
+   },
+   "primary_rows": 27935,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 4751
+    },
+    "60-99": {
+     "ancient": 231,
+     "young": 117,
+     "intermediate": 183,
+     "unresolved": 4
+    },
+    "100-199": {
+     "intermediate": 1186,
+     "ancient": 1975,
+     "young": 1389,
+     "unresolved": 14
+    },
+    "200-399": {
+     "young": 1177,
+     "intermediate": 2688,
+     "ancient": 6278,
+     "unresolved": 8
+    },
+    ">=400": {
+     "intermediate": 3266,
+     "ancient": 9091,
+     "young": 586,
+     "unresolved": 1
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young_kept": 2027,
+     "young->intermediate": 938,
+     "young->unresolved_single_support": 194,
+     "young->ancient": 110
+    },
+    "final_class_counts": {
+     "intermediate": 8261,
+     "ancient": 17685,
+     "young": 2027,
+     "unresolved": 4972
+    }
+   },
+   "class_counts_pass1": {
+    "intermediate": 7323,
+    "ancient": 17575,
+    "young": 3269,
+    "unresolved": 4778
+   },
+   "class_counts_pass2": {
+    "intermediate": 8261,
+    "ancient": 17685,
+    "young": 2027,
+    "unresolved": 4972
+   },
+   "synteny": {
+    "young_kept_empty_window": 1787,
+    "young_kept_no_informative_window": 219,
+    "young->unresolved_weak_syntenic_hit": 9,
+    "young->intermediate": 12
+   },
+   "dollo_loss": {
+    "genes_with_support": 27032,
+    "loss_histogram(8=>=8)": {
+     "0": 13136,
+     "1": 5370,
+     "2": 2150,
+     "3": 989,
+     "4": 531,
+     "5": 399,
+     "6": 293,
+     "7": 285,
+     "8": 3879
+    },
+    "flagged_losses>=4": 5387
+   }
+  },
+  "Vitis_vinifera": {
+   "n_genes": 29591,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 41,
+    "130-300Ma": 13,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "ancient": 16803,
+    "intermediate": 7857,
+    "unresolved": 4553,
+    "young": 378
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 4404,
+    "single_distant_hit": 101,
+    "protein_shorter_than_detection_limit": 23
+   },
+   "primary_rows": 24847,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 4427
+    },
+    "60-99": {
+     "ancient": 146,
+     "intermediate": 163,
+     "young": 19,
+     "unresolved": 8
+    },
+    "100-199": {
+     "ancient": 2230,
+     "intermediate": 1492,
+     "young": 273,
+     "unresolved": 56
+    },
+    "200-399": {
+     "ancient": 6062,
+     "intermediate": 2418,
+     "young": 194,
+     "unresolved": 22
+    },
+    ">=400": {
+     "ancient": 8337,
+     "intermediate": 3592,
+     "young": 137,
+     "unresolved": 15
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->intermediate": 192,
+     "young->ancient": 28,
+     "young->unresolved_single_support": 25,
+     "young_kept": 378
+    },
+    "final_class_counts": {
+     "ancient": 16803,
+     "intermediate": 7857,
+     "unresolved": 4553,
+     "young": 378
+    }
+   },
+   "class_counts_pass1": {
+    "ancient": 16775,
+    "intermediate": 7665,
+    "unresolved": 4528,
+    "young": 623
+   },
+   "class_counts_pass2": {
+    "ancient": 16803,
+    "intermediate": 7857,
+    "unresolved": 4553,
+    "young": 378
+   },
+   "synteny": {
+    "young_kept_no_informative_window": 335,
+    "young_kept_empty_window": 43
+   },
+   "dollo_loss": {
+    "genes_with_support": 24809,
+    "loss_histogram(8=>=8)": {
+     "0": 12229,
+     "1": 4971,
+     "2": 2102,
+     "3": 1073,
+     "4": 823,
+     "5": 557,
+     "6": 409,
+     "7": 384,
+     "8": 2261
+    },
+    "flagged_losses>=4": 4434
+   }
+  },
+  "Zea_mays": {
+   "n_genes": 49999,
+   "pass1": true,
+   "outgroup_density": {
+    "70-130Ma": 5,
+    "130-300Ma": 44,
+    "300-1100Ma": 8
+   },
+   "density_ok": true,
+   "class_counts": {
+    "intermediate": 9522,
+    "ancient": 21498,
+    "young": 2768,
+    "unresolved": 16211
+   },
+   "unresolved_reasons": {
+    "no_coding_model": 15686,
+    "protein_shorter_than_detection_limit": 115,
+    "single_distant_hit": 189
+   },
+   "primary_rows": 33860,
+   "class_by_protein_length": {
+    "<60": {
+     "unresolved": 15803
+    },
+    "60-99": {
+     "intermediate": 329,
+     "young": 467,
+     "ancient": 321,
+     "unresolved": 24
+    },
+    "100-199": {
+     "young": 2040,
+     "ancient": 2852,
+     "intermediate": 1746,
+     "unresolved": 98
+    },
+    "200-399": {
+     "ancient": 7772,
+     "intermediate": 3172,
+     "young": 1275,
+     "unresolved": 62
+    },
+    ">=400": {
+     "ancient": 10436,
+     "intermediate": 3142,
+     "young": 457,
+     "unresolved": 3
+    }
+   },
+   "pass2": {
+    "profile_done": true,
+    "families_done": true,
+    "changes_from_pass1": {
+     "young->intermediate": 1100,
+     "young_kept": 2814,
+     "young->ancient": 117,
+     "young->unresolved_single_support": 208
+    },
+    "final_class_counts": {
+     "intermediate": 9489,
+     "ancient": 21498,
+     "young": 2814,
+     "unresolved": 16198
+    }
+   },
+   "class_counts_pass1": {
+    "young": 4239,
+    "ancient": 21381,
+    "intermediate": 8389,
+    "unresolved": 15990
+   },
+   "class_counts_pass2": {
+    "intermediate": 9489,
+    "ancient": 21498,
+    "young": 2814,
+    "unresolved": 16198
+   },
+   "synteny": {
+    "young_kept_empty_window": 2329,
+    "young_kept_no_informative_window": 439,
+    "young->intermediate": 33,
+    "young->unresolved_weak_syntenic_hit": 13
+   },
+   "dollo_loss": {
+    "genes_with_support": 32323,
+    "loss_histogram(8=>=8)": {
+     "0": 15633,
+     "1": 6238,
+     "2": 2460,
+     "3": 1103,
+     "4": 659,
+     "5": 387,
+     "6": 408,
+     "7": 329,
+     "8": 5106
+    },
+    "flagged_losses>=4": 6889
+   }
+  }
+ },
+ "universe_missing": {
+  "Coffea_canephora": {
+   "universe": "MISSING",
+   "reason": "no RefSeq-style CDS/GFF downloadable (unannotated GenBank assembly)"
+  },
+  "Picea_abies": {
+   "universe": "MISSING",
+   "reason": "no RefSeq-style CDS/GFF downloadable (unannotated GenBank assembly)"
+  }
+ },
+ "rna_panel_species": [
+  "Arabidopsis_thaliana",
+  "Beta_vulgaris",
+  "Brassica_napus",
+  "Citrus_sinensis",
+  "Coffea_canephora",
+  "Glycine_max",
+  "Helianthus_annuus",
+  "Malus_domestica",
+  "Medicago_truncatula",
+  "Musa_acuminata",
+  "Oryza_sativa",
+  "Picea_abies",
+  "Populus_trichocarpa",
+  "Solanum_lycopersicum",
+  "Sorghum_bicolor",
+  "Vitis_vinifera",
+  "Zea_mays"
+ ],
+ "panel_proteomes_n": 64,
+ "panel_species_without_proteome": [
+  "Acorus_tatarinowii",
+  "Actinidia_chinensis",
+  "Azolla_filiculoides",
+  "Coffea_canephora",
+  "Ginkgo_biloba",
+  "Liriodendron_chinense",
+  "Ostreococcus_sp_lucimarinus",
+  "Picea_abies",
+  "Pinus_taeda",
+  "Spirodela_polyrhiza",
+  "Zostera_marina"
+ ],
+ "parameters": {
+  "BIT_MIN": 35.0,
+  "YOUNG_MAX_Ma": 70.0,
+  "ANCIENT_MIN_Ma": 430.0,
+  "MIN_AA": 60,
+  "DENSITY": [
+   [
+    70,
+    130,
+    4
+   ],
+   [
+    130,
+    300,
+    2
+   ],
+   [
+    300,
+    1100,
+    3
+   ]
+  ],
+  "diamond": "2.2.9 --sensitive -e 1e-5 -k 1000 --max-hsps 1 --query-cover 30 --subject-cover 30"
+ },
+ "limits": [
+  "young = lineage_restricted_candidate; not de novo, not unannotated, not function",
+  "Coffea_canephora and Picea_abies (RNA panel) have no annotated universe: absent from features.tsv",
+  "genome-only outgroups give support but are not part of density gating",
+  "synteny run only for young candidates vs two annotated outgroups per focal species; empty syntenic window does not prove de novo origin (loss, rearrangement, assembly gaps remain)",
+  "gene trees not built (IQ-TREE/OrthoFinder installed); Dollo loss reconciliation uses presence from similarity searches only",
+  "young = lineage_restricted_candidate; not de novo, not unannotated, not function"
+ ],
+ "pass2": {
+  "genomes_searched": [
+   "Acorus_tatarinowii",
+   "Amborella_trichopoda",
+   "Ananas_comosus",
+   "Aquilegia_coerulea",
+   "Arabidopsis_thaliana",
+   "Asparagus_officinalis",
+   "Azolla_filiculoides",
+   "Beta_vulgaris",
+   "Brachypodium_distachyon",
+   "Brassica_napus",
+   "Chara_braunii",
+   "Chlamydomonas_reinhardtii",
+   "Glycine_max",
+   "Klebsormidium_nitens",
+   "Liriodendron_chinense",
+   "Marchantia_polymorpha",
+   "Medicago_truncatula",
+   "Nelumbo_nucifera",
+   "Nymphaea_colorata",
+   "Oryza_sativa",
+   "Physcomitrium_patens",
+   "Selaginella_moellendorffii",
+   "Solanum_lycopersicum",
+   "Spirodela_polyrhiza",
+   "Volvox_carteri",
+   "Zostera_marina"
+  ],
+  "genome_calibration_decoy_based": {
+   "Acorus_tatarinowii": {
+    "ms_threshold": 2533.0,
+    "decoy_hits_ms>=30": 1809,
+    "decoy_pass_filters_at_ms60": 687,
+    "real_hits_pass": 120
+   },
+   "Amborella_trichopoda": {
+    "ms_threshold": 2575.0,
+    "decoy_hits_ms>=30": 1887,
+    "decoy_pass_filters_at_ms60": 668,
+    "real_hits_pass": 81
+   },
+   "Ananas_comosus": {
+    "ms_threshold": 1579.0,
+    "decoy_hits_ms>=30": 1857,
+    "decoy_pass_filters_at_ms60": 663,
+    "real_hits_pass": 394
+   },
+   "Aquilegia_coerulea": {
+    "ms_threshold": 1351.0,
+    "decoy_hits_ms>=30": 1395,
+    "decoy_pass_filters_at_ms60": 362,
+    "real_hits_pass": 443
+   },
+   "Arabidopsis_thaliana": {
+    "ms_threshold": 1604.0,
+    "decoy_hits_ms>=30": 1599,
+    "decoy_pass_filters_at_ms60": 624,
+    "real_hits_pass": 897
+   },
+   "Asparagus_officinalis": {
+    "ms_threshold": 1705.0,
+    "decoy_hits_ms>=30": 1638,
+    "decoy_pass_filters_at_ms60": 387,
+    "real_hits_pass": 313
+   },
+   "Azolla_filiculoides": {
+    "ms_threshold": 141.0,
+    "decoy_hits_ms>=30": 170,
+    "decoy_pass_filters_at_ms60": 1,
+    "real_hits_pass": 15
+   },
+   "Beta_vulgaris": {
+    "ms_threshold": 6073.0,
+    "decoy_hits_ms>=30": 1991,
+    "decoy_pass_filters_at_ms60": 783,
+    "real_hits_pass": 14
+   },
+   "Brachypodium_distachyon": {
+    "ms_threshold": 1823.0,
+    "decoy_hits_ms>=30": 1864,
+    "decoy_pass_filters_at_ms60": 757,
+    "real_hits_pass": 392
+   },
+   "Brassica_napus": {
+    "ms_threshold": 3146.0,
+    "decoy_hits_ms>=30": 1940,
+    "decoy_pass_filters_at_ms60": 646,
+    "real_hits_pass": 695
+   },
+   "Chara_braunii": {
+    "ms_threshold": 2928.0,
+    "decoy_hits_ms>=30": 2761,
+    "decoy_pass_filters_at_ms60": 825,
+    "real_hits_pass": 0
+   },
+   "Chlamydomonas_reinhardtii": {
+    "ms_threshold": 2864.0,
+    "decoy_hits_ms>=30": 2124,
+    "decoy_pass_filters_at_ms60": 1081,
+    "real_hits_pass": 0
+   },
+   "Glycine_max": {
+    "ms_threshold": 2129.0,
+    "decoy_hits_ms>=30": 1843,
+    "decoy_pass_filters_at_ms60": 536,
+    "real_hits_pass": 334
+   },
+   "Klebsormidium_nitens": {
+    "ms_threshold": 1158.0,
+    "decoy_hits_ms>=30": 1295,
+    "decoy_pass_filters_at_ms60": 342,
+    "real_hits_pass": 14
+   },
+   "Liriodendron_chinense": {
+    "ms_threshold": 2116.0,
+    "decoy_hits_ms>=30": 2016,
+    "decoy_pass_filters_at_ms60": 592,
+    "real_hits_pass": 248
+   },
+   "Marchantia_polymorpha": {
+    "ms_threshold": 1247.0,
+    "decoy_hits_ms>=30": 1595,
+    "decoy_pass_filters_at_ms60": 348,
+    "real_hits_pass": 48
+   },
+   "Medicago_truncatula": {
+    "ms_threshold": 3149.0,
+    "decoy_hits_ms>=30": 1700,
+    "decoy_pass_filters_at_ms60": 618,
+    "real_hits_pass": 156
+   },
+   "Nelumbo_nucifera": {
+    "ms_threshold": 2466.0,
+    "decoy_hits_ms>=30": 1848,
+    "decoy_pass_filters_at_ms60": 615,
+    "real_hits_pass": 160
+   },
+   "Nymphaea_colorata": {
+    "ms_threshold": 2684.0,
+    "decoy_hits_ms>=30": 1731,
+    "decoy_pass_filters_at_ms60": 582,
+    "real_hits_pass": 52
+   },
+   "Oryza_sativa": {
+    "ms_threshold": 2845.0,
+    "decoy_hits_ms>=30": 1969,
+    "decoy_pass_filters_at_ms60": 769,
+    "real_hits_pass": 366
+   },
+   "Physcomitrium_patens": {
+    "ms_threshold": 1232.0,
+    "decoy_hits_ms>=30": 1372,
+    "decoy_pass_filters_at_ms60": 291,
+    "real_hits_pass": 21
+   },
+   "Selaginella_moellendorffii": {
+    "ms_threshold": 1138.0,
+    "decoy_hits_ms>=30": 1471,
+    "decoy_pass_filters_at_ms60": 554,
+    "real_hits_pass": 146
+   },
+   "Solanum_lycopersicum": {
+    "ms_threshold": 5451.0,
+    "decoy_hits_ms>=30": 1903,
+    "decoy_pass_filters_at_ms60": 760,
+    "real_hits_pass": 17
+   },
+   "Spirodela_polyrhiza": {
+    "ms_threshold": 2112.0,
+    "decoy_hits_ms>=30": 1732,
+    "decoy_pass_filters_at_ms60": 699,
+    "real_hits_pass": 182
+   },
+   "Volvox_carteri": {
+    "ms_threshold": 2334.0,
+    "decoy_hits_ms>=30": 2042,
+    "decoy_pass_filters_at_ms60": 974,
+    "real_hits_pass": 1
+   },
+   "Zostera_marina": {
+    "ms_threshold": 2985.0,
+    "decoy_hits_ms>=30": 1426,
+    "decoy_pass_filters_at_ms60": 578,
+    "real_hits_pass": 2
+   }
+  },
+  "profile": "mmseqs2 search --num-iterations 3 -s 7.0 -e 1e-3, qcov/tcov>=0.3, vs all panel proteomes (own species excluded)",
+  "genome": "miniprot 0.18 -N 1 vs outgroup genomes (annotated and unannotated loci); decoys = reversed young proteins",
+  "families": "within-species mmseqs easy-cluster 80/50/30% aa id, cov 0.5; orthogroup column = within-species paralog family id (not cross-species orthogroup); dup bin = aa-identity proxy of paralog divergence, not calibrated age"
+ },
+ "revision2": {
+  "A3_synteny": {
+   "method": "MCScanX -b 2 -s 4 -k 40 -m 25 -e 1e-5 on DIAMOND --more-sensitive -e 1e-5 -k 5 -b 1 -c 4 hits of young genes and +-5 gene neighbours vs nearest annotated outgroup (near) and nearest >70 Ma (far); miniprot -N 5 of young protein and reversed decoy within the flanking-anchor window (+-10 kb)",
+   "rule": "strong window hit (ms>=max(60,max decoy), pos>=0.45, qcov>=0.5) or collinear annotated homolog in outgroup older than 70 Ma -> intermediate/ancient; weak (ms 30..thr) -> unresolved; empty window or no block -> unchanged, tagged",
+   "status_counts_by_outgroup": {
+    "Ananas_comosus": {
+     "anchor_annotated_homolog": 78,
+     "empty_window": 4047,
+     "hit_strong_in_window": 1,
+     "hit_weak_in_window": 32,
+     "no_block": 2966
+    },
+    "Arabidopsis_thaliana": {
+     "anchor_annotated_homolog": 666,
+     "empty_window": 3150,
+     "hit_strong_in_window": 5,
+     "hit_weak_in_window": 139,
+     "no_block": 2350
+    },
+    "Beta_vulgaris": {
+     "anchor_annotated_homolog": 3,
+     "empty_window": 114,
+     "no_block": 487
+    },
+    "Brachypodium_distachyon": {
+     "anchor_annotated_homolog": 389,
+     "empty_window": 5073,
+     "hit_strong_in_window": 17,
+     "hit_weak_in_window": 223,
+     "no_block": 857
+    },
+    "Brassica_napus": {
+     "anchor_annotated_homolog": 290,
+     "empty_window": 1252,
+     "hit_strong_in_window": 4,
+     "hit_weak_in_window": 168,
+     "no_block": 255
+    },
+    "Glycine_max": {
+     "anchor_annotated_homolog": 72,
+     "empty_window": 3254,
+     "hit_strong_in_window": 5,
+     "hit_weak_in_window": 23,
+     "no_block": 4457
+    },
+    "Medicago_truncatula": {
+     "anchor_annotated_homolog": 43,
+     "empty_window": 389,
+     "hit_strong_in_window": 1,
+     "hit_weak_in_window": 38,
+     "no_block": 218
+    },
+    "Solanum_lycopersicum": {
+     "anchor_annotated_homolog": 16,
+     "empty_window": 2739,
+     "hit_weak_in_window": 4,
+     "no_block": 2792
+    }
+   },
+   "decoy_strong_in_window_total": 2,
+   "n_pairs_done": 22,
+   "log": "qc/synteny_log.json"
+  },
+  "A3_step4_dollo": {
+   "rule": "Dollo reconciliation on consensus tree over proteome species; flag independent losses >= 4 (flag only, class unchanged); presence = pass1 DIAMOND, profile, genome supports; gene trees NOT built",
+   "per_species": {
+    "Arabidopsis_thaliana": {
+     "genes_with_support": 30767,
+     "loss_histogram(8=>=8)": {
+      "0": 15718,
+      "1": 5912,
+      "2": 2319,
+      "3": 1117,
+      "4": 750,
+      "5": 536,
+      "6": 447,
+      "7": 460,
+      "8": 3508
+     },
+     "flagged_losses>=4": 5701
+    },
+    "Beta_vulgaris": {
+     "genes_with_support": 23738,
+     "loss_histogram(8=>=8)": {
+      "0": 9967,
+      "1": 4055,
+      "2": 1606,
+      "3": 798,
+      "4": 511,
+      "5": 443,
+      "6": 409,
+      "7": 382,
+      "8": 5567
+     },
+     "flagged_losses>=4": 7312
+    },
+    "Brassica_napus": {
+     "genes_with_support": 90314,
+     "loss_histogram(8=>=8)": {
+      "0": 42075,
+      "1": 15332,
+      "2": 5920,
+      "3": 2880,
+      "4": 2002,
+      "5": 1525,
+      "6": 1355,
+      "7": 1506,
+      "8": 17719
+     },
+     "flagged_losses>=4": 24107
+    },
+    "Citrus_sinensis": {
+     "genes_with_support": 23152,
+     "loss_histogram(8=>=8)": {
+      "0": 11169,
+      "1": 4600,
+      "2": 1877,
+      "3": 864,
+      "4": 615,
+      "5": 488,
+      "6": 347,
+      "7": 364,
+      "8": 2828
+     },
+     "flagged_losses>=4": 4642
+    },
+    "Glycine_max": {
+     "genes_with_support": 46571,
+     "loss_histogram(8=>=8)": {
+      "0": 23222,
+      "1": 8982,
+      "2": 3560,
+      "3": 1626,
+      "4": 1014,
+      "5": 875,
+      "6": 720,
+      "7": 697,
+      "8": 5875
+     },
+     "flagged_losses>=4": 9181
+    },
+    "Helianthus_annuus": {
+     "genes_with_support": 52815,
+     "loss_histogram(8=>=8)": {
+      "0": 19094,
+      "1": 7693,
+      "2": 3029,
+      "3": 1739,
+      "4": 1236,
+      "5": 1103,
+      "6": 937,
+      "7": 887,
+      "8": 17097
+     },
+     "flagged_losses>=4": 21260
+    },
+    "Malus_domestica": {
+     "genes_with_support": 38698,
+     "loss_histogram(8=>=8)": {
+      "0": 18037,
+      "1": 7340,
+      "2": 2772,
+      "3": 1451,
+      "4": 926,
+      "5": 879,
+      "6": 702,
+      "7": 674,
+      "8": 5917
+     },
+     "flagged_losses>=4": 9098
+    },
+    "Medicago_truncatula": {
+     "genes_with_support": 31458,
+     "loss_histogram(8=>=8)": {
+      "0": 14480,
+      "1": 6116,
+      "2": 2562,
+      "3": 1256,
+      "4": 883,
+      "5": 660,
+      "6": 560,
+      "7": 555,
+      "8": 4386
+     },
+     "flagged_losses>=4": 7044
+    },
+    "Musa_acuminata": {
+     "genes_with_support": 90960,
+     "loss_histogram(8=>=8)": {
+      "0": 50896,
+      "1": 20111,
+      "2": 7319,
+      "3": 3033,
+      "4": 1588,
+      "5": 1036,
+      "6": 757,
+      "7": 695,
+      "8": 5525
+     },
+     "flagged_losses>=4": 9601
+    },
+    "Oryza_sativa": {
+     "genes_with_support": 28496,
+     "loss_histogram(8=>=8)": {
+      "0": 13413,
+      "1": 5594,
+      "2": 2400,
+      "3": 1134,
+      "4": 591,
+      "5": 444,
+      "6": 350,
+      "7": 332,
+      "8": 4238
+     },
+     "flagged_losses>=4": 5955
+    },
+    "Populus_trichocarpa": {
+     "genes_with_support": 29394,
+     "loss_histogram(8=>=8)": {
+      "0": 15793,
+      "1": 6126,
+      "2": 2312,
+      "3": 1113,
+      "4": 700,
+      "5": 591,
+      "6": 417,
+      "7": 365,
+      "8": 1977
+     },
+     "flagged_losses>=4": 4050
+    },
+    "Solanum_lycopersicum": {
+     "genes_with_support": 28340,
+     "loss_histogram(8=>=8)": {
+      "0": 13146,
+      "1": 5061,
+      "2": 1938,
+      "3": 887,
+      "4": 591,
+      "5": 465,
+      "6": 439,
+      "7": 455,
+      "8": 5358
+     },
+     "flagged_losses>=4": 7308
+    },
+    "Sorghum_bicolor": {
+     "genes_with_support": 27032,
+     "loss_histogram(8=>=8)": {
+      "0": 13136,
+      "1": 5370,
+      "2": 2150,
+      "3": 989,
+      "4": 531,
+      "5": 399,
+      "6": 293,
+      "7": 285,
+      "8": 3879
+     },
+     "flagged_losses>=4": 5387
+    },
+    "Vitis_vinifera": {
+     "genes_with_support": 24809,
+     "loss_histogram(8=>=8)": {
+      "0": 12229,
+      "1": 4971,
+      "2": 2102,
+      "3": 1073,
+      "4": 823,
+      "5": 557,
+      "6": 409,
+      "7": 384,
+      "8": 2261
+     },
+     "flagged_losses>=4": 4434
+    },
+    "Zea_mays": {
+     "genes_with_support": 32323,
+     "loss_histogram(8=>=8)": {
+      "0": 15633,
+      "1": 6238,
+      "2": 2460,
+      "3": 1103,
+      "4": 659,
+      "5": 387,
+      "6": 408,
+      "7": 329,
+      "8": 5106
+     },
+     "flagged_losses>=4": 6889
+    }
+   }
+  },
+  "A4_equal_density": {
+   "primary_rule": "strict full-density young (no support species >70 Ma by DIAMOND, profile or genome search) AND focal species passes density gate (>=4 proteomes 70-130, >=2 130-300, >=3 300-1100 Ma) AND profile search done; protein >=60 aa",
+   "matched_density_sensitivity": {
+    "Arabidopsis_thaliana": {
+     "n_bin_70_130_proteomes": 36,
+     "n_bin_incl_genome_only": 36,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 1921,
+     "n_young_primary_matched_density(frac>=0.5)": 2529,
+     "expected_young_primary_matched": 2496.8
+    },
+    "Beta_vulgaris": {
+     "n_bin_70_130_proteomes": 39,
+     "n_bin_incl_genome_only": 39,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 760,
+     "n_young_primary_matched_density(frac>=0.5)": 1122,
+     "expected_young_primary_matched": 1080.4
+    },
+    "Brassica_napus": {
+     "n_bin_70_130_proteomes": 36,
+     "n_bin_incl_genome_only": 36,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 4122,
+     "n_young_primary_matched_density(frac>=0.5)": 6361,
+     "expected_young_primary_matched": 6292.2
+    },
+    "Citrus_sinensis": {
+     "n_bin_70_130_proteomes": 41,
+     "n_bin_incl_genome_only": 41,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 404,
+     "n_young_primary_matched_density(frac>=0.5)": 661,
+     "expected_young_primary_matched": 661.6
+    },
+    "Glycine_max": {
+     "n_bin_70_130_proteomes": 37,
+     "n_bin_incl_genome_only": 37,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 682,
+     "n_young_primary_matched_density(frac>=0.5)": 1148,
+     "expected_young_primary_matched": 1165.4
+    },
+    "Helianthus_annuus": {
+     "n_bin_70_130_proteomes": 40,
+     "n_bin_incl_genome_only": 40,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 4772,
+     "n_young_primary_matched_density(frac>=0.5)": 6010,
+     "expected_young_primary_matched": 5891.3
+    },
+    "Malus_domestica": {
+     "n_bin_70_130_proteomes": 39,
+     "n_bin_incl_genome_only": 39,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 765,
+     "n_young_primary_matched_density(frac>=0.5)": 1240,
+     "expected_young_primary_matched": 1202.2
+    },
+    "Medicago_truncatula": {
+     "n_bin_70_130_proteomes": 37,
+     "n_bin_incl_genome_only": 37,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 658,
+     "n_young_primary_matched_density(frac>=0.5)": 987,
+     "expected_young_primary_matched": 1005.8
+    },
+    "Musa_acuminata": {
+     "n_bin_70_130_proteomes": 10,
+     "n_bin_incl_genome_only": 13,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 564,
+     "n_young_primary_matched_density(frac>=0.5)": 584,
+     "expected_young_primary_matched": 674.8
+    },
+    "Oryza_sativa": {
+     "n_bin_70_130_proteomes": 5,
+     "n_bin_incl_genome_only": 8,
+     "M_reference": 5,
+     "draws": 1,
+     "n_young_primary_strict_pass2": 1704,
+     "n_young_primary_matched_density(frac>=0.5)": 1704,
+     "expected_young_primary_matched": 1704.0
+    },
+    "Populus_trichocarpa": {
+     "n_bin_70_130_proteomes": 39,
+     "n_bin_incl_genome_only": 39,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 234,
+     "n_young_primary_matched_density(frac>=0.5)": 489,
+     "expected_young_primary_matched": 478.7
+    },
+    "Solanum_lycopersicum": {
+     "n_bin_70_130_proteomes": 37,
+     "n_bin_incl_genome_only": 37,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 603,
+     "n_young_primary_matched_density(frac>=0.5)": 1040,
+     "expected_young_primary_matched": 1033.3
+    },
+    "Sorghum_bicolor": {
+     "n_bin_70_130_proteomes": 5,
+     "n_bin_incl_genome_only": 8,
+     "M_reference": 5,
+     "draws": 1,
+     "n_young_primary_strict_pass2": 2011,
+     "n_young_primary_matched_density(frac>=0.5)": 2011,
+     "expected_young_primary_matched": 2011.0
+    },
+    "Vitis_vinifera": {
+     "n_bin_70_130_proteomes": 41,
+     "n_bin_incl_genome_only": 41,
+     "M_reference": 5,
+     "draws": 50,
+     "n_young_primary_strict_pass2": 378,
+     "n_young_primary_matched_density(frac>=0.5)": 618,
+     "expected_young_primary_matched": 623.3
+    },
+    "Zea_mays": {
+     "n_bin_70_130_proteomes": 5,
+     "n_bin_incl_genome_only": 8,
+     "M_reference": 5,
+     "draws": 1,
+     "n_young_primary_strict_pass2": 2771,
+     "n_young_primary_matched_density(frac>=0.5)": 2771,
+     "expected_young_primary_matched": 2771.0
+    }
+   },
+   "M_reference": 5,
+   "note": "matched-density young set adds genes whose far support lies only in dropped 70-130 Ma species; listed in qc/matched_density_young.tsv; genome-only outgroups in the bin are dropped from matched calls",
+   "n_Y_per_focal_species": {
+    "Arabidopsis_thaliana": {
+     "young_all": 1954,
+     "young_primary": 1908,
+     "young_primary_before_synteny": 1921,
+     "synteny_changes": {
+      "young->intermediate": 10,
+      "young_kept_empty_window": 1527,
+      "young_kept_no_informative_window": 427,
+      "young->unresolved_weak_syntenic_hit": 5
+     },
+     "class_counts": {
+      "ancient": 20292,
+      "intermediate": 8807,
+      "young": 1954,
+      "unresolved": 34299
+     }
+    },
+    "Beta_vulgaris": {
+     "young_all": 804,
+     "young_primary": 756,
+     "young_primary_before_synteny": 760,
+     "synteny_changes": {
+      "young_kept_no_informative_window": 503,
+      "young_kept_empty_window": 266,
+      "young->intermediate": 3,
+      "young->unresolved_weak_syntenic_hit": 1
+     },
+     "class_counts": {
+      "ancient": 13877,
+      "unresolved": 6341,
+      "intermediate": 9369,
+      "young": 804
+     }
+    },
+    "Brassica_napus": {
+     "young_all": 4160,
+     "young_primary": 4104,
+     "young_primary_before_synteny": 4122,
+     "synteny_changes": {
+      "young_kept_no_informative_window": 1038,
+      "young_kept_empty_window": 3122,
+      "young->intermediate": 14,
+      "young->unresolved_weak_syntenic_hit": 4
+     },
+     "class_counts": {
+      "ancient": 53678,
+      "young": 4160,
+      "intermediate": 32125,
+      "unresolved": 33251
+     }
+    },
+    "Citrus_sinensis": {
+     "young_all": 404,
+     "young_primary": 404,
+     "young_primary_before_synteny": 404,
+     "synteny_changes": {
+      "young_kept_no_informative_window": 326,
+      "young_kept_empty_window": 78
+     },
+     "class_counts": {
+      "ancient": 15532,
+      "intermediate": 7439,
+      "unresolved": 5957,
+      "young": 404
+     }
+    },
+    "Glycine_max": {
+     "young_all": 682,
+     "young_primary": 675,
+     "young_primary_before_synteny": 682,
+     "synteny_changes": {
+      "young_kept_empty_window": 404,
+      "young_kept_no_informative_window": 278,
+      "young->intermediate": 7
+     },
+     "class_counts": {
+      "ancient": 31834,
+      "intermediate": 14276,
+      "unresolved": 12256,
+      "young": 682
+     }
+    },
+    "Helianthus_annuus": {
+     "young_all": 4762,
+     "young_primary": 4756,
+     "young_primary_before_synteny": 4772,
+     "synteny_changes": {
+      "young_kept_empty_window": 2473,
+      "young_kept_no_informative_window": 2289,
+      "young->intermediate": 13,
+      "young->unresolved_weak_syntenic_hit": 3
+     },
+     "class_counts": {
+      "intermediate": 25586,
+      "ancient": 26136,
+      "unresolved": 26824,
+      "young": 4762
+     }
+    },
+    "Malus_domestica": {
+     "young_all": 756,
+     "young_primary": 754,
+     "young_primary_before_synteny": 765,
+     "synteny_changes": {
+      "young_kept_empty_window": 358,
+      "young_kept_no_informative_window": 398,
+      "young->intermediate": 8,
+      "young->unresolved_weak_syntenic_hit": 3
+     },
+     "class_counts": {
+      "unresolved": 12775,
+      "ancient": 25363,
+      "intermediate": 12910,
+      "young": 756
+     }
+    },
+    "Medicago_truncatula": {
+     "young_all": 660,
+     "young_primary": 657,
+     "young_primary_before_synteny": 658,
+     "synteny_changes": {
+      "young_kept_empty_window": 362,
+      "young_kept_no_informative_window": 298,
+      "young->intermediate": 1
+     },
+     "class_counts": {
+      "ancient": 19808,
+      "intermediate": 11290,
+      "unresolved": 7833,
+      "young": 660
+     }
+    },
+    "Musa_acuminata": {
+     "young_all": 546,
+     "young_primary": 545,
+     "young_primary_before_synteny": 564,
+     "synteny_changes": {
+      "young_kept_no_informative_window": 448,
+      "young_kept_empty_window": 98,
+      "young->intermediate": 18,
+      "young->unresolved_weak_syntenic_hit": 1
+     },
+     "class_counts": {
+      "intermediate": 21775,
+      "ancient": 68797,
+      "unresolved": 41788,
+      "young": 546
+     }
+    },
+    "Oryza_sativa": {
+     "young_all": 1695,
+     "young_primary": 1679,
+     "young_primary_before_synteny": 1704,
+     "synteny_changes": {
+      "young_kept_empty_window": 1439,
+      "young_kept_no_informative_window": 254,
+      "young->intermediate": 16,
+      "young->unresolved_weak_syntenic_hit": 9
+     },
+     "class_counts": {
+      "unresolved": 10367,
+      "ancient": 18157,
+      "intermediate": 9278,
+      "young": 1695
+     }
+    },
+    "Populus_trichocarpa": {
+     "young_all": 221,
+     "young_primary": 221,
+     "young_primary_before_synteny": 234,
+     "synteny_changes": {
+      "young_kept_empty_window": 66,
+      "young_kept_no_informative_window": 155,
+      "young->intermediate": 14,
+      "young->unresolved_weak_syntenic_hit": 1
+     },
+     "class_counts": {
+      "ancient": 21698,
+      "intermediate": 7547,
+      "unresolved": 5155,
+      "young": 221
+     }
+    },
+    "Solanum_lycopersicum": {
+     "young_all": 601,
+     "young_primary": 600,
+     "young_primary_before_synteny": 603,
+     "synteny_changes": {
+      "young_kept_empty_window": 114,
+      "young_kept_no_informative_window": 487,
+      "young->intermediate": 3
+     },
+     "class_counts": {
+      "ancient": 17927,
+      "intermediate": 9859,
+      "unresolved": 13089,
+      "young": 601
+     }
+    },
+    "Sorghum_bicolor": {
+     "young_all": 2006,
+     "young_primary": 1991,
+     "young_primary_before_synteny": 2011,
+     "synteny_changes": {
+      "young_kept_empty_window": 1787,
+      "young_kept_no_informative_window": 219,
+      "young->unresolved_weak_syntenic_hit": 9,
+      "young->intermediate": 12
+     },
+     "class_counts": {
+      "intermediate": 8273,
+      "ancient": 17685,
+      "young": 2006,
+      "unresolved": 4981
+     }
+    },
+    "Vitis_vinifera": {
+     "young_all": 378,
+     "young_primary": 378,
+     "young_primary_before_synteny": 378,
+     "synteny_changes": {
+      "young_kept_no_informative_window": 335,
+      "young_kept_empty_window": 43
+     },
+     "class_counts": {
+      "ancient": 16803,
+      "intermediate": 7857,
+      "unresolved": 4553,
+      "young": 378
+     }
+    },
+    "Zea_mays": {
+     "young_all": 2768,
+     "young_primary": 2727,
+     "young_primary_before_synteny": 2771,
+     "synteny_changes": {
+      "young_kept_empty_window": 2329,
+      "young_kept_no_informative_window": 439,
+      "young->intermediate": 33,
+      "young->unresolved_weak_syntenic_hit": 13
+     },
+     "class_counts": {
+      "intermediate": 9522,
+      "ancient": 21498,
+      "young": 2768,
+      "unresolved": 16211
+     }
+    }
+   }
+  },
+  "A5_dated_tree": {
+   "status": "no_tree_available",
+   "candidates": [
+    {
+     "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/README.md",
+     "sha256": "617f52bb32914674d9c4048ed15dfbbd98e069982deeec643d6bec401f383c24",
+     "bytes": 1563
+    }
+   ],
+   "error": "RuntimeError: no .tre object in dataset manifest"
+  },
+  "A5_cutoff_sensitivity": {
+   "cuts_Ma": [
+    50,
+    55,
+    60,
+    70,
+    80,
+    90,
+    100,
+    120
+   ],
+   "per_species": {
+    "Arabidopsis_thaliana": {
+     "consensus@50Ma": {
+      "young_all": 1961,
+      "young_primary": 1913
+     },
+     "consensus@55Ma": {
+      "young_all": 1961,
+      "young_primary": 1913
+     },
+     "consensus@60Ma": {
+      "young_all": 1961,
+      "young_primary": 1913
+     },
+     "consensus@70Ma": {
+      "young_all": 1969,
+      "young_primary": 1921
+     },
+     "consensus@80Ma": {
+      "young_all": 1969,
+      "young_primary": 1921
+     },
+     "consensus@90Ma": {
+      "young_all": 1969,
+      "young_primary": 1921
+     },
+     "consensus@100Ma": {
+      "young_all": 2025,
+      "young_primary": 1976
+     },
+     "consensus@120Ma": {
+      "young_all": 3058,
+      "young_primary": 3005
+     }
+    },
+    "Beta_vulgaris": {
+     "consensus@50Ma": {
+      "young_all": 808,
+      "young_primary": 760
+     },
+     "consensus@55Ma": {
+      "young_all": 808,
+      "young_primary": 760
+     },
+     "consensus@60Ma": {
+      "young_all": 808,
+      "young_primary": 760
+     },
+     "consensus@70Ma": {
+      "young_all": 808,
+      "young_primary": 760
+     },
+     "consensus@80Ma": {
+      "young_all": 808,
+      "young_primary": 760
+     },
+     "consensus@90Ma": {
+      "young_all": 808,
+      "young_primary": 760
+     },
+     "consensus@100Ma": {
+      "young_all": 808,
+      "young_primary": 760
+     },
+     "consensus@120Ma": {
+      "young_all": 1397,
+      "young_primary": 1339
+     }
+    },
+    "Brassica_napus": {
+     "consensus@50Ma": {
+      "young_all": 4152,
+      "young_primary": 4096
+     },
+     "consensus@55Ma": {
+      "young_all": 4152,
+      "young_primary": 4096
+     },
+     "consensus@60Ma": {
+      "young_all": 4152,
+      "young_primary": 4096
+     },
+     "consensus@70Ma": {
+      "young_all": 4178,
+      "young_primary": 4122
+     },
+     "consensus@80Ma": {
+      "young_all": 4178,
+      "young_primary": 4122
+     },
+     "consensus@90Ma": {
+      "young_all": 4178,
+      "young_primary": 4122
+     },
+     "consensus@100Ma": {
+      "young_all": 4277,
+      "young_primary": 4220
+     },
+     "consensus@120Ma": {
+      "young_all": 8596,
+      "young_primary": 8486
+     }
+    },
+    "Citrus_sinensis": {
+     "consensus@50Ma": {
+      "young_all": 404,
+      "young_primary": 404
+     },
+     "consensus@55Ma": {
+      "young_all": 404,
+      "young_primary": 404
+     },
+     "consensus@60Ma": {
+      "young_all": 404,
+      "young_primary": 404
+     },
+     "consensus@70Ma": {
+      "young_all": 404,
+      "young_primary": 404
+     },
+     "consensus@80Ma": {
+      "young_all": 404,
+      "young_primary": 404
+     },
+     "consensus@90Ma": {
+      "young_all": 404,
+      "young_primary": 404
+     },
+     "consensus@100Ma": {
+      "young_all": 433,
+      "young_primary": 433
+     },
+     "consensus@120Ma": {
+      "young_all": 989,
+      "young_primary": 984
+     }
+    },
+    "Glycine_max": {
+     "consensus@50Ma": {
+      "young_all": 569,
+      "young_primary": 562
+     },
+     "consensus@55Ma": {
+      "young_all": 689,
+      "young_primary": 682
+     },
+     "consensus@60Ma": {
+      "young_all": 689,
+      "young_primary": 682
+     },
+     "consensus@70Ma": {
+      "young_all": 689,
+      "young_primary": 682
+     },
+     "consensus@80Ma": {
+      "young_all": 689,
+      "young_primary": 682
+     },
+     "consensus@90Ma": {
+      "young_all": 689,
+      "young_primary": 682
+     },
+     "consensus@100Ma": {
+      "young_all": 704,
+      "young_primary": 696
+     },
+     "consensus@120Ma": {
+      "young_all": 1725,
+      "young_primary": 1706
+     }
+    },
+    "Helianthus_annuus": {
+     "consensus@50Ma": {
+      "young_all": 4778,
+      "young_primary": 4772
+     },
+     "consensus@55Ma": {
+      "young_all": 4778,
+      "young_primary": 4772
+     },
+     "consensus@60Ma": {
+      "young_all": 4778,
+      "young_primary": 4772
+     },
+     "consensus@70Ma": {
+      "young_all": 4778,
+      "young_primary": 4772
+     },
+     "consensus@80Ma": {
+      "young_all": 4778,
+      "young_primary": 4772
+     },
+     "consensus@90Ma": {
+      "young_all": 4834,
+      "young_primary": 4828
+     },
+     "consensus@100Ma": {
+      "young_all": 4975,
+      "young_primary": 4969
+     },
+     "consensus@120Ma": {
+      "young_all": 6686,
+      "young_primary": 6673
+     }
+    },
+    "Malus_domestica": {
+     "consensus@50Ma": {
+      "young_all": 742,
+      "young_primary": 741
+     },
+     "consensus@55Ma": {
+      "young_all": 742,
+      "young_primary": 741
+     },
+     "consensus@60Ma": {
+      "young_all": 742,
+      "young_primary": 741
+     },
+     "consensus@70Ma": {
+      "young_all": 767,
+      "young_primary": 765
+     },
+     "consensus@80Ma": {
+      "young_all": 767,
+      "young_primary": 765
+     },
+     "consensus@90Ma": {
+      "young_all": 767,
+      "young_primary": 765
+     },
+     "consensus@100Ma": {
+      "young_all": 793,
+      "young_primary": 791
+     },
+     "consensus@120Ma": {
+      "young_all": 1523,
+      "young_primary": 1519
+     }
+    },
+    "Medicago_truncatula": {
+     "consensus@50Ma": {
+      "young_all": 502,
+      "young_primary": 500
+     },
+     "consensus@55Ma": {
+      "young_all": 661,
+      "young_primary": 658
+     },
+     "consensus@60Ma": {
+      "young_all": 661,
+      "young_primary": 658
+     },
+     "consensus@70Ma": {
+      "young_all": 661,
+      "young_primary": 658
+     },
+     "consensus@80Ma": {
+      "young_all": 661,
+      "young_primary": 658
+     },
+     "consensus@90Ma": {
+      "young_all": 661,
+      "young_primary": 658
+     },
+     "consensus@100Ma": {
+      "young_all": 684,
+      "young_primary": 681
+     },
+     "consensus@120Ma": {
+      "young_all": 1520,
+      "young_primary": 1512
+     }
+    },
+    "Musa_acuminata": {
+     "consensus@50Ma": {
+      "young_all": 565,
+      "young_primary": 564
+     },
+     "consensus@55Ma": {
+      "young_all": 565,
+      "young_primary": 564
+     },
+     "consensus@60Ma": {
+      "young_all": 565,
+      "young_primary": 564
+     },
+     "consensus@70Ma": {
+      "young_all": 565,
+      "young_primary": 564
+     },
+     "consensus@80Ma": {
+      "young_all": 565,
+      "young_primary": 564
+     },
+     "consensus@90Ma": {
+      "young_all": 565,
+      "young_primary": 564
+     },
+     "consensus@100Ma": {
+      "young_all": 565,
+      "young_primary": 564
+     },
+     "consensus@120Ma": {
+      "young_all": 1208,
+      "young_primary": 1206
+     }
+    },
+    "Oryza_sativa": {
+     "consensus@50Ma": {
+      "young_all": 1081,
+      "young_primary": 1073
+     },
+     "consensus@55Ma": {
+      "young_all": 1720,
+      "young_primary": 1704
+     },
+     "consensus@60Ma": {
+      "young_all": 1720,
+      "young_primary": 1704
+     },
+     "consensus@70Ma": {
+      "young_all": 1720,
+      "young_primary": 1704
+     },
+     "consensus@80Ma": {
+      "young_all": 1720,
+      "young_primary": 1704
+     },
+     "consensus@90Ma": {
+      "young_all": 1720,
+      "young_primary": 1704
+     },
+     "consensus@100Ma": {
+      "young_all": 1751,
+      "young_primary": 1735
+     },
+     "consensus@120Ma": {
+      "young_all": 2030,
+      "young_primary": 2012
+     }
+    },
+    "Populus_trichocarpa": {
+     "consensus@50Ma": {
+      "young_all": 221,
+      "young_primary": 219
+     },
+     "consensus@55Ma": {
+      "young_all": 221,
+      "young_primary": 219
+     },
+     "consensus@60Ma": {
+      "young_all": 221,
+      "young_primary": 219
+     },
+     "consensus@70Ma": {
+      "young_all": 236,
+      "young_primary": 234
+     },
+     "consensus@80Ma": {
+      "young_all": 236,
+      "young_primary": 234
+     },
+     "consensus@90Ma": {
+      "young_all": 236,
+      "young_primary": 234
+     },
+     "consensus@100Ma": {
+      "young_all": 236,
+      "young_primary": 234
+     },
+     "consensus@120Ma": {
+      "young_all": 720,
+      "young_primary": 715
+     }
+    },
+    "Solanum_lycopersicum": {
+     "consensus@50Ma": {
+      "young_all": 597,
+      "young_primary": 596
+     },
+     "consensus@55Ma": {
+      "young_all": 597,
+      "young_primary": 596
+     },
+     "consensus@60Ma": {
+      "young_all": 597,
+      "young_primary": 596
+     },
+     "consensus@70Ma": {
+      "young_all": 604,
+      "young_primary": 603
+     },
+     "consensus@80Ma": {
+      "young_all": 604,
+      "young_primary": 603
+     },
+     "consensus@90Ma": {
+      "young_all": 609,
+      "young_primary": 608
+     },
+     "consensus@100Ma": {
+      "young_all": 621,
+      "young_primary": 620
+     },
+     "consensus@120Ma": {
+      "young_all": 1547,
+      "young_primary": 1531
+     }
+    },
+    "Sorghum_bicolor": {
+     "consensus@50Ma": {
+      "young_all": 1435,
+      "young_primary": 1424
+     },
+     "consensus@55Ma": {
+      "young_all": 2027,
+      "young_primary": 2011
+     },
+     "consensus@60Ma": {
+      "young_all": 2027,
+      "young_primary": 2011
+     },
+     "consensus@70Ma": {
+      "young_all": 2027,
+      "young_primary": 2011
+     },
+     "consensus@80Ma": {
+      "young_all": 2027,
+      "young_primary": 2011
+     },
+     "consensus@90Ma": {
+      "young_all": 2027,
+      "young_primary": 2011
+     },
+     "consensus@100Ma": {
+      "young_all": 2061,
+      "young_primary": 2045
+     },
+     "consensus@120Ma": {
+      "young_all": 2313,
+      "young_primary": 2296
+     }
+    },
+    "Vitis_vinifera": {
+     "consensus@50Ma": {
+      "young_all": 378,
+      "young_primary": 378
+     },
+     "consensus@55Ma": {
+      "young_all": 378,
+      "young_primary": 378
+     },
+     "consensus@60Ma": {
+      "young_all": 378,
+      "young_primary": 378
+     },
+     "consensus@70Ma": {
+      "young_all": 378,
+      "young_primary": 378
+     },
+     "consensus@80Ma": {
+      "young_all": 378,
+      "young_primary": 378
+     },
+     "consensus@90Ma": {
+      "young_all": 378,
+      "young_primary": 378
+     },
+     "consensus@100Ma": {
+      "young_all": 378,
+      "young_primary": 378
+     },
+     "consensus@120Ma": {
+      "young_all": 921,
+      "young_primary": 919
+     }
+    },
+    "Zea_mays": {
+     "consensus@50Ma": {
+      "young_all": 2210,
+      "young_primary": 2172
+     },
+     "consensus@55Ma": {
+      "young_all": 2814,
+      "young_primary": 2771
+     },
+     "consensus@60Ma": {
+      "young_all": 2814,
+      "young_primary": 2771
+     },
+     "consensus@70Ma": {
+      "young_all": 2814,
+      "young_primary": 2771
+     },
+     "consensus@80Ma": {
+      "young_all": 2814,
+      "young_primary": 2771
+     },
+     "consensus@90Ma": {
+      "young_all": 2814,
+      "young_primary": 2771
+     },
+     "consensus@100Ma": {
+      "young_all": 2851,
+      "young_primary": 2808
+     },
+     "consensus@120Ma": {
+      "young_all": 3174,
+      "young_primary": 3126
+     }
+    }
+   },
+   "caveat": "cuts <=70 fully supported by profile/genome evidence; cuts >70 are lower-bound (genes newly young at higher cuts have pass-1 evidence only)"
+  },
+  "concordance_unified_rule_vs_pass2_cut70": {
+   "Arabidopsis_thaliana": {
+    "agree": 31267,
+    "disagree": 0
+   },
+   "Beta_vulgaris": {
+    "agree": 24191,
+    "disagree": 0
+   },
+   "Brassica_napus": {
+    "agree": 90652,
+    "disagree": 0
+   },
+   "Citrus_sinensis": {
+    "agree": 23505,
+    "disagree": 0
+   },
+   "Glycine_max": {
+    "agree": 46986,
+    "disagree": 0
+   },
+   "Helianthus_annuus": {
+    "agree": 57171,
+    "disagree": 0
+   },
+   "Malus_domestica": {
+    "agree": 39273,
+    "disagree": 0
+   },
+   "Medicago_truncatula": {
+    "agree": 31877,
+    "disagree": 0
+   },
+   "Musa_acuminata": {
+    "agree": 91429,
+    "disagree": 0
+   },
+   "Oryza_sativa": {
+    "agree": 29360,
+    "disagree": 0
+   },
+   "Populus_trichocarpa": {
+    "agree": 29542,
+    "disagree": 0
+   },
+   "Solanum_lycopersicum": {
+    "agree": 28562,
+    "disagree": 0
+   },
+   "Sorghum_bicolor": {
+    "agree": 28194,
+    "disagree": 0
+   },
+   "Vitis_vinifera": {
+    "agree": 25164,
+    "disagree": 0
+   },
+   "Zea_mays": {
+    "agree": 34196,
+    "disagree": 0
+   }
+  },
+  "A6_declarations": [
+   "No cross-species orthogroup variant is computed: the orthogroup column is a within-species paralog family id (mmseqs 80/50/30% aa), not a cross-species orthogroup.",
+   "Mappability = GenMap 1.3.0 on canonical CDS (transcript-level, K/E in ref/mappability_summary.json), not genome-wide."
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+panel	test_id	label	estimate	ci_low	ci_high	n_families	status	decision	analysis_status	margin_used
+a_variants_age_error_endpoints	primary	Primary (margin 0.05; log2FC ≥ 1; FDR 0.05) (k=9)	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	9.0	estimated	equivalent_within_margin	confirmatory	0.05
+a_variants_age_error_endpoints	S01	S01: induction threshold log2FC ≥ 0.585 (k=9)	-0.0326291554720234	-0.059312298266225	-0.0059460126778218	9.0	estimated	negative_relevance_unresolved	exploratory	0.05
+a_variants_age_error_endpoints	S02	S02: induction threshold log2FC ≥ 2.0 (k=9)	-0.0245892324830169	-0.0387574951255043	-0.0104209698405296	9.0	estimated	nonzero_but_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	S03	S03: FDR ≤ 0.01 (k=9)	-0.0141475520931365	-0.0339039669268503	0.0056088627405771	9.0	estimated	equivalent_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	S04	S04: maximum SMD 0.1 (k=7)	-0.0225175050558471	-0.0594477474649944	0.0144127373533	7.0	estimated	inconclusive	exploratory	0.05
+a_variants_age_error_endpoints	S05	S05: maximum SMD 0.25 (k=10)	-0.0196495663097203	-0.0441867259288651	0.0048875933094244	10.0	estimated	equivalent_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	S06	S06: margin changed 0.05 → 0.03 (estimate unchanged) (k=9)	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	9.0	estimated	inconclusive	exploratory	0.03
+a_variants_age_error_endpoints	S13	S13: minimum young coverage 0.8 (k=7)	-0.0334135910354395	-0.0591967245919108	-0.0076304574789682	7.0	estimated	negative_relevance_unresolved	exploratory	0.05
+a_variants_age_error_endpoints	S11	S11: ancient + intermediate comparator (k=9)	-0.0228918136973986	-0.040989352424525	-0.0047942749702722	9.0	estimated	nonzero_but_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	S12	S12: young proteins < 80 aa excluded (k=9)	-0.0232528445126933	-0.050450571303569	0.0039448822781823	9.0	estimated	inconclusive	exploratory	0.05
+a_variants_age_error_endpoints	E1c_ancient450	E1c: ancient = node ≥ 450 Ma (k=9)	-0.022380590504138	-0.0490943088304713	0.0043331278221951	9.0	estimated	equivalent_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	E2a_min_control_1.3	E2a: log10(1+control mean) ≥ 1.3 (k=7)	-0.0104002648661747	-0.0458898824618847	0.0250893527295352	7.0	estimated	equivalent_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	age_error_0.1	Age error: 10% of young swapped to ancient (k=9)	-0.0179327400044801	-0.0426939104268399	0.0068284304178796	9.0	estimated	equivalent_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	age_error_0.2	Age error: 20% of young swapped to ancient (k=10)	-0.0157365764583263	-0.0344344632230042	0.0029613103063515	10.0	estimated	equivalent_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	age_error_0.3	Age error: 30% of young swapped to ancient (k=10)	-0.0131382893040206	-0.0321525400454892	0.005875961437448	10.0	estimated	equivalent_within_margin	exploratory	0.05
+a_variants_age_error_endpoints	suppression_endpoint	Suppression endpoint (log2FC ≤ −1) (k=9)	0.0338545373106972	-0.0085647636868598	0.0762738383082543	9.0	estimated	inconclusive	exploratory	0.05
+a_variants_age_error_endpoints	unmatched_rd	Unmatched RD (confounded; descriptive) (k=10)	0.0278472212544647	-0.0165132286876544	0.0722076711965838	10.0	estimated	NA	descriptive	0.05
+b_leave_one_family_out	S10_drop_Amaranthaceae	drop Amaranthaceae (k=8)	-0.0306915725794512	-0.0532090554051948	-0.0081740897537077	8.0	estimated	negative_relevance_unresolved	exploratory	
+b_leave_one_family_out	S10_drop_Asteraceae	drop Asteraceae (k=8)	-0.0156960280101806	-0.0409842271852199	0.0095921711648585	8.0	estimated	equivalent_within_margin	exploratory	
+b_leave_one_family_out	S10_drop_Brassicaceae	drop Brassicaceae (k=8)	-0.0211574973473079	-0.0522313387786099	0.009916344083994	8.0	estimated	inconclusive	exploratory	
+b_leave_one_family_out	S10_drop_Fabaceae	drop Fabaceae (k=8)	-0.0248145165334357	-0.0555424679535387	0.0059134348866672	8.0	estimated	inconclusive	exploratory	
+b_leave_one_family_out	S10_drop_Musaceae	drop Musaceae (k=8)	-0.0215527876530664	-0.0527383933331044	0.0096328180269716	8.0	estimated	inconclusive	exploratory	
+b_leave_one_family_out	S10_drop_Poaceae	drop Poaceae (k=8)	-0.0202898312268517	-0.050988886923675	0.0104092244699715	8.0	estimated	inconclusive	exploratory	
+b_leave_one_family_out	S10_drop_Rosaceae	drop Rosaceae (k=9)	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	9.0	estimated	equivalent_within_margin	exploratory	
+b_leave_one_family_out	S10_drop_Rutaceae	drop Rutaceae (k=8)	-0.0239472095335109	-0.0550385393290723	0.0071441202620504	8.0	estimated	inconclusive	exploratory	
+b_leave_one_family_out	S10_drop_Salicaceae	drop Salicaceae (k=8)	-0.0260684369827907	-0.0559449830232213	0.0038081090576397	8.0	estimated	inconclusive	exploratory	
+b_leave_one_family_out	S10_drop_Vitaceae	drop Vitaceae (k=8)	-0.0189972397890252	-0.0487943575350391	0.0107998779569886	8.0	estimated	equivalent_within_margin	exploratory	

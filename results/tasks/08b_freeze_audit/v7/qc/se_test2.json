@@ -1,0 +1,185 @@
+{
+ "frozen_consumer_sha256": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+ "work_consumer_sha256": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+ "byte_identical": true,
+ "SRR18095201": {
+  "layout.json": {
+   "unit": "SRR18095201",
+   "species": "Sorghum_bicolor",
+   "id_type": "bracket_gene",
+   "files": 1,
+   "sra_xml_layout": "PAIRED",
+   "vdb_dump_layout": "PAIRED",
+   "vdb_dump_bio_reads_per_spot": {
+    "2": 1000
+   },
+   "layout_source": "vdb_dump",
+   "layout_disagreement": false,
+   "fastp_args": [
+    "--stdin",
+    "-o",
+    "/work/.scratch/SRR18095201_t1.fq.gz",
+    "-j",
+    "/work/quant/SRR18095201/fastp.json",
+    "-h",
+    "/work/.scratch/SRR18095201_fastp.html",
+    "-z",
+    "1",
+    "-w",
+    "4",
+    "--interleaved_in",
+    "-O",
+    "/work/.scratch/SRR18095201_t2.fq.gz",
+    "--detect_adapter_for_pe",
+    "--adapter_sequence",
+    "AGATCGGAAGAGCACACGTCTGAACTCCAGTCA",
+    "--adapter_sequence_r2",
+    "AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT"
+   ],
+   "paired": true
+  },
+  "salmon_meta_info.json": {
+   "percent_mapped": 80.35645789552709,
+   "num_processed": 23989874,
+   "num_mapped": 19277413,
+   "salmon_version": "2.12.0"
+  },
+  "vdb_validate_tail": "lumn 'READ_LEN': md5 ok\n2026-12-06T21:03:07 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok\n2026-12-06T21:03:07 vdb-validate.3.4.1 info: Database '/work/.scratch/SRR18095201.sra' contains only unaligned reads\n2026-12-06T21:03:07 vdb-validate.3.4.1 info: Database 'SRR18095201.sra' is consistent\n",
+  "fastp": {
+   "command": "fastp --stdin -o /work/.scratch/SRR18095201_t1.fq.gz -j /work/quant/SRR18095201/fastp.json -h /work/.scratch/SRR18095201_fastp.html -z 1 -w 4 --interleaved_in -O /work/.scratch/SRR18095201_t2.fq.gz --detect_adapter_for_pe --adapter_sequence AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter_sequence_r2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT ",
+   "before_reads": 48519040,
+   "after_reads": 47979748,
+   "read1_mean_length_before": 149,
+   "adapter_trimmed_reads": 261810
+  },
+  "new_genes": 28125,
+  "new_sum": 19277412.962,
+  "earlier": [
+   {
+    "script_sha256": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+    "derived_utc": "2026-12-06T21:11:40.485041+00:00",
+    "exists": true,
+    "earlier_layout": {
+     "paired": true,
+     "layout_source": "vdb_dump",
+     "vdb_dump_layout": "PAIRED",
+     "sra_xml_layout": "PAIRED"
+    },
+    "old_genes": 28125,
+    "shared_keys": 28125,
+    "sum_old": 19277412.962,
+    "log1p_pearson": 1.0
+   },
+   {
+    "script_sha256": "c53a1ac8564560fef8d240ebcebb2259daa2605ea0bbda1bc23474a35937ff04",
+    "derived_utc": "2026-12-04T00:38:43.105860+00:00",
+    "exists": true,
+    "earlier_layout": {
+     "paired": true,
+     "layout_source": "reads"
+    },
+    "compare_error": "ValueError(\"'num_reads' is not in list\")"
+   },
+   {
+    "script_sha256": "c53a1ac8564560fef8d240ebcebb2259daa2605ea0bbda1bc23474a35937ff04",
+    "derived_utc": "2026-12-06T03:06:49.644976+00:00",
+    "exists": true,
+    "earlier_layout": {
+     "paired": true,
+     "layout_source": "reads"
+    },
+    "compare_error": "ValueError(\"'num_reads' is not in list\")"
+   }
+  ]
+ },
+ "SRR18095200": {
+  "layout.json": {
+   "unit": "SRR18095200",
+   "species": "Sorghum_bicolor",
+   "id_type": "bracket_gene",
+   "files": 1,
+   "sra_xml_layout": "PAIRED",
+   "vdb_dump_layout": "PAIRED",
+   "vdb_dump_bio_reads_per_spot": {
+    "2": 1000
+   },
+   "layout_source": "vdb_dump",
+   "layout_disagreement": false,
+   "fastp_args": [
+    "--stdin",
+    "-o",
+    "/work/.scratch/SRR18095200_t1.fq.gz",
+    "-j",
+    "/work/quant/SRR18095200/fastp.json",
+    "-h",
+    "/work/.scratch/SRR18095200_fastp.html",
+    "-z",
+    "1",
+    "-w",
+    "4",
+    "--interleaved_in",
+    "-O",
+    "/work/.scratch/SRR18095200_t2.fq.gz",
+    "--detect_adapter_for_pe",
+    "--adapter_sequence",
+    "AGATCGGAAGAGCACACGTCTGAACTCCAGTCA",
+    "--adapter_sequence_r2",
+    "AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT"
+   ],
+   "paired": true
+  },
+  "salmon_meta_info.json": {
+   "percent_mapped": 79.47853684783945,
+   "num_processed": 28459077,
+   "num_mapped": 22618858,
+   "salmon_version": "2.12.0"
+  },
+  "vdb_validate_tail": "lumn 'READ_LEN': md5 ok\n2026-12-06T21:14:09 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok\n2026-12-06T21:14:09 vdb-validate.3.4.1 info: Database '/work/.scratch/SRR18095200.sra' contains only unaligned reads\n2026-12-06T21:14:09 vdb-validate.3.4.1 info: Database 'SRR18095200.sra' is consistent\n",
+  "fastp": {
+   "command": "fastp --stdin -o /work/.scratch/SRR18095200_t1.fq.gz -j /work/quant/SRR18095200/fastp.json -h /work/.scratch/SRR18095200_fastp.html -z 1 -w 4 --interleaved_in -O /work/.scratch/SRR18095200_t2.fq.gz --detect_adapter_for_pe --adapter_sequence AGATCGGAAGAGCACACGTCTGAACTCCAGTCA --adapter_sequence_r2 AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGT ",
+   "before_reads": 57597124,
+   "after_reads": 56918154,
+   "read1_mean_length_before": 149,
+   "adapter_trimmed_reads": 415639
+  },
+  "new_genes": 28125,
+  "new_sum": 22618857.923,
+  "earlier": [
+   {
+    "script_sha256": "c53a1ac8564560fef8d240ebcebb2259daa2605ea0bbda1bc23474a35937ff04",
+    "derived_utc": "2026-12-06T03:19:27.254324+00:00",
+    "exists": true,
+    "earlier_layout": {
+     "paired": true,
+     "layout_source": "reads"
+    },
+    "compare_error": "ValueError(\"'num_reads' is not in list\")"
+   },
+   {
+    "script_sha256": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+    "derived_utc": "2026-12-06T21:23:45.658112+00:00",
+    "exists": true,
+    "earlier_layout": {
+     "paired": true,
+     "layout_source": "vdb_dump",
+     "vdb_dump_layout": "PAIRED",
+     "sra_xml_layout": "PAIRED"
+    },
+    "old_genes": 28125,
+    "shared_keys": 28125,
+    "sum_old": 22618857.923,
+    "log1p_pearson": 1.0
+   },
+   {
+    "script_sha256": "c53a1ac8564560fef8d240ebcebb2259daa2605ea0bbda1bc23474a35937ff04",
+    "derived_utc": "2026-12-04T00:50:47.370740+00:00",
+    "exists": true,
+    "earlier_layout": {
+     "paired": true,
+     "layout_source": "reads"
+    },
+    "compare_error": "ValueError(\"'num_reads' is not in list\")"
+   }
+  ]
+ }
+}

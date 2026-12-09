@@ -1,0 +1,8 @@
+{"status": "complete",
+ "summary": "Pre-freeze audit APPROVE with binding conditions C1-C8 for 08_protocol (pre_audit.json). After the operator cycle: A1 (~0.11 true RD; timing disclosure) and A2 (min families 6) resolved. A3: MCScanX synteny ran (0-46 young reclassified per species, mostly empty or uninformative windows, 2 decoy strong hits); Dollo loss flags without gene trees. A4: at matched density (M=5) eudicot young sets grow 1.27-1.69x, so 21-41% of Poaceae young may be 70-130 Ma; bounded, 1 of 10 validation families; leave-Poaceae-out (S10) is the registered equal-density sensitivity (C3) because matched membership is not in accepted outputs. A5: dated tree unobtainable (Smith & Brown 2018 GitHub 404), but young counts are invariant over 55-90 Ma for all species, so the classes do not depend on node ages; S14 PGLS is relabelled approximate (C4). S08 orthogroup variant not computed (C5). Equivalence remains likely at true RD <=0.075 (P=0.995), which the decision rules already disclose. Selection outcome-blind; discovery RD predates rev-2 gates (disclosed). Koh journal text unread.",
+ "checks": [
+  {"name": "scientific_gap_supported", "passed": true, "artifact": "pre_audit.json"},
+  {"name": "primary_test_identifiable", "passed": true, "artifact": "pre_audit.json"},
+  {"name": "no_result_dependent_selection", "passed": true, "artifact": "pre_audit.json"}
+ ],
+ "code_files": [], "copy_files": [], "evidence_requests": [], "compute_jobs": [], "revision_requests": [], "blocker": null}

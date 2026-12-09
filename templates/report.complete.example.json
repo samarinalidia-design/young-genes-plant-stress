@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "summary": "Example only. Catalogue parsed from 6 archive responses; 3 output tables written and re-read; 2 queries returned nothing (listed in search_audit.json).",
+  "checks": [
+    {
+      "name": "archive_accessions_real",
+      "passed": true,
+      "artifact": "qc/accession_crosscheck.json"
+    },
+    {
+      "name": "metadata_not_inferred",
+      "passed": true,
+      "artifact": "search_audit.json"
+    }
+  ],
+  "code_files": [
+    "scripts/parse_archive.py"
+  ],
+  "copy_files": [
+    {
+      "input": "00b_search_protocol/search_protocol.json",
+      "output": "protocol_used.json"
+    }
+  ],
+  "evidence_requests": [],
+  "compute_jobs": [],
+  "revision_requests": [],
+  "blocker": null
+}

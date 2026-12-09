@@ -1,0 +1,148 @@
+{
+  "package_version": "1.2",
+  "recorded_utc": "2026-11-29T09:26:39.225929+00:00",
+  "status": "passed",
+  "tests_run": 116,
+  "failures": 0,
+  "errors": 0,
+  "python": "3.13.18",
+  "libraries": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "jsonschema": "4.26.0"
+  },
+  "python_files_parsed": [
+    "science/render_submission.py",
+    "science/selftest_environment.py",
+    "scripts/build_images.py",
+    "scripts/build_spec_docx.py",
+    "scripts/configure.py",
+    "scripts/split_spec.py",
+    "scripts/sync_agents.py",
+    "scripts/validate_local.py",
+    "tests/fake_runtime.py",
+    "tests/test_pipeline.py",
+    "tests/test_system.py",
+    "ygstress/__init__.py",
+    "ygstress/__main__.py",
+    "ygstress/analysis.py",
+    "ygstress/budget.py",
+    "ygstress/cli.py",
+    "ygstress/cohorts.py",
+    "ygstress/common.py",
+    "ygstress/executor.py",
+    "ygstress/packaging.py",
+    "ygstress/preflight.py",
+    "ygstress/publication.py",
+    "ygstress/retrieval.py",
+    "ygstress/runner.py"
+  ],
+  "shell_checks": [
+    {
+      "script": "setup.sh",
+      "syntax_passed": true
+    },
+    {
+      "script": "start.sh",
+      "syntax_passed": true
+    }
+  ],
+  "generated_files_current": [
+    {
+      "script": "split_spec.py",
+      "current": true
+    },
+    {
+      "script": "sync_agents.py",
+      "current": true
+    },
+    {
+      "script": "build_spec_docx.py",
+      "current": true
+    }
+  ],
+  "libraries_match_requirements": true,
+  "fixture_data_kind": "test",
+  "paid_model_calls_made": 0,
+  "observed_environment": {
+    "docker_command": true,
+    "docker_daemon_reachable": false,
+    "Rscript": false,
+    "anthropic_key_present": false
+  },
+  "not_executed": [
+    "Docker image builds and real container isolation (python scripts/build_images.py)",
+    "The Claude Code launch inside its container and the scientific self-test with the DESeq2 adapter (python -m ygstress doctor --check-images)",
+    "Any Anthropic API call (bash scripts/start.sh smoke is the first one)",
+    "Live public archive requests through the broker",
+    "Data-specific genomics and RNA adapters, which the roles write during the project",
+    "Real biological analysis, figures and manuscript",
+    "Nature Plants editorial review or submission"
+  ],
+  "interpretation": "The tests verify the controller, the reference statistics and the interface given to the roles on synthetic fixtures, including complete controller runs with stand-ins for Docker and Claude. They do not validate future scientific conclusions.",
+  "preparation_checks": {
+    "recorded_utc": "2026-11-29T09:26:51.742757+00:00",
+    "note": "Made once when versions 1.1 and 1.2 were prepared, outside scripts/validate_local.py; that script keeps this block.",
+    "claude_code_launch_flags_offline": {
+      "claude_code_version": "2.1.332",
+      "method": "The launch flags of ygstress/executor.py were given to the locally installed CLI with a placeholder key and an unreachable API address; the tools of the session were read from its system/init event. No request left the machine and nothing was billed.",
+      "roles_probed": [
+        "metadata",
+        "engineer",
+        "auditor"
+      ],
+      "with_and_without_previous_mount": true,
+      "session_tools": [
+        "Edit",
+        "Glob",
+        "Grep",
+        "Read",
+        "Write"
+      ],
+      "permission_mode": "dontAsk",
+      "models_resolved_by_the_cli": {
+        "haiku": "claude-haiku-5-5",
+        "sonnet": "claude-sonnet-5-5",
+        "opus": "claude-opus-5-5"
+      },
+      "not_covered": "The same launch inside the Docker image; python -m ygstress doctor --check-images does that."
+    },
+    "interval_coverage_simulation": {
+      "design": "True effect zero; 4, 6, 8 and 12 plant families with unequal numbers of species; two variance settings; 2000 simulated studies per setting; nominal level 95%.",
+      "primary_student_t_interval_on_family_means_percent": [
+        94.5,
+        95.7
+      ],
+      "legacy_percentile_family_bootstrap_percent": {
+        "4_families": [
+          78.8,
+          78.8
+        ],
+        "6_families": [
+          84.7,
+          85.2
+        ],
+        "8_families": [
+          87.0,
+          89.3
+        ],
+        "12_families": [
+          89.4,
+          91.5
+        ]
+      }
+    },
+    "word_specification": "docs/TECHNICAL_SPEC_RU.docx was validated against the OOXML schema and rendered to PDF for visual inspection.",
+    "python_side_of_scientific_selftest": "science/selftest_environment.py: every Python package imported and the reference estimator returned the expected 0.5. The synthetic count fixture and the validation of the adapter's output were exercised with a stand-in written for this purpose (a simple t test, not DESeq2, not part of the package). The real R adapter (science/effects_from_counts.R) could not run because R was not installed; it runs for the first time in python -m ygstress doctor --check-images.",
+    "credential_selection_offline": {
+      "claude_code_version": "2.1.332",
+      "method": "The same launch flags with placeholder credentials and an unreachable API address; no request left the machine and nothing was billed.",
+      "api_key_only": "apiKeySource ANTHROPIC_API_KEY; the request was attempted",
+      "subscription_token_only": "the token was accepted as the credential; the request was attempted",
+      "neither": "Not logged in; no request",
+      "both": "apiKeySource ANTHROPIC_API_KEY: the API key wins, so the container is given exactly one credential",
+      "not_covered": "A real call with a subscription token, the cost Claude Code reports in that mode and the text of a usage-limit refusal; bash scripts/start.sh smoke is the first real call."
+    }
+  }
+}

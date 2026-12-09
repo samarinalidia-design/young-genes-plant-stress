@@ -1,0 +1,12 @@
+{
+  "runtime": "python",
+  "script": "derive_effects.py",
+  "args": ["--group", "validation", "--manifest", "/work/dataset_manifest.json", "--features", "/work/features.tsv",
+           "--samples", "/work/sample_manifest.tsv", "--cohort-manifest", "/work/cohort_manifest.tsv",
+           "--contract", "/work/contract.json", "--out", "/work/effects.tsv"],
+  "rehearsal_args": ["--group", "discovery", "--manifest", "/work/dataset_manifest.json", "--features", "/work/features.tsv",
+           "--samples", "/work/sample_manifest.tsv", "--cohort-manifest", "/work/cohort_manifest.tsv",
+           "--contract", "/work/contract.json", "--out", "/work/effects.tsv"],
+  "outputs": ["effects.tsv"],
+  "timeout_seconds": 43200
+}

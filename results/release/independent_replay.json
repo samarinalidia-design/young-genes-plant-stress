@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "reference_estimate": -0.022579457739513427,
+  "independent_estimate": -0.02257945773951341,
+  "absolute_difference": 1.734723475976807e-17,
+  "tolerance": 1e-06,
+  "utc": "2026-12-08T19:58:05.798874+00:00"
+}

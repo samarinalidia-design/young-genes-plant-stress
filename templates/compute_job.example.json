@@ -1,0 +1,14 @@
+{
+  "runtime": "python",
+  "script": "inspect_metadata.py",
+  "args": [
+    "--inputs",
+    "/datasets/metadata",
+    "--out",
+    "/work/summary.json"
+  ],
+  "outputs": [
+    "summary.json"
+  ],
+  "timeout_seconds": 300
+}

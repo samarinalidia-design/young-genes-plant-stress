@@ -1,0 +1,41 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/assemble2.py",
+          "status": "passed",
+          "outputs": {
+            "discovery_effects.tsv": "fb1acaa8d13743650e94415e4a4b4be0f34c8cd21291be5424096a52104afe7a",
+            "processing_audit.json": "e86b2103badbd686952b12a8db96fce0f038257e2e9a52c955f77093eb7e472f",
+            "raw_sources.tsv": "a12d4fe16be66783fe61d991f0ce0eecb5efc5d92a5fb9fb17ef5bd249104399"
+          }
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/assemble2.py",
+          "status": "passed",
+          "outputs": {
+            "discovery_effects.tsv": "63087d063bace731cbc35b93fb17b33dd859c670f7a5f874ab2f458464afeb21",
+            "processing_audit.json": "2e1f9b838ffe1f09f726b41a9d2a9fb4141e696e3f9502a3b25e916976ab3b52",
+            "raw_sources.tsv": "9262f42bf59267f313b518477f70d2db33a1a50e3f76f0f453de0d43c859910c"
+          }
+        }
+      ]
+    },
+    {
+      "call": 4,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

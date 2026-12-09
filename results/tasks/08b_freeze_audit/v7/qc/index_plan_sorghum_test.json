@@ -1,0 +1,8 @@
+{
+ "Sorghum_bicolor": {
+  "fasta": "/datasets/reference/objects/1f738e4da81874f33d4091953d0edad709e16aacfed4ddefd5a437801dca56a6.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/195/GCF_000003195.3_Sorghum_bicolor_NCBIv3/GCF_000003195.3_Sorghum_bicolor_NCBIv3_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "note": "Auditor test-only plan (08b call 3); not part of the frozen package. Same id rule as all validation species."
+ }
+}

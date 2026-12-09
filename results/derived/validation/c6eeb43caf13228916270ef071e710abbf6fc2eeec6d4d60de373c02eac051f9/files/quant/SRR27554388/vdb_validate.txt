@@ -1,0 +1,11 @@
+2026-12-08T05:44:39 vdb-validate.3.4.1 info: Database 'SRR27554388.sra' metadata: md5 ok
+2026-12-08T05:44:39 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-08T05:44:39 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-08T05:44:40 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-08T05:44:42 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-08T05:44:42 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-12-08T05:44:42 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-12-08T05:44:43 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-08T05:44:43 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-08T05:44:43 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-08T05:44:43 vdb-validate.3.4.1 info: Database 'SRR27554388.sra' is consistent

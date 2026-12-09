@@ -1,0 +1,152 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "summary",
+    "checks",
+    "code_files",
+    "copy_files",
+    "evidence_requests",
+    "compute_jobs",
+    "revision_requests",
+    "blocker"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "complete",
+        "needs_work",
+        "blocked"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "passed",
+          "artifact"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "passed": {
+            "type": "boolean"
+          },
+          "artifact": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "code_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "copy_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "input",
+          "output"
+        ],
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "output": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evidence_requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "reason"
+        ]
+      }
+    },
+    "compute_jobs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "script",
+          "runtime",
+          "args",
+          "outputs"
+        ],
+        "properties": {
+          "script": {
+            "type": "string"
+          },
+          "runtime": {
+            "enum": [
+              "python",
+              "r",
+              "snakemake"
+            ]
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "outputs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "timeout_seconds": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "revision_requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "task_id",
+          "reason"
+        ],
+        "properties": {
+          "task_id": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "blocker": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

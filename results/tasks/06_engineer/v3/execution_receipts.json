@@ -1,0 +1,111 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [
+        {
+          "key": "02e4ee26cd44af3f977c0d1817e19cfd6ca4f36f74ef6d5bd20be302cc4f52db",
+          "sha256": "8a6525c5ea91b31bf73afee1526b2d075617f25662d9d70b39a83c1b75473653",
+          "bytes": 12959,
+          "kind": "doi_metadata",
+          "reason": "age_ambiguity",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "accession": null,
+          "doi": "10.1002/ajb2.1019",
+          "source_host": "api.crossref.org",
+          "request": {
+            "kind": "doi_metadata",
+            "doi": "10.1002/ajb2.1019",
+            "reason": "age_ambiguity",
+            "selection_rationale": "citation record for the dated seed-plant tree used for node ages"
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-12-06T12:52:21.538856+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/02e4ee26cd44af3f977c0d1817e19cfd6ca4f36f74ef6d5bd20be302cc4f52db.json",
+          "metadata_file": "/work/incoming/02e4ee26cd44af3f977c0d1817e19cfd6ca4f36f74ef6d5bd20be302cc4f52db.json"
+        },
+        {
+          "kind": "download",
+          "request": {
+            "kind": "download",
+            "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/v0.1/ALLMB.tre",
+            "asset_type": "reference",
+            "reason": "age_ambiguity",
+            "selection_rationale": "published dated seed-plant tree for node ages in PGLS and cut-off sensitivity; earlier README-only retrieval had no tree file"
+          },
+          "error": "Archive returned HTTP 404",
+          "phase": "pre",
+          "storage_group": "reference",
+          "retrieved_utc": "2026-12-06T12:52:22.030801+00:00"
+        },
+        {
+          "kind": "download",
+          "request": {
+            "kind": "download",
+            "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/v0.1/GBMB.tre",
+            "asset_type": "reference",
+            "reason": "age_ambiguity",
+            "selection_rationale": "alternative GenBank-only dated tree of the same publication, used only if ALLMB is unavailable"
+          },
+          "error": "Archive returned HTTP 404",
+          "phase": "pre",
+          "storage_group": "reference",
+          "retrieved_utc": "2026-12-06T12:52:22.462176+00:00"
+        },
+        {
+          "kind": "download",
+          "request": {
+            "kind": "download",
+            "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/ALLMB.tre",
+            "asset_type": "reference",
+            "reason": "age_ambiguity",
+            "selection_rationale": "same tree at repository root in case the versioned folder path differs"
+          },
+          "error": "Archive returned HTTP 404",
+          "phase": "pre",
+          "storage_group": "reference",
+          "retrieved_utc": "2026-12-06T12:52:22.995591+00:00"
+        }
+      ],
+      "compute": [
+        {
+          "job": 0,
+          "script": "build_species_tree.py",
+          "status": "passed",
+          "outputs": {
+            "species_tree_summary.json": "cc3e5a946d6239e4dbca10c6da06e287470ae7fac47e2568d5b659ce80a84bf2"
+          }
+        },
+        {
+          "job": 1,
+          "script": "replay_rev3.py",
+          "status": "passed",
+          "outputs": {
+            "pilot_replay.json": "c0bf0fe57444af889870eb9ad04947de0a01d65e16ad0111b4fcd247aff5b65f"
+          }
+        }
+      ]
+    },
+    {
+      "call": 2,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "replay_rev3.py",
+          "status": "passed",
+          "outputs": {
+            "pilot_replay.json": "27fe6545fcfca4f9ebf469cf8790ea21c49870aae132e17ea227960e1ece2993"
+          }
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

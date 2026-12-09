@@ -1,0 +1,9 @@
+{
+  "freeze_sha256": "5b84a22a865724b3759e21dd213835334c62b6386db623e4fd7dff866d377f6b",
+  "effects_sha256": "bcdd6c77c69a5dc5fb945d432279506c27ca5e6d6ea827a22cb7cd451ddcdbb2",
+  "raw_download_ledger_sha256": "1525a5f99f083f33f8e6aedca0572f5b651d2e0ff93d6f6079cd2ba6cea5f606",
+  "derived_utc": "2026-12-08T19:56:51.766945+00:00",
+  "network_disabled": true,
+  "api_key_exposed": false,
+  "amendments": 0
+}

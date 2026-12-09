@@ -1,0 +1,77 @@
+{
+  "salmon_version": "2.12.0",
+  "samp_type": "none",
+  "opt_type": "vb",
+  "quant_errors": [],
+  "num_libraries": 1,
+  "library_types": [
+    "ISF"
+  ],
+  "frag_dist_length": 1001,
+  "frag_length_mean": 240.0181567741676,
+  "frag_length_sd": 87.95403506410028,
+  "frag_length_source": "reads",
+  "seq_bias_correct": false,
+  "gc_bias_correct": false,
+  "pos_bias_correct": false,
+  "num_bias_bins": 0,
+  "mapping_type": "mapping",
+  "keep_duplicates": false,
+  "index_seq_hash": "6275f042725ca087e216c11809ef292bb493316a5abe56d75003038b930bd9ce",
+  "index_name_hash": "3443e6d73c54b309c6e847ab2b049bf50189079a5c027b2b90136e56961ff020",
+  "index_seq_hash512": "d07bf7a85be108fb4d91e3a7e2d53584c6f13d1e764a1d5503656f8ef48234b46ea0027611fafd94ebfb89b93b07787ef62307047dbcc50157d43c4b87ada21b",
+  "index_name_hash512": "263ea81d4e3198ed4349fed3a98082776c98124a32e9e1bb360e3088168b59b8a00a36671390ae700d96a6fb279ee049bec1d44b97fde626f91ed77e83fb7bc5",
+  "index_decoy_seq_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "index_decoy_name_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "num_valid_targets": 25464,
+  "num_decoy_targets": 0,
+  "num_eq_classes": 53571,
+  "serialized_eq_classes": false,
+  "eq_class_properties": [
+    "range_factorized",
+    "gzipped"
+  ],
+  "length_classes": [
+    764,
+    1254,
+    1733,
+    2464,
+    13811
+  ],
+  "num_processed": 49449851,
+  "num_mapped": 28699587,
+  "num_dovetail_fragments": 2390,
+  "num_fragments_filtered_vm": 2372096,
+  "num_alignments_below_threshold_for_mapped_fragments_vm": 3045694,
+  "percent_mapped": 58.03776233825255,
+  "num_decoy_fragments": 0,
+  "inference_truncated_mass": 0.0,
+  "num_bootstraps": 0,
+  "num_orphan": 3796400,
+  "range_factorization_bins": 4,
+  "meta_info_complete": true,
+  "num_em_iterations": 1886,
+  "em_converged": true,
+  "em_components": {
+    "stop_rule": "projected",
+    "num_components": 10692,
+    "num_unconverged": 0,
+    "num_at_max_iter": 0,
+    "fraction_reads_at_max_iter": -0.0,
+    "median_iterations": 50
+  },
+  "detected_library_type": "ISF",
+  "inference_path": "deterministic",
+  "total_time_seconds": 135.722838798,
+  "peak_rss_kb": 209556,
+  "diagnostics": [
+    {
+      "code": "high_incompatible_fraction",
+      "severity": "warning",
+      "message": "greater than 5% of the fragments disagreed with the expected library type (ISF); see lib_format_counts.json for details"
+    }
+  ],
+  "call": "quant",
+  "start_time": "Thu Dec  3 21:23:15 2026",
+  "end_time": "Thu Dec  3 21:25:31 2026"
+}

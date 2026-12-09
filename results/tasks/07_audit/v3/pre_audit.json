@@ -1,0 +1,56 @@
+{
+  "status": "APPROVE",
+  "audit_round": "after operator option 1 cycle (2026-12-06); validation untouched; this approval is conditional on C1-C8, which 08_protocol must freeze and 08b/10/12 must enforce",
+  "audited_inputs": [
+    "/previous/pre_audit.json (defects A1-A6)",
+    "03_age/age_audit.json: revision2.A3_synteny, A3_step4_dollo, A4_equal_density (matched_density_sensitivity, n_Y_per_focal_species), A5_dated_tree, A5_cutoff_sensitivity (all species incl. Oryza, Sorghum, Zea, Musa), A6_declarations; per-species outgroup_density and class counts",
+    "03_age/features.tsv header and 3 Oryza young rows (age_node carries synteny tags)",
+    "05_bias_pilot/analysis_choices.json (minimum_taxonomic_families, S01-S14, equivalence_reading_note)",
+    "05b_hypotheses/decision_rules.md (v2, full)",
+    "05b_hypotheses/hypothesis_registry.json (E1 lines via grep)",
+    "06_engineer/execution_receipts.json (tree retrieval attempts), pilot_replay.json (power plug-in table, species_tree block)",
+    "/reference/runtime/limits.json allowed_hosts"
+  ],
+  "resolution_of_previous_defects": {
+    "A1": "Resolved. decision_rules.md line 11 states that a true RD up to ~0.11 (0.05/0.44) stays compatible; analysis_choices.json carries the same note. Line 7 discloses that discovery RD values existed before the revision-2 gates.",
+    "A2": "Resolved. analysis_choices.json minimum_taxonomic_families = 6 (owner decision), and decision_rules.md line 7 forbids relaxing it.",
+    "A3_step3": "Done, with low information. MCScanX plus window miniprot ran for 22 focal/outgroup pairs. Reclassified young -> intermediate/unresolved per species: 0 (Citrus, Vitis) to 46 (Zea). Most young genes are 'empty_window' (e.g. Oryza 1439/1720) or 'no_informative_window' (e.g. Beta 503/808, Musa 448/565). Only 2 decoys gave strong window hits, so the test has specificity. An empty window is not evidence of de novo origin, and 03 says so.",
+    "A3_step4": "Done as Dollo flags on the consensus tree, without gene trees. Flags do not change the class. Young genes have no outgroup presence by definition, so this step mainly qualifies 'ancient' (e.g. Helianthus 21260 genes flagged >=4 losses). Accepted as disclosed.",
+    "A4": "Partly resolved: a measured comparison, not a reclassification. In the primary, grass young sets still use 5 proteomes in the 70-130 Ma bin versus 36-41 for eudicots. Matched-density counts (M=5) show eudicot young sets grow 1.27-1.69x (strict/matched 0.59-0.79). By that analogy, about 21-41% of Poaceae young genes may have homologs at 70-130 Ma, so they would be intermediate rather than ancient-misclassified. Musa barely changes (564 vs 584). At matched density the young fractions of grasses and eudicots are similar (Oryza 5.9%, Zea 8.2%, Arabidopsis 8.0%, B. napus 7.1%). The error is bounded and toward intermediate age, and Poaceae is 1 of 10 validation families. The matched-density membership (03 qc/matched_density_young.tsv) is not among 03's accepted outputs, so it cannot be used after the freeze (see C3).",
+    "A5": "Dated tree not obtained: 03 and 06 retrieved the Smith & Brown 2018 (doi:10.1002/ajb2.1019) GitHub paths and got HTTP 404 or README only. The requested node-age sensitivity was delivered and settles the substance. Young-primary counts do not change from 55 to 90 Ma for every focal species (Oryza 1704, Sorghum 2011, Zea 2771, Musa 564, Arabidopsis 1921 at 70-90 / 1913 at 55-60). Changes occur only at 50 Ma in grasses (the BEP/PACMAD node) and at 100-120 Ma. The 70 Ma cut sits mid-plateau, so the binary classification does not depend on exact node ages within +/-15 Ma. The residual concerns only S14 PGLS (see C4).",
+    "A6": "Resolved by declaration in 03 (A6_declarations) and in decision_rules.md. Remaining inconsistency: analysis_choices S08 still lists an orthogroup variant (see C5)."
+  },
+  "checks": {
+    "scientific_gap_supported": {
+      "passed": true,
+      "evidence": "00_novelty read the Koh et al. preprint Methods. The 87% figure is an orthogroup share conditional on DEGs, its denominator covers responsive orthogroups only, and it has no background, matching or homology-failure control. A gene-level, covariate-matched induction risk difference by age with equal family weights is not in that work.",
+      "residual_risk": "The Molecular Plant journal text is unread, so novelty rests on the preprint. 12_article must say this."
+    },
+    "primary_test_identifiable": {
+      "passed": true,
+      "summary": "Estimand: matched induction risk difference (young minus ancient), standardized to young, with the mean of family means and a t interval. It is computed by the fixed reference estimator, which 06 reproduced independently (<1e-16) on discovery, null and positive fixtures. Validation has 10 families, each with a 03_age universe, and the registered minimum is 6. On discovery, 6 of 7 contrasts passed the gate, so about 8-9 validation families can be expected. The decision categories are falsifiable in both directions; the positive fixture was recovered (0.102 vs 0.10). Exposure 'young' = lineage-restricted candidate under the searches, synteny and loss flags done, with a bounded age error (A4, A5). Main weakness: attenuation of ~0.44x. The 06 plug-in gives P(equivalent) = 0.995 at true RD 0.075 and 0.23 at true RD 0.10. Equivalence therefore means 'no observed difference >= 0.05', not 'no age effect'. The registered decision rules already say this.",
+      "conditions": "C1-C8 below are binding for 08_protocol."
+    },
+    "no_result_dependent_selection": {
+      "passed": true,
+      "evidence": "The cohorts were drawn by hash and eligibility rules without outcome data (02). The age revision used no expression (03). The gate re-check used covariates only, and min families went back to 6 (05). Validation has never been accessed.",
+      "residual_risk": "Discovery RD values (-0.018, -0.0358, -0.0360) existed before the revision-2 gate choices. This is disclosed in decision_rules.md, and validation is the sole confirmatory test."
+    }
+  },
+  "binding_conditions_for_08_protocol": {
+    "C1": "Report 'young' as a lineage-restricted candidate: no homolog beyond 70 Ma under DIAMOND, MMseqs profile and miniprot genome searches, plus MCScanX synteny with few contradictions and mostly uninformative windows. Dollo loss flags come without gene trees. Do not call young genes de novo, unannotated or adaptive.",
+    "C2": "Freeze the equivalence reading of decision_rules.md v2 unchanged, including the ~0.11 compatible true RD and the 06 plug-in operating characteristics (P(equivalent)=0.995 at true RD 0.075).",
+    "C3": "Equal density: since the matched-density membership is not in accepted outputs, register S10 leave-Poaceae-out as the named equal-density sensitivity for E1. Poaceae is the only family with 70-130 Ma density 5; Musa's matched and strict counts agree. Report it next to the primary regardless of outcome. A residual-association claim (decision_rules 'Using E1-E6') must keep its sign without Poaceae. Disclose that the 21-41% possible intermediate admixture in grass young sets is an analogy-based estimate.",
+    "C4": "Change S14 from 'uses cited dated tree from 03_age' to 'approximate consensus node ages (dated tree unavailable: Smith & Brown 2018, doi:10.1002/ajb2.1019, GitHub raw paths HTTP 404)'. Report PGLS as descriptive only.",
+    "C5": "Mark S08 (orthogroup-level variant) as not computed, because 03_age has no cross-species orthogroups. Mappability is GenMap 1.3.0 on canonical CDS, not genome-wide.",
+    "C6": "Keep min families 6 and the 06 null/positive fixtures; on a shortfall, report not_estimable with per-contrast coverage and SMD.",
+    "C7": "Context: validation is salt-heavy (6/10 families) and stress is confounded with family (one entity per family). Discovery and validation share species and the same age pipeline, so replication is at study level only. Freeze a descriptive table of tissue, stage, dose and duration per contrast and cohort. Make no cross-stress or ecological generalization.",
+    "C8": "Simulation realism: attenuation and power come from a Wald-NB approximation, not DESeq2 on synthetic counts, and 06 fixtures test the estimator, not DEG detection. Report the 05 power (0.71 at G=6, true RD 0.05) and the 06 plug-in power as approximations that disagree in scale."
+  },
+  "not_blocking_but_open": [
+    "No dated tree from an allowed host. A Zenodo or Dryad deposit of a dated seed-plant tree could improve S14 only. It cannot change the age classes (plateau 55-90 Ma).",
+    "Ancient genes with >=4 Dollo-inferred losses (up to ~40% of supported genes in Helianthus/B. napus) could include convergent false hits. A descriptive check that drops them from the comparator would help but is not registered.",
+    "Koh et al. journal text unread."
+  ],
+  "revision_requests": []
+}

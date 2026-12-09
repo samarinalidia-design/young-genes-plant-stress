@@ -1,0 +1,187 @@
+{
+ "primary": {
+  "estimate": -0.022579457739513427,
+  "ci": [
+   -0.04950504850348862,
+   0.004346133024461768
+  ],
+  "decision": "equivalent_within_margin",
+  "margin": 0.05,
+  "df": 8,
+  "reproduced_by_frozen_secondary": -0.022579457739513427,
+  "independent_replay": {
+   "status": "passed",
+   "reference_estimate": -0.022579457739513427,
+   "independent_estimate": -0.02257945773951341,
+   "absolute_difference": 1.734723475976807e-17,
+   "tolerance": 1e-06,
+   "utc": "2026-12-08T19:58:05.798874+00:00"
+  },
+  "amendments_in_receipt": []
+ },
+ "uncertainty_scope": "Interval = Student t over 9 plant-family means of measured study estimates (RNA effect estimates, matched young vs ancient genes). It is NOT biological-replicate uncertainty within studies, NOT gene-level or protein-function certainty, and not a complete phylogenetic model (PGLS sensitivity approximate; no dated tree retrievable).",
+ "reading": "Interval lies inside (-0.05,+0.05): equivalent_within_margin for this estimand. Per 05b, with ~0.44x attenuation a true RD up to ~0.11 remains compatible; equivalence refers to the observed (attenuated, lineage-restricted young genes) RD, not absence of any true effect. Not evidence for or against adaptive function, de novo origin or annotation status; RNA responsiveness only.",
+ "overlap": {
+  "contrasts_total": 24,
+  "status_counts": {
+   "eligible": 22,
+   "poor_overlap": 2
+  },
+  "poor_overlap_contrasts": [
+   "CL_6ea5343c8e_cold",
+   "CL_98ab65947d_cold"
+  ],
+  "poor_overlap_families_excluded": [
+   "Rosaceae"
+  ],
+  "min_young_coverage_eligible": 0.7857142857142857,
+  "max_smd_eligible": 0.1495931659115369,
+  "receipt_structure": {
+   "status": "ok",
+   "contrast_blocks": 24,
+   "rows": 1169748,
+   "eligible_rows": 590931,
+   "species": [
+    "Beta_vulgaris",
+    "Brassica_napus",
+    "Citrus_sinensis",
+    "Glycine_max",
+    "Helianthus_annuus",
+    "Malus_domestica",
+    "Musa_acuminata",
+    "Populus_trichocarpa",
+    "Vitis_vinifera",
+    "Zea_mays"
+   ]
+  }
+ },
+ "lineage_heterogeneity": {
+  "per_family": {
+   "Amaranthaceae": 0.04231746097998938,
+   "Asteraceae": -0.07764689557417537,
+   "Brassicaceae": -0.033955140877157154,
+   "Fabaceae": -0.004698987388134833,
+   "Musaceae": -0.030792818431089383,
+   "Poaceae": -0.040896469840806735,
+   "Rutaceae": -0.011637443387533319,
+   "Salicaceae": 0.005332376206705437,
+   "Vitaceae": -0.05123720134341887
+  },
+  "sd": 0.03502889307905507,
+  "min": -0.07764689557417537,
+  "max": 0.04231746097998938,
+  "n_positive": 2,
+  "n_negative": 7,
+  "Q_approx_binomial_within": 240.69028983467203,
+  "I2_approx": 0.9667622652933148,
+  "note": "Q/I2 use binomial sampling variance of matched rates, contrasts treated independent: approximate. Populus_trichocarpa contributes 12 of 22 contrasts but one family weight."
+ },
+ "strata": {
+  "salt": {
+   "status": "estimated",
+   "estimate": -0.019930650574083837,
+   "n_families": 6,
+   "per_family": {
+    "Amaranthaceae": 0.04231746097998938,
+    "Asteraceae": -0.07764689557417537,
+    "Brassicaceae": -0.033955140877157154,
+    "Musaceae": -0.030792818431089383,
+    "Salicaceae": 0.03173069180134838,
+    "Vitaceae": -0.05123720134341887
+   },
+   "n_blocks": 10
+  },
+  "drought_or_osmotic": {
+   "status": "INSUFFICIENT_LINEAGES",
+   "estimate": -0.022047184990571463,
+   "n_families": 4,
+   "per_family": {
+    "Fabaceae": -0.004698987388134833,
+    "Poaceae": -0.040896469840806735,
+    "Rutaceae": -0.011637443387533319,
+    "Salicaceae": -0.03095583934581096
+   },
+   "n_blocks": 6
+  },
+  "cold": {
+   "status": "INSUFFICIENT_LINEAGES",
+   "estimate": 0.05156882688979572,
+   "n_families": 1,
+   "per_family": {
+    "Salicaceae": 0.05156882688979572
+   },
+   "n_blocks": 5
+  },
+  "heat": {
+   "status": "INSUFFICIENT_LINEAGES",
+   "estimate": -0.031014174518511396,
+   "n_families": 1,
+   "per_family": {
+    "Salicaceae": -0.031014174518511396
+   },
+   "n_blocks": 3
+  }
+ },
+ "power_plug_in": {
+  "status": "plug_in",
+  "families": 9,
+  "observed_se_of_family_mean": 0.011676297693018358,
+  "t_quantile": 2.306004135204166,
+  "attenuation_assumed": 0.44,
+  "margin": 0.05,
+  "interval_halfwidth": 0.026925590763975195,
+  "equivalence_possible": true,
+  "note": "plug-in from the observed between-family SD (itself uncertain with few families); not a post-hoc power claim about the observed estimate",
+  "rows": [
+   {
+    "true_rd": 0.0,
+    "expected_observed": 0.0,
+    "power_exclude_zero": 0.05000000000000004,
+    "p_equivalent_within_margin": 0.9518650555966204
+   },
+   {
+    "true_rd": 0.02,
+    "expected_observed": 0.0088,
+    "power_exclude_zero": 0.1023280421044019,
+    "p_equivalent_within_margin": 0.8860746216941626
+   },
+   {
+    "true_rd": 0.03,
+    "expected_observed": 0.0132,
+    "power_exclude_zero": 0.1698557446667219,
+    "p_equivalent_within_margin": 0.8001882699586266
+   },
+   {
+    "true_rd": 0.05,
+    "expected_observed": 0.022000000000000002,
+    "power_exclude_zero": 0.38204027676716595,
+    "p_equivalent_within_margin": 0.5366008232558678
+   },
+   {
+    "true_rd": 0.075,
+    "expected_observed": 0.033,
+    "power_exclude_zero": 0.6977989343605989,
+    "p_equivalent_within_margin": 0.19764419629537563
+   },
+   {
+    "true_rd": 0.1,
+    "expected_observed": 0.044000000000000004,
+    "power_exclude_zero": 0.9081568855349038,
+    "p_equivalent_within_margin": 0.03655505686565261
+   },
+   {
+    "true_rd": 0.15,
+    "expected_observed": 0.066,
+    "power_exclude_zero": 0.9983196229437864,
+    "p_equivalent_within_margin": 0.0001183199127694606
+   }
+  ]
+ },
+ "multiplicity": "Primary: single registered endpoint, unadjusted. All other rows exploratory/descriptive; Holm over rows with a t-interval p-value (n=40), p derived from the family-level interval; no registered alternative rule was found in 05b, so Holm is declared here a priori in this task. Strata with < minimum families have no interval and no p.",
+ "nulls_and_limits": [
+  "Discovery quantification and validation quantification used different consumer revisions (log1p Pearson 0.946 on one run).",
+  "Validation RNA gives responsiveness only; adaptive function needs separate H4 evidence.",
+  "New archive evidence, if any, is exploratory."
+ ],
+ "no_adaptation_claim": true
+}

@@ -1,0 +1,101 @@
+{
+ "environment": {
+  "python": "3.12.16",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.36",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "env_YG_CPUS": "4",
+  "env_YG_MEMORY": "8g",
+  "/etc/hostname": "a54350611d7b",
+  "/proc/self/cgroup": "0::/",
+  "tools_json_sha256": "4306e600400e8659581e7d9c93a65205f75aa5f085d9cead0cfc0eab8bfdf501"
+ },
+ "tolerance": 1e-09,
+ "inputs_sha256": {
+  "features.tsv": "33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019",
+  "effects.tsv": "bcdd6c77c69a5dc5fb945d432279506c27ca5e6d6ea827a22cb7cd451ddcdbb2",
+  "contract.json": "5b65ce08d8b40f9023705d190c6213fee2f052c1d8dfce41521855c4b5b92303",
+  "independent_primary.py": "7709a9b59eb9da7e35168b154ac4c9d3bf59f4cac83d59084731e9787e3c7f53",
+  "prespecified_secondary.py": "6d8dfb98eb708d90495a0f5da83d21d900a3a58d263b3978c7f20e9fccf6a6aa",
+  "release/primary_result.json": "6570ee65b963f4a277d2d436a1c6a560edcea8a3a52658908dad313bfab0d367",
+  "release/contrast_estimates.tsv": "e90da030842f8c2ffacebfbc1e74022004da004983bcc4342953f93e93f4f34e",
+  "release/independent_replay.json": "e927f0f31e7a9ca29b0eecf364e55c864d1c48fc42983cc9783b057071ea9bcb",
+  "release/receipt.json": "623a6654143bf22525497133c6dd5c1a776574c0e8767c55ae755929c9f60927"
+ },
+ "reference_code_sha256": "0434e4069c50311062dbc7d689a1d090ad2fccb22e7386cf6a7949717d6a0f2a",
+ "reference_replay": {
+  "estimate": -0.022579457739513427,
+  "ci_low": -0.04950504850348862,
+  "ci_high": 0.004346133024461768,
+  "standard_error": 0.011676297693018358,
+  "degrees_of_freedom": 8,
+  "n_contrasts": 22,
+  "n_experiment_clusters": 13,
+  "n_species": 9,
+  "n_taxonomic_families": 9,
+  "decision_category": "equivalent_within_margin"
+ },
+ "primary_result_json_sha256_replayed": "6570ee65b963f4a277d2d436a1c6a560edcea8a3a52658908dad313bfab0d367",
+ "primary_result_json_sha256_release": "6570ee65b963f4a277d2d436a1c6a560edcea8a3a52658908dad313bfab0d367",
+ "contrast_estimates_sha256_replayed": "e90da030842f8c2ffacebfbc1e74022004da004983bcc4342953f93e93f4f34e",
+ "contrast_table_comparison": {
+  "rows_replayed": 24,
+  "rows_release": 24,
+  "same_columns": true,
+  "max_abs_numeric_diff": 0.0,
+  "text_or_na_mismatches": 0
+ },
+ "independent_primary_returncode": 0,
+ "independent_primary_stderr_tail": "independent estimate: -0.02257945773951341\n",
+ "independent_primary_estimate": -0.02257945773951341,
+ "own_aggregation_replayed": {
+  "estimate": -0.022579457739513403,
+  "ci_low": -0.049505048503488566,
+  "ci_high": 0.0043461330244617645,
+  "n_families": 9,
+  "n_contrasts": 22,
+  "family_means": {
+   "Amaranthaceae": 0.0423174609799893,
+   "Asteraceae": -0.0776468955741753,
+   "Brassicaceae": -0.0339551408771571,
+   "Fabaceae": -0.0046989873881348,
+   "Musaceae": -0.0307928184310893,
+   "Poaceae": -0.0408964698408067,
+   "Rutaceae": -0.0116374433875333,
+   "Salicaceae": 0.00533237620670544,
+   "Vitaceae": -0.05123720134341885
+  }
+ },
+ "own_aggregation_release": {
+  "estimate": -0.022579457739513403,
+  "ci_low": -0.049505048503488566,
+  "ci_high": 0.0043461330244617645,
+  "n_families": 9,
+  "n_contrasts": 22,
+  "family_means": {
+   "Amaranthaceae": 0.0423174609799893,
+   "Asteraceae": -0.0776468955741753,
+   "Brassicaceae": -0.0339551408771571,
+   "Fabaceae": -0.0046989873881348,
+   "Musaceae": -0.0307928184310893,
+   "Poaceae": -0.0408964698408067,
+   "Rutaceae": -0.0116374433875333,
+   "Salicaceae": 0.00533237620670544,
+   "Vitaceae": -0.05123720134341885
+  }
+ },
+ "estimates": {
+  "release": -0.022579457739513427,
+  "reference_replay": -0.022579457739513427,
+  "independent_primary": -0.02257945773951341,
+  "own_aggregation": -0.022579457739513403
+ },
+ "max_abs_diff_vs_release": 2.42861286636753e-17,
+ "ci_diff_vs_release": [
+  0.0,
+  0.0,
+  5.551115123125783e-17,
+  3.469446951953614e-18
+ ],
+ "all_match": true
+}

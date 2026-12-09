@@ -1,0 +1,37 @@
+[
+  {
+    "claim_id": "C1_primary_estimate",
+    "source_path": "release/primary_result.json",
+    "source_sha256": "SHA256_OF_THAT_FILE",
+    "selector": [
+      "estimate"
+    ],
+    "estimate": 0.0,
+    "analysis_status": "confirmatory",
+    "limitations": "Conditional on matched expression; variation across plant families"
+  },
+  {
+    "claim_id": "C2_primary_lower_bound",
+    "source_path": "release/primary_result.json",
+    "source_sha256": "SHA256_OF_THAT_FILE",
+    "selector": [
+      "ci_low"
+    ],
+    "estimate": 0.0,
+    "analysis_status": "confirmatory",
+    "limitations": "Student t interval on family means"
+  },
+  {
+    "claim_id": "C3_cold_stratum",
+    "source_path": "analysis/registered_tests.tsv",
+    "source_sha256": "SHA256_OF_THAT_FILE",
+    "row_selector": {
+      "test_id": "stress_cold"
+    },
+    "field": "estimate",
+    "estimate": 0.0,
+    "rounding_tolerance": 1e-08,
+    "analysis_status": "exploratory",
+    "limitations": "Registered secondary stratum; multiplicity adjusted"
+  }
+]

@@ -1,0 +1,82 @@
+{
+ "Beta_vulgaris": {
+  "fasta": "/datasets/reference/objects/832de62ef0f9c0fa2b53ead9d98f8705187d0b2d0ad518ee69738a931b674c12.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/745/355/GCF_026745355.1_EL10.2/GCF_026745355.1_EL10.2_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.7909578493632984,
+  "precision": 0.9924445728912927,
+  "score": 0.7909578493632984
+ },
+ "Brassica_napus": {
+  "fasta": "/datasets/reference/objects/59d2c1e36a67750a26c221167edbb2366f04217550ccb1c9e0ae8bdcc1da3fb3.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/379/485/GCF_020379485.1_Da-Ae/GCF_020379485.1_Da-Ae_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.7363205479896765,
+  "precision": 0.9982615010508016,
+  "score": 0.7363205479896765
+ },
+ "Citrus_sinensis": {
+  "fasta": "/datasets/reference/objects/30b2d614731cac085efe472ae1d0ecfc1df7e866a6657502b47074910e6cf56c.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/201/045/GCF_022201045.2_DVS_A1.0/GCF_022201045.2_DVS_A1.0_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.7990045680779982,
+  "precision": 0.995582363435562,
+  "score": 0.7990045680779982
+ },
+ "Glycine_max": {
+  "fasta": "/datasets/reference/objects/b052bad5be966e0125e4c3bb2ceb676527d5aaacaf4131472e67f3793e44185b.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/515/GCF_000004515.6_Glycine_max_v4.0/GCF_000004515.6_Glycine_max_v4.0_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.7941490172177358,
+  "precision": 0.9965159755268524,
+  "score": 0.7941490172177358
+ },
+ "Helianthus_annuus": {
+  "fasta": "/datasets/reference/objects/1e687f0faeb28a3d52c497faea27e49be4fd5aef5cd97b57cf0afc0cd00b0f11.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/127/325/GCF_002127325.2_HanXRQr2.0-SUNRISE/GCF_002127325.2_HanXRQr2.0-SUNRISE_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.6857204590195419,
+  "precision": 0.998235098816992,
+  "score": 0.6857204590195419
+ },
+ "Malus_domestica": {
+  "fasta": "/datasets/reference/objects/96c825ff2f82b54869dc64470d5221af3d5551bdd4b63a3ff376edbfcf83b2a9.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/042/453/785/GCF_042453785.1_GDT2T_hap1/GCF_042453785.1_GDT2T_hap1_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.7571469935334427,
+  "precision": 0.9973302143456483,
+  "score": 0.7571469935334427
+ },
+ "Musa_acuminata": {
+  "fasta": "/datasets/reference/objects/70f6c6035a95e0c9b1cd58845dc6e8b544a25eb4f85af588d2341431bb7c2421.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/884/655/GCF_036884655.1_Cavendish_Baxijiao_AAA/GCF_036884655.1_Cavendish_Baxijiao_AAA_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.6886521300768964,
+  "precision": 1.0,
+  "score": 0.6886521300768964
+ },
+ "Populus_trichocarpa": {
+  "fasta": "/datasets/reference/objects/ea7369e81e9dbd66aec9174f196a6eda957e1bb3d30efed3030fcdfdc30862e1.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/775/GCF_000002775.5_P.trichocarpa_v4.1/GCF_000002775.5_P.trichocarpa_v4.1_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.8526327951243465,
+  "precision": 0.997465702507265,
+  "score": 0.8526327951243465
+ },
+ "Vitis_vinifera": {
+  "fasta": "/datasets/reference/objects/0c077ce76b947b52220767de32e47f74427094644027ab3cf057940897ea1b47.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/704/535/GCF_030704535.1_ASM3070453v1/GCF_030704535.1_ASM3070453v1_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.845558671486975,
+  "precision": 0.9949904580152672,
+  "score": 0.845558671486975
+ },
+ "Zea_mays": {
+  "fasta": "/datasets/reference/objects/742abafa71304d67002aa748a7266688963c2bccbacc636dfc60bdac8fd239e3.gz",
+  "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/167/145/GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0/GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_cds_from_genomic.fna.gz",
+  "id_type": "bracket_gene",
+  "coverage": 0.6807936158723175,
+  "precision": 0.9932594105631748,
+  "score": 0.6807936158723175
+ }
+}

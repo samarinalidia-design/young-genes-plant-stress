@@ -1,0 +1,14 @@
+{
+  "status": "PROCEED",
+  "remaining_question": "One concrete question that the closest works leave open, in one or two sentences",
+  "closest_work": [
+    {
+      "doi": "10.0000/example",
+      "full_text_read": true,
+      "what_it_settles": "...",
+      "what_it_leaves_open": "..."
+    }
+  ],
+  "unobtainable_sources": [],
+  "note": "Use status STOP when the question is already answered or cannot be told apart from prior work."
+}

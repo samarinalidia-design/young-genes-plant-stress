@@ -1,0 +1,107 @@
+[
+ {
+  "figure": "Fig. 1",
+  "pdf": "figures/fig1.pdf",
+  "svg": "figures/fig1.svg",
+  "png": "figures/fig1.png",
+  "source_data": "figures/fig1_source.tsv",
+  "script": "figures/make_figures_patched.py",
+  "sha256": {
+   "pdf": "ccddc82f190f95270cbd5ce6015ed4b4d12ba8ae691a1fbbd808a72b26ddf22a",
+   "svg": "841b4eab67cdbbd014e578c43d5c7b7fcb9d279cd66a3d53af18507bad23187e",
+   "png": "78e969017554133e2aa7c1d3b85842477ec099cd3f4ad7a2567f916b1e60c4a6",
+   "source_data": "269f02202b31c997a3fdc3ff86f751bfea4b26c44fd60e472a25b193838517ad",
+   "script": "de48855922ef15a15adc9cf37622ca7d552ad91b555fb3865b768b496e261a85"
+  },
+  "caption": "Fig. 1 | Design scope: sequencing runs and gene age-class composition for the species studied (Arabidopsis thaliana, Beta vulgaris, Brassica napus, Citrus sinensis, Coffea canephora, Glycine max, Helianthus annuus, Malus domestica, Medicago truncatula, Musa acuminata, Oryza sativa, Picea abies, Populus trichocarpa, Solanum lycopersicum, Sorghum bicolor, Vitis vinifera, Zea mays). (a) Sequencing runs per species and cohort; (b) runs per stress and cohort; (c,d) fraction of genes per age class (all genes; genes included in the primary analysis). Cohorts are distinguished by colour and hatching. Counts come from the frozen cohort manifest and features table; they describe design coverage, not results and carry no interval. Exclusion reasons per run and age-quality audits are not plotted because no table of them was available. Abbreviations: RD, risk difference (proportion of young genes induced minus proportion of matched ancient genes induced); log2FC, log2 fold change; FDR, false discovery rate (padj); SMD, standardized mean difference of matching covariates; k, number of plant families; df, degrees of freedom; Ma, million years; PGLS, phylogenetic generalized least squares.",
+  "n_definition": "n = sequencing runs (a,b; 326 runs listed in the frozen cohort manifest) and genes (c,d)",
+  "interval_definition": "None (counts).",
+  "data_kind": "real",
+  "visually_reviewed": true,
+  "visual_review_note": "PNG opened and judged clean after revision"
+ },
+ {
+  "figure": "Fig. 2",
+  "pdf": "figures/fig2.pdf",
+  "svg": "figures/fig2.svg",
+  "png": "figures/fig2.png",
+  "source_data": "figures/fig2_source.tsv",
+  "script": "figures/make_figures_patched.py",
+  "sha256": {
+   "pdf": "e224f0544a1b0ded62d8cf451781b0f9e167b7a2f3855d34e3be475f40442f87",
+   "svg": "eaf26f82d786148143fca9b9aa8e9453cca19333d0dafa0abc31e7b54ba2d666",
+   "png": "7039224e6915692fe2884b758eb95cb31bf3003218e3d3ac48bcbf21f0e898a1",
+   "source_data": "12c8d37326b2c5d7c4b21e55497939a5f5b283081f703692148ada422b91dc12",
+   "script": "de48855922ef15a15adc9cf37622ca7d552ad91b555fb3865b768b496e261a85"
+  },
+  "caption": "Fig. 2 | Primary confirmatory result: on the observed (attenuated) scale, young genes are not more or less stress-inducible than matched ancient genes beyond the \u00b10.05 margin across nine plant families. Equivalence on the true scale is not claimed: the attenuation-corrected interval is about \u22120.113 to +0.010 (0.44 attenuation from the bias pilot; value from the Discussion, not plotted). (a) Standardized young-minus-ancient induction RD per plant family (grey points) and the confirmatory estimate (blue diamond) with 95% Student t interval (bar and shading, df 8); dashed lines: equivalence margin \u00b10.05; category: equivalent within margin. (b) Overlap status of the 24 contrasts; Rosaceae (two cold contrasts) had poor overlap and was excluded. Interval reflects variation among nine family-level estimates of measured study effects; it is not within-study replicate uncertainty and says nothing on adaptive function. Per-species and per-cluster points are not shown because they were not in the accepted synthesis tables. Abbreviations: RD, risk difference (proportion of young genes induced minus proportion of matched ancient genes induced); log2FC, log2 fold change; FDR, false discovery rate (padj); SMD, standardized mean difference of matching covariates; k, number of plant families; df, degrees of freedom; Ma, million years; PGLS, phylogenetic generalized least squares.",
+  "n_definition": "n = 9 plant families (df 8); 22 eligible of 24 contrasts; genes are the unit inside each contrast",
+  "interval_definition": "Bars and shading: 95% Student t interval on family means (df 8).",
+  "data_kind": "real",
+  "visually_reviewed": true,
+  "visual_review_note": "PNG opened and judged clean after revision"
+ },
+ {
+  "figure": "Fig. 3",
+  "pdf": "figures/fig3.pdf",
+  "svg": "figures/fig3.svg",
+  "png": "figures/fig3.png",
+  "source_data": "figures/fig3_source.tsv",
+  "script": "figures/make_figures_patched.py",
+  "sha256": {
+   "pdf": "e0b3b24cad6a80d74ab0f824eeddb05d62c508294c7268139256c5ac094fec3c",
+   "svg": "a80059f272ce3289a82e8bffcdfa196bf212e43c97d311a06cc5ae13fd607a1b",
+   "png": "9c4bc5dfb0b9c2d3ce7db8ba5db24040d28cc4cd3a7b7d01e22128f3afd1eb29",
+   "source_data": "ffd3be6efedc7ff89876f75bc7a2e558a4c9fb6bd987416247d7c4a6eaeb7d9f",
+   "script": "de48855922ef15a15adc9cf37622ca7d552ad91b555fb3865b768b496e261a85"
+  },
+  "caption": "Fig. 3 | Robustness of the primary estimate to registered analysis variants, simulated age misclassification, secondary endpoints and omission of single families (exploratory, descriptive). (a) Each label names the single changed setting; the primary row uses margin 0.05, log2FC threshold 1 and FDR 0.05. For S06 only the equivalence margin changed (0.05 \u2192 0.03), so its estimate and interval equal the primary ones; its margin is marked by short red ticks at \u00b10.03, while grey dashed lines mark the primary \u00b10.05 margin in all rows. The continuous log2FC endpoint is on another scale and omitted (see source data); variant S07 (3 families), family-size matching and the strict-young audit lacked intervals or were not run. (b) Leave-one-family-out re-estimates (dropping Rosaceae leaves the primary unchanged because it was already excluded). Points: estimates; horizontal bars: 95% Student t intervals on family means. Sensitivity analyses are not causal decompositions; no multiplicity adjustment is shown (Holm values in source data). Abbreviations: RD, risk difference (proportion of young genes induced minus proportion of matched ancient genes induced); log2FC, log2 fold change; FDR, false discovery rate (padj); SMD, standardized mean difference of matching covariates; k, number of plant families; df, degrees of freedom; Ma, million years; PGLS, phylogenetic generalized least squares.",
+  "n_definition": "n = k plant families per row (given in labels)",
+  "interval_definition": "Bars: 95% Student t interval on family means; no interval where fewer families than the registered minimum.",
+  "data_kind": "real",
+  "visually_reviewed": true,
+  "visual_review_note": "PNG opened and judged clean after revision"
+ },
+ {
+  "figure": "Fig. 4",
+  "pdf": "figures/fig4.pdf",
+  "svg": "figures/fig4.svg",
+  "png": "figures/fig4.png",
+  "source_data": "figures/fig4_source.tsv",
+  "script": "figures/make_figures_patched.py",
+  "sha256": {
+   "pdf": "0ee7b29e202f9b6693233bc7b1ee7ee519ac27da0a4d9cf56052b5744fc2c282",
+   "svg": "835cedfac8283788aee74567bb4d1d6d319fdef077bbf9571d92b0acbbf1740f",
+   "png": "332c263ed1d8ee69166973d401951df03278f3fc4acae30692617f1c14e0fa27",
+   "source_data": "dd73c6bb885e067f59dd729f04a8fb64135199d305e31f0f85ab328047fd6dde",
+   "script": "de48855922ef15a15adc9cf37622ca7d552ad91b555fb3865b768b496e261a85"
+  },
+  "caption": "Fig. 4 | Stress-stratified estimates and phylogenetic sensitivity of the young-versus-ancient induction RD (exploratory). (a) Family estimates (coloured circles, one colour per plant family) and stratum mean (black diamond); only salt (6 families) has an interval (black bar, 95% Student t); drought/osmotic (4 families), cold (1) and heat (1) are INSUFFICIENT_LINEAGES (open diamonds, no interval). Tissue, lineage-origin and duplication/de novo strata were not supported by the accepted tables and are omitted. (b) PGLS variants on species values with approximate node ages; labels give the correlation scaling (rho) and the model (ml_lambda, Pagel's lambda by maximum likelihood; brownian_lambda1; star_lambda0; measurement_error_ml); horizontal bars are 95% Student t intervals. Dashed lines: \u00b10.05 margin. Abbreviations: RD, risk difference (proportion of young genes induced minus proportion of matched ancient genes induced); log2FC, log2 fold change; FDR, false discovery rate (padj); SMD, standardized mean difference of matching covariates; k, number of plant families; df, degrees of freedom; Ma, million years; PGLS, phylogenetic generalized least squares.",
+  "n_definition": "n = plant families (a, k in labels); species values in (b), df = species \u2212 1",
+  "interval_definition": "Bars: 95% Student t interval where shown.",
+  "data_kind": "real",
+  "visually_reviewed": true,
+  "visual_review_note": "PNG opened and judged clean after revision"
+ },
+ {
+  "figure": "Fig. 5",
+  "pdf": "figures/fig5.pdf",
+  "svg": "figures/fig5.svg",
+  "png": "figures/fig5.png",
+  "source_data": "figures/fig5_source.tsv",
+  "script": "figures/make_figures_patched.py",
+  "sha256": {
+   "pdf": "dc4efd15d059fd9a9423e73b43876d2e940c9e814e028b502b925fe0d977c881",
+   "svg": "a5279ba5274890fe1fbd0941655776c4904aef0b2a697179e0bd6ab130d47451",
+   "png": "287502f3e6caccec0f940365ed8e0a1cd9e6e7dcd23bcda0e94e8c6f1f85326c",
+   "source_data": "3373985ec23712d5010f2afa47ed20b53d8516aca2aa5fc7406505ee0dba72d3",
+   "script": "de48855922ef15a15adc9cf37622ca7d552ad91b555fb3865b768b496e261a85"
+  },
+  "caption": "Fig. 5 | Plug-in precision of the primary design for nine plant families: probability that the 95% interval lies inside \u00b10.05 (blue) or excludes zero (orange) for assumed true RDs, using the observed between-family SD and a 0.44 attenuation from the bias pilot. Planning illustration, not post-hoc power of the observed estimate; curves are analytical probabilities, not bars with SE/SD. Curves are shown for non-negative assumed true RDs only; because the plug-in calculation uses a fixed standard error and a symmetric t distribution, the curves are mirror-symmetric about a true RD of 0 (P(interval inside \u00b10.05) and P(interval excludes 0) at \u2212x equal those at +x); negative values were not computed separately or plotted. Abbreviations: RD, risk difference (proportion of young genes induced minus proportion of matched ancient genes induced); log2FC, log2 fold change; FDR, false discovery rate (padj); SMD, standardized mean difference of matching covariates; k, number of plant families; df, degrees of freedom; Ma, million years; PGLS, phylogenetic generalized least squares.",
+  "n_definition": "n = 9 plant families",
+  "interval_definition": "Analytical plug-in probabilities from the observed SE of the family mean (0.0117) and t quantile 2.306; no sampling interval.",
+  "data_kind": "real",
+  "visually_reviewed": true,
+  "visual_review_note": "PNG opened and judged clean after revision"
+ }
+]

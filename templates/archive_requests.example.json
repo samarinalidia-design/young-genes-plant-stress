@@ -1,0 +1,91 @@
+[
+  {
+    "kind": "ncbi_search",
+    "db": "gds",
+    "query": "(\"Arabidopsis thaliana\"[Organism]) AND (cold OR drought OR salt) AND \"expression profiling by high throughput sequencing\"[DataSet Type]",
+    "retmax": 200,
+    "retstart": 0,
+    "reason": "replication_gap",
+    "selection_rationale": "Registered search protocol, query 3; no effect size consulted"
+  },
+  {
+    "kind": "ncbi_summary",
+    "db": "gds",
+    "ids": [
+      "200012345",
+      "200067890"
+    ],
+    "reason": "missing_metadata",
+    "selection_rationale": "Resolve titles, sample counts and SRA links of the returned series"
+  },
+  {
+    "kind": "ncbi_sra_xml",
+    "db": "sra",
+    "ids": [
+      "1234567"
+    ],
+    "reason": "missing_metadata",
+    "selection_rationale": "Sample attributes needed to separate biological from technical replicates"
+  },
+  {
+    "kind": "ena_runs",
+    "accession": "PRJNA000000",
+    "extra_fields": [
+      "sample_title",
+      "library_name",
+      "read_count"
+    ],
+    "reason": "missing_metadata",
+    "selection_rationale": "Run layout, FASTQ addresses and checksums"
+  },
+  {
+    "kind": "europepmc_search",
+    "query": "DOI:10.1111/nph.16257",
+    "page_size": 5,
+    "reason": "contradictory_sources",
+    "selection_rationale": "Locate the open full text of a closest prior work"
+  },
+  {
+    "kind": "europepmc_fulltext",
+    "pmcid": "PMC0000000",
+    "reason": "contradictory_sources",
+    "selection_rationale": "Methods needed to reconstruct the exact denominator"
+  },
+  {
+    "kind": "doi_metadata",
+    "doi": "10.1111/nph.16257",
+    "reason": "contradictory_sources",
+    "selection_rationale": "Verify source identity before reproducing its exact statistic"
+  },
+  {
+    "kind": "download",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE000nnn/GSE000000/suppl/GSE000000_raw_counts.txt.gz",
+    "asset_type": "raw_counts",
+    "source_study_id": "STUDY_ID_FROM_COHORT_MANIFEST",
+    "reason": "replication_gap",
+    "selection_rationale": "Locked discovery study; complete count matrix with known provenance"
+  },
+  {
+    "kind": "download",
+    "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR000/SRR000000/SRR000000_1.fastq.gz",
+    "asset_type": "rna_fastq",
+    "source_study_id": "STUDY_ID_FROM_COHORT_MANIFEST",
+    "expected_md5": "0123456789abcdef0123456789abcdef",
+    "reason": "replication_gap",
+    "selection_rationale": "Locked discovery study; raw reads required because no complete count matrix exists"
+  },
+  {
+    "kind": "download",
+    "url": "https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-00/fasta/species/pep/Species.pep.all.fa.gz",
+    "asset_type": "proteome",
+    "reason": "missing_genome",
+    "selection_rationale": "Pinned release of an outgroup in the age reference panel"
+  },
+  {
+    "kind": "local_file",
+    "name": "papers/koh_2026_molecular_plant.pdf",
+    "asset_type": "article",
+    "reason": "contradictory_sources",
+    "selection_rationale": "Full text supplied by the user because the publisher page is not machine-readable"
+  }
+]

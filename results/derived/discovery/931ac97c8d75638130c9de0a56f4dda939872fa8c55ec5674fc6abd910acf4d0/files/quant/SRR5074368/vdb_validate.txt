@@ -1,0 +1,7 @@
+2026-12-03T21:12:06 vdb-validate.3.4.1 info: Table 'SRR5074368' metadata: md5 ok
+2026-12-03T21:12:06 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-03T21:12:13 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-12-03T21:12:18 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-03T21:12:18 vdb-validate.3.4.1 info: Column 'X': md5 ok
+2026-12-03T21:12:18 vdb-validate.3.4.1 info: Column 'Y': md5 ok
+2026-12-03T21:12:18 vdb-validate.3.4.1 info: Table 'SRR5074368' is consistent

@@ -1,0 +1,570 @@
+{
+ "contrasts": {
+  "CL_33c0cb6645_heat": {
+   "species": "Arabidopsis_thaliana",
+   "study": "DRP016973",
+   "n_control": 3,
+   "n_treated": 3,
+   "n_runs_in_manifest": 6,
+   "missing_units": [],
+   "runs": {
+    "DRR895156": {
+     "mapping_rate_pct": 95.72434263942348,
+     "num_processed": 30441284,
+     "paired": true,
+     "reads_after_filter": 60882568
+    },
+    "DRR895157": {
+     "mapping_rate_pct": 97.51954083090989,
+     "num_processed": 31654744,
+     "paired": true,
+     "reads_after_filter": 63309488
+    },
+    "DRR895158": {
+     "mapping_rate_pct": 97.52667432084081,
+     "num_processed": 30250161,
+     "paired": true,
+     "reads_after_filter": 60500322
+    },
+    "DRR895162": {
+     "mapping_rate_pct": 98.0855206388455,
+     "num_processed": 22322518,
+     "paired": true,
+     "reads_after_filter": 44645036
+    },
+    "DRR895163": {
+     "mapping_rate_pct": 97.8153967249699,
+     "num_processed": 23602409,
+     "paired": true,
+     "reads_after_filter": 47204818
+    },
+    "DRR895164": {
+     "mapping_rate_pct": 97.92837017025856,
+     "num_processed": 22220910,
+     "paired": true,
+     "reads_after_filter": 44441820
+    }
+   },
+   "universe_genes": 65352,
+   "universe_genes_without_transcript": 37962,
+   "rows": 65352,
+   "eligible": 20201,
+   "eligible_fraction": 0.3091106622597625
+  },
+  "CL_c0cc657915_drought_or_osmotic": {
+   "species": "Sorghum_bicolor",
+   "study": "SRP360883",
+   "n_control": 3,
+   "n_treated": 3,
+   "n_runs_in_manifest": 6,
+   "missing_units": [],
+   "runs": {
+    "SRR18095205": {
+     "mapping_rate_pct": 77.07216310587154,
+     "num_processed": 29317890,
+     "paired": true,
+     "reads_after_filter": 58635780
+    },
+    "SRR18095204": {
+     "mapping_rate_pct": 78.48642608287949,
+     "num_processed": 29452331,
+     "paired": true,
+     "reads_after_filter": 58904662
+    },
+    "SRR18095203": {
+     "mapping_rate_pct": 77.68363330263988,
+     "num_processed": 30925164,
+     "paired": true,
+     "reads_after_filter": 61850328
+    },
+    "SRR18095202": {
+     "mapping_rate_pct": 64.9655000750586,
+     "num_processed": 27005566,
+     "paired": false,
+     "reads_after_filter": 27005566
+    },
+    "SRR18095201": {
+     "mapping_rate_pct": 80.3556451266991,
+     "num_processed": 23989869,
+     "paired": true,
+     "reads_after_filter": 47979738
+    },
+    "SRR18095200": {
+     "mapping_rate_pct": 79.47734021064049,
+     "num_processed": 28459201,
+     "paired": true,
+     "reads_after_filter": 56918402
+    }
+   },
+   "universe_genes": 32945,
+   "universe_genes_without_transcript": 4814,
+   "rows": 32945,
+   "eligible": 17919,
+   "eligible_fraction": 0.5439065108514191
+  },
+  "CL_6b22db313c_salt": {
+   "species": "Beta_vulgaris",
+   "study": "SRP423168",
+   "n_control": 3,
+   "n_treated": 3,
+   "n_runs_in_manifest": 6,
+   "missing_units": [],
+   "runs": {
+    "SRR23508039": {
+     "mapping_rate_pct": 84.61686576474418,
+     "num_processed": 39382098,
+     "paired": false,
+     "reads_after_filter": 39382098
+    },
+    "SRR23508035": {
+     "mapping_rate_pct": 84.25503457176832,
+     "num_processed": 38573092,
+     "paired": false,
+     "reads_after_filter": 38573092
+    },
+    "SRR23508033": {
+     "mapping_rate_pct": 84.47620850612256,
+     "num_processed": 45067914,
+     "paired": false,
+     "reads_after_filter": 45067914
+    },
+    "SRR23508037": {
+     "mapping_rate_pct": 85.36343401375638,
+     "num_processed": 34111034,
+     "paired": false,
+     "reads_after_filter": 34111034
+    },
+    "SRR23508031": {
+     "mapping_rate_pct": 85.22908642292504,
+     "num_processed": 36119120,
+     "paired": false,
+     "reads_after_filter": 36119120
+    },
+    "SRR23508029": {
+     "mapping_rate_pct": 84.87285182441767,
+     "num_processed": 43125432,
+     "paired": false,
+     "reads_after_filter": 43125432
+    }
+   },
+   "universe_genes": 30391,
+   "universe_genes_without_transcript": 1696,
+   "rows": 30391,
+   "eligible": 19399,
+   "eligible_fraction": 0.6383139745319338
+  },
+  "CL_3f2cbe2271_cold": {
+   "species": "Malus_domestica",
+   "study": "SRP550025",
+   "n_control": 3,
+   "n_treated": 3,
+   "n_runs_in_manifest": 6,
+   "missing_units": [],
+   "runs": {
+    "SRR31641434": {
+     "mapping_rate_pct": 78.95180761620917,
+     "num_processed": 20345082,
+     "paired": true,
+     "reads_after_filter": 40690164
+    },
+    "SRR31641433": {
+     "mapping_rate_pct": 78.91012039679782,
+     "num_processed": 20716747,
+     "paired": true,
+     "reads_after_filter": 41433494
+    },
+    "SRR31641425": {
+     "mapping_rate_pct": 79.4582760975893,
+     "num_processed": 20942624,
+     "paired": true,
+     "reads_after_filter": 41885248
+    },
+    "SRR31641431": {
+     "mapping_rate_pct": 77.09774373910871,
+     "num_processed": 19371563,
+     "paired": true,
+     "reads_after_filter": 38743126
+    },
+    "SRR31641430": {
+     "mapping_rate_pct": 78.74416861059453,
+     "num_processed": 22196897,
+     "paired": true,
+     "reads_after_filter": 44393794
+    },
+    "SRR31641429": {
+     "mapping_rate_pct": 80.41088093996787,
+     "num_processed": 21971815,
+     "paired": true,
+     "reads_after_filter": 43943630
+    }
+   },
+   "universe_genes": 51804,
+   "universe_genes_without_transcript": 12569,
+   "rows": 51804,
+   "eligible": 25615,
+   "eligible_fraction": 0.4944598872673925
+  },
+  "CL_21d138ab04_salt": {
+   "species": "Solanum_lycopersicum",
+   "study": "SRP684638",
+   "n_control": 3,
+   "n_treated": 3,
+   "n_runs_in_manifest": 6,
+   "missing_units": [],
+   "runs": {
+    "SRR37670807": {
+     "mapping_rate_pct": 92.78445131846668,
+     "num_processed": 21489925,
+     "paired": true,
+     "reads_after_filter": 42979850
+    },
+    "SRR37670806": {
+     "mapping_rate_pct": 92.7851466567894,
+     "num_processed": 21822481,
+     "paired": true,
+     "reads_after_filter": 43644962
+    },
+    "SRR37670805": {
+     "mapping_rate_pct": 92.74259108480494,
+     "num_processed": 22219211,
+     "paired": true,
+     "reads_after_filter": 44438422
+    },
+    "SRR37670804": {
+     "mapping_rate_pct": 92.2662544759546,
+     "num_processed": 23521798,
+     "paired": true,
+     "reads_after_filter": 47043596
+    },
+    "SRR37670803": {
+     "mapping_rate_pct": 92.33063884766143,
+     "num_processed": 23102863,
+     "paired": true,
+     "reads_after_filter": 46205726
+    },
+    "SRR37670802": {
+     "mapping_rate_pct": 91.89798137228485,
+     "num_processed": 23644231,
+     "paired": true,
+     "reads_after_filter": 47288462
+    }
+   },
+   "universe_genes": 41476,
+   "universe_genes_without_transcript": 5920,
+   "rows": 41476,
+   "eligible": 20957,
+   "eligible_fraction": 0.50528016202141
+  },
+  "CL_82b015fb32_drought_or_osmotic": {
+   "species": "Glycine_max",
+   "study": "SRP707346",
+   "n_control": 3,
+   "n_treated": 3,
+   "n_runs_in_manifest": 6,
+   "missing_units": [],
+   "runs": {
+    "SRR39029391": {
+     "mapping_rate_pct": 91.61546596288782,
+     "num_processed": 19575089,
+     "paired": true,
+     "reads_after_filter": 39150178
+    },
+    "SRR39029390": {
+     "mapping_rate_pct": 93.4267134123533,
+     "num_processed": 25338238,
+     "paired": true,
+     "reads_after_filter": 50676476
+    },
+    "SRR39029387": {
+     "mapping_rate_pct": 93.12609487824898,
+     "num_processed": 24361727,
+     "paired": true,
+     "reads_after_filter": 48723454
+    },
+    "SRR39029386": {
+     "mapping_rate_pct": 93.21060827243113,
+     "num_processed": 23374362,
+     "paired": true,
+     "reads_after_filter": 46748724
+    },
+    "SRR39029385": {
+     "mapping_rate_pct": 92.15959879566873,
+     "num_processed": 23612108,
+     "paired": true,
+     "reads_after_filter": 47224216
+    },
+    "SRR39029384": {
+     "mapping_rate_pct": 92.58113125263202,
+     "num_processed": 23095354,
+     "paired": true,
+     "reads_after_filter": 46190708
+    }
+   },
+   "universe_genes": 59048,
+   "universe_genes_without_transcript": 5606,
+   "rows": 59048,
+   "eligible": 33996,
+   "eligible_fraction": 0.5757349952580951
+  },
+  "CL_ff0d034891_drought_or_osmotic": {
+   "species": "Medicago_truncatula",
+   "study": "SRP727458",
+   "n_control": 3,
+   "n_treated": 3,
+   "n_runs_in_manifest": 6,
+   "missing_units": [],
+   "runs": {
+    "SRR40191493": {
+     "mapping_rate_pct": 94.8574679561636,
+     "num_processed": 21329765,
+     "paired": true,
+     "reads_after_filter": 42659530
+    },
+    "SRR40191492": {
+     "mapping_rate_pct": 94.65501395294831,
+     "num_processed": 21875305,
+     "paired": true,
+     "reads_after_filter": 43750610
+    },
+    "SRR40191483": {
+     "mapping_rate_pct": 95.22600043181637,
+     "num_processed": 23593362,
+     "paired": true,
+     "reads_after_filter": 47186724
+    },
+    "SRR40191491": {
+     "mapping_rate_pct": 92.33428237471527,
+     "num_processed": 22953337,
+     "paired": true,
+     "reads_after_filter": 45906674
+    },
+    "SRR40191490": {
+     "mapping_rate_pct": 93.90226102281254,
+     "num_processed": 22944439,
+     "paired": true,
+     "reads_after_filter": 45888878
+    },
+    "SRR40191476": {
+     "mapping_rate_pct": 94.75944378031893,
+     "num_processed": 21291156,
+     "paired": true,
+     "reads_after_filter": 42582312
+    }
+   },
+   "universe_genes": 39591,
+   "universe_genes_without_transcript": 3419,
+   "rows": 39591,
+   "eligible": 19722,
+   "eligible_fraction": 0.49814351746609076
+  }
+ },
+ "unprocessable_runs": [
+  [
+   "SRR5074358",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074362",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074363",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074368",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074370",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074371",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074360",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074361",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR5074365",
+   "Coffea_canephora",
+   "SRP094506"
+  ],
+  [
+   "SRR26901267",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901266",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901258",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901261",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901260",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901259",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901264",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901263",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901262",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901269",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901268",
+   "Picea_abies",
+   "SRP473269"
+  ],
+  [
+   "SRR26901265",
+   "Picea_abies",
+   "SRP473269"
+  ]
+ ],
+ "crosswalk": {
+  "Arabidopsis_thaliana": {
+   "method": "identity",
+   "transcriptome_genes": 27655,
+   "mapped_to_universe": 27445,
+   "fraction_mapped": 0.9924064364491051,
+   "universe_genes": 65352,
+   "universe_genes_with_transcript": 27445,
+   "many_to_one": 0,
+   "cdna_file": "Arabidopsis_thaliana.TAIR10.cdna.all.fa.gz",
+   "cdna_sha256": "4a4302c4d5320cd8c26437bbb307145de63d749585931a144c40f5ffe47cbfe8"
+  },
+  "Beta_vulgaris": {
+   "method": "identity",
+   "transcriptome_genes": 29289,
+   "mapped_to_universe": 29289,
+   "fraction_mapped": 1.0,
+   "universe_genes": 30391,
+   "universe_genes_with_transcript": 29289,
+   "many_to_one": 0,
+   "cdna_file": "RefSeq-based index2: gffread spliced exons from genomic.fna + gff (with UTRs) ; https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/745/355/GCF_026745355.1_EL10.2/GCF_026745355.1_EL10.2_genomic.gff.gz",
+   "cdna_sha256": "/datasets/reference/objects/c0e22abf1bb9bacc44b773e0b7a91babc804bb85604bfc911723d25686873283.gz",
+   "transcripts_indexed": 46299,
+   "fraction_universe_with_transcript": 0.9638050738705538
+  },
+  "Glycine_max": {
+   "method": "identity",
+   "transcriptome_genes": 54535,
+   "mapped_to_universe": 54535,
+   "fraction_mapped": 1.0,
+   "universe_genes": 59048,
+   "universe_genes_with_transcript": 54535,
+   "many_to_one": 0,
+   "cdna_file": "RefSeq-based index2: gffread spliced exons from genomic.fna + gff (with UTRs) ; https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/515/GCF_000004515.6_Glycine_max_v4.0/GCF_000004515.6_Glycine_max_v4.0_genomic.gff.gz",
+   "cdna_sha256": "/datasets/reference/objects/855968915150beb7a3d458ba449736dc1f65e5567c121be1a89c9b074230bde9.gz",
+   "transcripts_indexed": 88800,
+   "fraction_universe_with_transcript": 0.923570654382875
+  },
+  "Malus_domestica": {
+   "method": "identity",
+   "transcriptome_genes": 39340,
+   "mapped_to_universe": 39340,
+   "fraction_mapped": 1.0,
+   "universe_genes": 51804,
+   "universe_genes_with_transcript": 39340,
+   "many_to_one": 0,
+   "cdna_file": "RefSeq-based index2: cds_from_genomic (CDS only, no UTR): genomic.fna absent ; https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/042/453/785/GCF_042453785.1_GDT2T_hap1/GCF_042453785.1_GDT2T_hap1_genomic.gff.gz",
+   "cdna_sha256": "/datasets/reference/objects/c779c6510638d571112b8ea6e7163ddd07ba33d4e7f4615495c4fac9cdf255e1.gz",
+   "transcripts_indexed": 61242,
+   "fraction_universe_with_transcript": 0.7594008184696163
+  },
+  "Medicago_truncatula": {
+   "method": "identity",
+   "transcriptome_genes": 38016,
+   "mapped_to_universe": 38016,
+   "fraction_mapped": 1.0,
+   "universe_genes": 39591,
+   "universe_genes_with_transcript": 38016,
+   "many_to_one": 0,
+   "cdna_file": "RefSeq-based index2: gffread spliced exons from genomic.fna + gff (with UTRs) ; https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/473/485/GCF_003473485.1_MtrunA17r5.0-ANR/GCF_003473485.1_MtrunA17r5.0-ANR_genomic.gff.gz",
+   "cdna_sha256": "/datasets/reference/objects/b7ccffa8c5d3eb689629a1f7d705d6543527973f0d592655f1a82396a11d3376.gz",
+   "transcripts_indexed": 51720,
+   "fraction_universe_with_transcript": 0.960218231416231
+  },
+  "Solanum_lycopersicum": {
+   "method": "identity",
+   "transcriptome_genes": 40040,
+   "mapped_to_universe": 40040,
+   "fraction_mapped": 1.0,
+   "universe_genes": 41476,
+   "universe_genes_with_transcript": 40040,
+   "many_to_one": 0,
+   "cdna_file": "RefSeq-based index2: gffread spliced exons from genomic.fna + gff (with UTRs) ; https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/512/215/GCF_036512215.1_SLM_r2.1/GCF_036512215.1_SLM_r2.1_genomic.gff.gz",
+   "cdna_sha256": "/datasets/reference/objects/8a2c68c54d7344a23d04f0f1bc21ec4e3ab4813f17cafcc10a9c006ad903936f.gz",
+   "transcripts_indexed": 60828,
+   "fraction_universe_with_transcript": 0.9656910020252676
+  },
+  "Sorghum_bicolor": {
+   "method": "identity",
+   "transcriptome_genes": 28236,
+   "mapped_to_universe": 28236,
+   "fraction_mapped": 1.0,
+   "universe_genes": 32945,
+   "universe_genes_with_transcript": 28236,
+   "many_to_one": 0,
+   "cdna_file": "RefSeq-based index2: cds_from_genomic (CDS only, no UTR): genomic.fna absent ; https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/195/GCF_000003195.3_Sorghum_bicolor_NCBIv3/GCF_000003195.3_Sorghum_bicolor_NCBIv3_genomic.gff.gz",
+   "cdna_sha256": "/datasets/reference/objects/352feaba8877ecf4259efb529a5e0a63676d3f37921692c913c11d53eb5412cf.gz",
+   "transcripts_indexed": 39248,
+   "fraction_universe_with_transcript": 0.8570648049779936
+  }
+ },
+ "problems": [],
+ "total_rows": 320607,
+ "n_contrasts_written": 7,
+ "expected_rows": 320607,
+ "method": {
+  "quant": "fastp + salmon --validateMappings -l A, k=31 index without decoys; Arabidopsis: Ensembl Plants TAIR10 cDNA, other species RefSeq-based index2 (spliced exons with UTRs; sorghum and apple CDS-only, so UTR reads unmapped and mapping rate lower, 65-80%); accepted v7 consumer reused byte-for-byte from derived cache",
+  "de": "DESeq2 via reference effects_from_counts.R unchanged; raw MLE log2FC; BH among eligible genes; eligible = >=10 counts in >=3 samples",
+  "multimapping": "salmon EM; gene = sum of transcript NumReads; mapping rates per run in contrasts; no decoys, so reads from unannotated loci may inflate counts (limitation)",
+  "annotation_compat": "see crosswalk: transcriptome gene IDs mapped onto the current features.tsv universe per species",
+  "unprocessable": "runs of species without a universe in features.tsv (Coffea canephora, Picea abies, Phoenix dactylifera ...) are listed, never zero-imputed"
+ }
+}

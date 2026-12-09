@@ -1,0 +1,434 @@
+[
+  {
+    "id": "00_novelty",
+    "role": "bibliographer",
+    "phase": "pre",
+    "depends_on": [],
+    "max_rounds": 6,
+    "spec_sections": [
+      "S02",
+      "S03",
+      "S24"
+    ],
+    "outputs": [
+      "novelty_gate.json",
+      "references.json",
+      "closest_work.tsv"
+    ],
+    "required_checks": [
+      "primary_sources_verified",
+      "nonduplicate_question"
+    ],
+    "instruction": "Audit Ferrari & Mutwil 2020, Koh et al. 2026 (Molecular Plant; an open bioRxiv preprint of April 2026 exists, find it through Europe PMC or Crossref and verify its DOI) and modern homology-detection bias studies. Retrieve sources through Europe PMC, Crossref and NCBI; publisher pages often refuse automated access, so check /reference/runtime/user_supplied.json for files the user placed locally and request them with kind local_file. Reconstruct the exact denominators, units and age definitions from Methods and tables, never from abstracts alone. A larger uniform atlas is not novelty. novelty_gate.json follows templates/novelty_gate.example.json and says PROCEED only for an identifiable remaining question; if a key full text is unobtainable, say so in the gate and name the file the user should supply. Distinguish biological induction from artifacts and from adaptive fitness."
+  },
+  {
+    "id": "00b_search_protocol",
+    "role": "curator",
+    "phase": "pre",
+    "depends_on": [
+      "00_novelty"
+    ],
+    "max_rounds": 4,
+    "spec_sections": [
+      "S04",
+      "S05"
+    ],
+    "outputs": [
+      "search_protocol.json",
+      "search_protocol.md"
+    ],
+    "required_checks": [
+      "criteria_fixed_before_results",
+      "species_panel_rule_explicit"
+    ],
+    "instruction": "Before any expression data are seen, fix how experiments will be found and admitted. search_protocol.json follows templates/search_protocol.example.json: the rule that defines candidate species (assembly and annotation quality, lineage spread, at least six plant families aimed for), the stress classes, the exact archive queries the metadata role must run (kind, db, query, retmax, paging), inclusion and exclusion criteria, what counts as a matched control and an independent biological replicate, and when the search stops. Do not select or rank individual studies here and do not use any effect size. search_protocol.md explains each rule in two or three sentences. Coverage: many crop and tree datasets are deposited only in SRA/BioProject and never in GEO, so the queries must search SRA directly (db=sra: organism, RNA-Seq strategy, TRANSCRIPTOMIC source, stress terms) and BioProject (db=bioproject) as well as GEO (db=gds), for every candidate species. The candidate species rule is defined by reference quality and lineage spread known before data inspection (for example every land plant with a public chromosome- or scaffold-level assembly and annotation in NCBI RefSeq/GenBank or Ensembl Plants), not by a short hand-picked list; aim for at least 12 families so that six or more remain after screening, with at most three species per family. Assembly queries must not require RefSeq only when an annotated GenBank or Ensembl Plants release exists."
+  },
+  {
+    "id": "01_catalog",
+    "role": "metadata",
+    "phase": "pre",
+    "depends_on": [
+      "00_novelty",
+      "00b_search_protocol"
+    ],
+    "max_rounds": 10,
+    "spec_sections": [
+      "S04",
+      "S11"
+    ],
+    "outputs": [
+      "archive_catalog.tsv",
+      "search_audit.json",
+      "missing_fields.json"
+    ],
+    "required_checks": [
+      "archive_accessions_real",
+      "metadata_not_inferred"
+    ],
+    "instruction": "Execute /inputs/00b_search_protocol/search_protocol.json literally. In your first call send exactly one evidence request {\"kind\": \"protocol_harvest\", \"reason\": \"missing_metadata\", \"selection_rationale\": \"registered search protocol\"}: the controller itself runs every registered query with paging (up to 1000 records per query) and resolves the hits (SRA experiment XML with sample attributes for db=sra; Entrez summaries for gds, bioproject and assembly), and returns an index listing every page and resolution object with its dataset_path, every count, truncation and failed request. Do not page or resolve these queries yourself. In the same call write parser scripts that read the index and the objects from their dataset_path and emit compact tables; they run after the call. Repeat only failed requests listed in the index, with ordinary evidence requests. Extract literal metadata and accession cross-links only: study, BioProject, GEO series, experiment, sample, BioSample, run, layout, platform, bases and sizes, and sample attributes (tissue, age/stage, genotype, treatment, dose, duration, replicate) kept as separate literal fields. Record incomplete facts, genome references and reused submissions (the same runs under GEO and SRA are one study). search_audit.json lists every registered query, its count, the records retrieved, truncation at the cap and what was not retrievable. ENA run tables (FASTQ URLs and MD5) are not required for every study here; they are fetched later for the studies that enter a cohort. Do not decide eligibility and do not download expression data."
+  },
+  {
+    "id": "02_cohorts",
+    "role": "curator",
+    "phase": "pre",
+    "depends_on": [
+      "00_novelty",
+      "00b_search_protocol",
+      "01_catalog"
+    ],
+    "max_rounds": 6,
+    "spec_sections": [
+      "S05",
+      "S10"
+    ],
+    "outputs": [
+      "cohort_manifest.tsv",
+      "cohort_plan.json",
+      "sample_contract.tsv"
+    ],
+    "required_checks": [
+      "independent_biological_units",
+      "matched_controls",
+      "no_split_leakage",
+      "selection_outcome_independent"
+    ],
+    "instruction": "Qualify the catalogued studies by the registered protocol and lock discovery, validation and reserve. cohort_manifest.tsv uses exactly the header of templates/cohort_manifest.template.tsv: one row per run; study_accessions lists every archive accession of the study (GEO series, BioProject, SRA study; semicolon separated) because the controller seals validation and reserve data by these identifiers; control_group identifiers are unique across the whole table unless the very same control samples are shared. Technical lanes are not replicates. A study and its experiment cluster belong to one cohort only. Select a tractable pilot and a validation cohort justified by precision and by the number of plant families, not by any result. Primary land plants; other lineages as separate replication strata. Record why missing metadata cannot be repaired. Judge treatment, control, tissue and replicates from the literal BioSample/SRA attributes in the catalog, not from sample titles alone; when a needed field is missing from the catalog, request the BioSample or SRA record before declaring it unrepairable. Report the number of eligible families and species per stress class."
+  },
+  {
+    "id": "03_age",
+    "role": "evolution",
+    "phase": "pre",
+    "depends_on": [
+      "00_novelty",
+      "02_cohorts"
+    ],
+    "max_rounds": 10,
+    "spec_sections": [
+      "S06"
+    ],
+    "outputs": [
+      "features.tsv",
+      "age_evidence.json",
+      "age_audit.json"
+    ],
+    "required_checks": [
+      "complete_gene_universe",
+      "homology_failure_audited",
+      "age_annotation_origin_separated"
+    ],
+    "instruction": "Build one canonical genomic reference per species with all gene IDs, full CDS and proteins and exclusion reasons. The age reference panel must be broader than the RNA-seq panel and comparably dense around every focal species; define age classes by calibrated divergence, not by whichever outgroups happen to exist, and mark genes unresolved where outgroup sampling is too thin. Reconcile sensitive sequence and profile homology, protein-to-genome search of unannotated outgroup loci, synteny, gene trees or loss, and gene-model support. Check /reference/runtime/tools.json for the installed programs before choosing methods; compute mappability with the installed tool or document the substitute. features.tsv starts with the header of templates/features.template.tsv, one row per gene of the full universe; categories young, ancient, intermediate, unresolved are assigned without any expression data. Keep gene_origin, annotation_status and duplication age separate. Low-quality rows stay with include_primary=0."
+  },
+  {
+    "id": "04_discovery_rna",
+    "role": "rnaseq",
+    "phase": "pre",
+    "depends_on": [
+      "02_cohorts",
+      "03_age"
+    ],
+    "max_rounds": 10,
+    "spec_sections": [
+      "S07",
+      "S17"
+    ],
+    "outputs": [
+      "discovery_effects.tsv",
+      "processing_audit.json",
+      "raw_sources.tsv"
+    ],
+    "required_checks": [
+      "full_effect_tables",
+      "design_identifiable",
+      "counts_and_reference_consistent"
+    ],
+    "instruction": "Process only discovery expression (asset_type raw_counts, expression_matrix or rna_fastq with source_study_id of a discovery study). Reuse /reference/science/effects_from_counts.R when its design applies (one species, tissue, genotype and time point, two groups, at least three biological units each); write and validate an adapter for paired or complex studies. Never use a DEG-only matrix. discovery_effects.tsv has the header of templates/effects.template.tsv, every gene of the species' universe in every contrast (eligible=0 rows included) and rows sorted into contiguous species/contrast blocks. log2fc is the raw MLE, padj is Benjamini-Hochberg among eligible genes. Audit multimapping and annotation-version compatibility; published matrices need full provenance and a gene-identifier crosswalk. Sources, in this order, decided per study before any FASTQ is requested: (1) a full raw-count matrix of the authors or of EBI Expression Atlas (www.ebi.ac.uk, experiment files *-raw-counts.tsv) whose annotation version is known and maps onto the species' universe in features.tsv, including its young genes; (2) otherwise FASTQ through one stream_quant request (AGENT_INTERFACE.md section 3), never as plain bulk downloads. Genes absent from a published matrix are never set to zero: such a study is streamed from FASTQ. Do not request reads of species without a gene universe in features.tsv; record them as unprocessable. Workflow for FASTQ: build each species' salmon index with an ordinary compute job, run the consumer on one run as a test, then stream all runs with the unchanged consumer (SRA objects from the sra-pub-run-odp mirror validated with vdb-validate and streamed by fasterq-dump into fastp and salmon, ENA FASTQ with expected_md5 only where the mirror lacks a run; trimmed reads kept only for the run being quantified, as gzip under $TMPDIR, and never through named pipes, as docs/AGENT_INTERFACE.md section 3 describes; YG_CPUS threads). Record per study the chosen source and why in raw_sources.tsv."
+  },
+  {
+    "id": "05_bias_pilot",
+    "role": "statistician",
+    "phase": "pre",
+    "depends_on": [
+      "03_age",
+      "04_discovery_rna",
+      "00_novelty"
+    ],
+    "max_rounds": 8,
+    "spec_sections": [
+      "S08",
+      "S09"
+    ],
+    "outputs": [
+      "pilot_report.json",
+      "overlap_power.tsv",
+      "analysis_choices.json"
+    ],
+    "required_checks": [
+      "known_null_calibrated",
+      "positive_control_recovered",
+      "legacy_denominators_reconstructed"
+    ],
+    "instruction": "Read /reference/ygstress/analysis.py first: the confirmatory estimator is fixed there (matching on control expression, CDS length, GC and mappability; equal weight per plant family; Student t interval on family means; registered decision rule) and you choose only its registered numbers. On discovery data reproduce the legacy definitions and distinguish P(young|response) from P(response|young), breadth from amplitude and gene from family units. Use known-null and positive simulations with realistic dispersion, downsampling and a detection-power sensitivity to learn what precision the available number of plant families allows. Select matching cuts, overlap gates, the age threshold, the minimum relevant risk difference and a bounded sensitivity grid without validation effects, and write them with their justification to analysis_choices.json. A convention difference alone is not a new biological contradiction."
+  },
+  {
+    "id": "05b_hypotheses",
+    "role": "theorist",
+    "phase": "pre",
+    "depends_on": [
+      "05_bias_pilot",
+      "00_novelty",
+      "03_age"
+    ],
+    "max_rounds": 4,
+    "spec_sections": [
+      "S03",
+      "S09"
+    ],
+    "outputs": [
+      "hypothesis_registry.json",
+      "decision_rules.md"
+    ],
+    "required_checks": [
+      "competing_explanations_falsifiable",
+      "claims_within_data"
+    ],
+    "instruction": "Register a primary question and at most six competing explanations with distinguishable predictions and negative outcomes. Specify what evidence would show a residual biological association, a power artifact, age error, denominator error or a mixture. The reading of the primary interval is already fixed by the controller (decision categories in /reference/ygstress/analysis.py); decision_rules.md states for each category what may and may not be concluded. Adaptive fitness requires separate existing intervention or phenotype evidence. Do not invent a binary adaptation-or-artifact claim."
+  },
+  {
+    "id": "06_engineer",
+    "role": "engineer",
+    "phase": "pre",
+    "depends_on": [
+      "02_cohorts",
+      "03_age",
+      "04_discovery_rna",
+      "05_bias_pilot",
+      "05b_hypotheses"
+    ],
+    "max_rounds": 10,
+    "spec_sections": [
+      "S07",
+      "S08",
+      "S17",
+      "S18"
+    ],
+    "outputs": [
+      "derive_effects.py",
+      "prespecified_secondary.py",
+      "independent_primary.py",
+      "pipeline_manifest.json",
+      "pilot_replay.json"
+    ],
+    "required_checks": [
+      "deterministic_discovery_replay",
+      "independent_estimator_agrees",
+      "all_dependencies_pinned"
+    ],
+    "instruction": "Implement the offline derivation exactly as AGENT_INTERFACE.md section 6 prescribes. derive_effects.py takes --group (discovery or validation) and finds its inputs through /work/dataset_manifest.json by source_study_id and asset_type, never by hard-coded object names, because validation objects do not exist yet; it writes one effect table with complete, contiguous species/contrast blocks. The same script with --group discovery must reproduce the discovery effects. independent_primary.py recomputes the primary estimate from features, effects and the contract with its own code (no import of ygstress) and the fixed command line of section 6; the controller runs it itself before the freeze and after the confirmation. prespecified_secondary.py implements the registered phylogenetic, continuous-effect, age-error, family-size and power sensitivities. Freeze every helper through code_files and document inputs and outputs in pipeline_manifest.json."
+  },
+  {
+    "id": "07_audit",
+    "role": "auditor",
+    "phase": "pre",
+    "depends_on": [
+      "00_novelty",
+      "02_cohorts",
+      "03_age",
+      "05_bias_pilot",
+      "05b_hypotheses",
+      "06_engineer"
+    ],
+    "max_rounds": 4,
+    "spec_sections": [
+      "S02",
+      "S05",
+      "S06",
+      "S08",
+      "S09"
+    ],
+    "outputs": [
+      "pre_audit.json"
+    ],
+    "required_checks": [
+      "scientific_gap_supported",
+      "primary_test_identifiable",
+      "no_result_dependent_selection"
+    ],
+    "instruction": "Read compact evidence first; challenge novelty and all observable and inferred quantities. Check realistic simulations, synteny, metadata, independence, power for the available number of plant families, and ecological and tissue comparability. Request revisions only with earlier task IDs and exact defects; the project allows a small number of inter-role cycles, so bundle what one cycle can fix. Approve only a falsifiable useful study, even if the expected answer is null."
+  },
+  {
+    "id": "08_protocol",
+    "role": "statistician",
+    "phase": "pre",
+    "depends_on": [
+      "02_cohorts",
+      "03_age",
+      "05_bias_pilot",
+      "05b_hypotheses",
+      "06_engineer",
+      "07_audit",
+      "00_novelty"
+    ],
+    "max_rounds": 8,
+    "spec_sections": [
+      "S08",
+      "S10",
+      "S17"
+    ],
+    "outputs": [
+      "features.tsv",
+      "sample_manifest.tsv",
+      "contract.proposed.json",
+      "protocol.md",
+      "validation_downloads.json",
+      "derivation_job.json",
+      "derive_effects.py",
+      "prespecified_secondary.py",
+      "independent_primary.py"
+    ],
+    "required_checks": [
+      "single_primary_endpoint",
+      "all_confirmatory_choices_fixed",
+      "frozen_derivation_replayable"
+    ],
+    "instruction": "Assemble the complete freeze package. Carry unchanged code and features from dependencies with copy_files and list every helper in code_files. contract.proposed.json starts from templates/contract.example.json; every number is chosen and justified from discovery only, expected_contrasts lists every validation species/contrast, and effects names a table that does not exist yet (do not create or list it). validation_downloads.json lists only locked validation expression downloads with asset_type and source_study_id; validation FASTQ are listed as stream_quant entries whose consumer is the frozen discovery consumer (it is among code_files), so raw reads are processed one run at a time and deleted, and the frozen adapter reads the per-run outputs under /datasets/validation/derived. Prefer full published raw-count matrices with a verified crosswalk wherever they cover the universe, as in 04. derivation_job.json follows templates/derivation_job.example.json: args run the frozen adapter on validation, rehearsal_args run the very same script on discovery. On acceptance the controller itself executes that rehearsal, validates the table, runs the reference estimator with your contract and compares independent_primary.py; any defect comes back to you. Never put a numerical validation result in the protocol."
+  },
+  {
+    "id": "08b_freeze_audit",
+    "role": "auditor",
+    "phase": "pre",
+    "depends_on": [
+      "02_cohorts",
+      "05_bias_pilot",
+      "05b_hypotheses",
+      "07_audit",
+      "08_protocol"
+    ],
+    "max_rounds": 4,
+    "spec_sections": [
+      "S08",
+      "S10"
+    ],
+    "outputs": [
+      "freeze_audit.json"
+    ],
+    "required_checks": [
+      "contract_matches_registered_choices",
+      "validation_manifest_complete",
+      "rehearsal_reviewed"
+    ],
+    "instruction": "Audit the exact package that will be frozen, in /inputs/08_protocol: contract.proposed.json, protocol.md, validation_downloads.json, derivation_job.json and the controller's rehearsal.json. Verify that every contract number equals the justified choice in analysis_choices.json, that the minimum relevant risk difference and the minimum number of plant families are defensible, that expected_contrasts covers exactly the contrasts of the validation studies of the cohort manifest and nothing else, that the downloads belong to validation only, and that no validation result appears anywhere. freeze_audit.json follows templates/freeze_audit.example.json. Write status APPROVE only if you would defend this registration to a referee; otherwise request revisions of 08_protocol or earlier tasks with exact defects. After your approval a person releases the freeze."
+  },
+  {
+    "id": "10_synthesis",
+    "role": "statistician",
+    "phase": "post",
+    "depends_on": [
+      "08_protocol",
+      "06_engineer",
+      "05b_hypotheses"
+    ],
+    "max_rounds": 8,
+    "spec_sections": [
+      "S08",
+      "S09",
+      "S18"
+    ],
+    "outputs": [
+      "analysis/claims.json",
+      "analysis/registered_tests.tsv",
+      "analysis/sensitivity_manifest.json",
+      "analysis/precision_and_scope.json"
+    ],
+    "required_checks": [
+      "all_registered_tests_reported",
+      "no_adaptation_claim_from_rna",
+      "uncertainty_scope_correct"
+    ],
+    "instruction": "Use /inputs/release and /inputs/frozen_inputs. Execute the frozen secondary code; no new confirmatory fitting choices. The only confirmatory reading of the primary result is the decision category stored in release/primary_result.json; report it as it is, together with nulls, poor overlap, all registered stresses and lineage heterogeneity. Report release/independent_replay.json and every amendment listed in release/receipt.json. Primary uncertainty is variation across plant families of measured study estimates, not biological-replicate or protein-function certainty. Apply the registered multiplicity and label any new archive evidence exploratory. analysis/claims.json follows templates/claims.example.json; source paths are relative to the final package (release/..., analysis/...) and each estimate must equal the value found in its source."
+  },
+  {
+    "id": "11_figures",
+    "role": "figures",
+    "phase": "post",
+    "depends_on": [
+      "10_synthesis",
+      "08_protocol"
+    ],
+    "max_rounds": 8,
+    "spec_sections": [
+      "S19"
+    ],
+    "outputs": [
+      "figures/manifest.json",
+      "figures/source_manifest.tsv"
+    ],
+    "required_checks": [
+      "every_panel_traceable",
+      "all_images_visually_checked",
+      "at_most_six_main_displays"
+    ],
+    "instruction": "Produce the six-figure plan from the specification, with optional panels explicitly omitted if unsupported. Figure scripts run as compute jobs; in the next call open every PNG with Read and judge it before recording visually_reviewed. Put every file below figures/ and list all of them (PDF, SVG, 300 dpi PNG, scripts, source data) in code_files. figures/manifest.json follows templates/figures_manifest.example.json: a list of one to six items, paths relative to the final submission root, a sha256 for each of pdf, svg, png, source_data and script, caption, n_definition, interval definition, data_kind real."
+  },
+  {
+    "id": "12_article",
+    "role": "writer",
+    "phase": "post",
+    "depends_on": [
+      "00_novelty",
+      "08_protocol",
+      "10_synthesis",
+      "11_figures"
+    ],
+    "max_rounds": 10,
+    "spec_sections": [
+      "S20",
+      "S21"
+    ],
+    "outputs": [
+      "manuscript/article.md",
+      "manuscript/article.docx",
+      "manuscript/article.pdf",
+      "manuscript/supplement.md",
+      "manuscript/cover_letter.md",
+      "manuscript/submission_checklist.md",
+      "manuscript/claims_to_text.tsv",
+      "manuscript/supplement.pdf",
+      "manuscript/missing_author_facts.json"
+    ],
+    "required_checks": [
+      "all_sections_present",
+      "every_number_verified",
+      "new_phytologist_format",
+      "author_facts_verified"
+    ],
+    "instruction": "Write the full English New Phytologist Full Paper (traditional subscription route, no author charge) following /reference/docs/manuscript_contract.md, which lists the exact section headings the controller checks. Use the claim ledger, the verified bibliography, the actual figure captions and /inputs/author_info.json. Write section by section, one file write per section, and assemble and render with local scripts (science/render_submission.py) instead of retransmitting text. manuscript/claims_to_text.tsv has the header of templates/claims_to_text.template.tsv; each sentence is copied verbatim from article.md and every confirmatory claim has one. Disclose every amendment listed in release/receipt.json in Materials and Methods. Make DOCX and PDF of article and supplement (Supporting Information), and manuscript/submission_checklist.md answering the journal's author checklist truthfully. Author facts are copied exactly from /inputs/author_info.json and never invented; missing ones become visible placeholders listed in manuscript/missing_author_facts.json, as the contract's section 'People and declarations' says, and do not block the task. List every generated file in code_files. Do not submit."
+  },
+  {
+    "id": "13_review",
+    "role": "reviewer",
+    "phase": "post",
+    "depends_on": [
+      "08_protocol",
+      "10_synthesis",
+      "11_figures",
+      "12_article",
+      "00_novelty"
+    ],
+    "max_rounds": 6,
+    "spec_sections": [
+      "S18",
+      "S21"
+    ],
+    "outputs": [
+      "review/journal_fit.json",
+      "review/peer_review.md",
+      "reproducibility/replay.json"
+    ],
+    "required_checks": [
+      "fresh_container_replay",
+      "scientific_claims_supported",
+      "submission_decision_explicit"
+    ],
+    "instruction": "Independently reproduce the primary estimate and the figure source tables with frozen inputs as compute jobs (each job runs in a fresh scientific container); read their outputs in your next call before judging. reproducibility/replay.json follows templates/replay.example.json and reports what really happened, including image IDs, hashes and tolerances. Compare with the controller's own release/independent_replay.json. Review the real figures and the whole manuscript against New Phytologist (Full Paper criterion: a complete study giving new and valuable insight into plant science). After release you may request revisions of 11_figures or 12_article only. review/journal_fit.json follows templates/journal_fit.example.json with an honest status. Save all replay scripts and results through code_files. Never upgrade readiness solely because a p value is small."
+  }
+]

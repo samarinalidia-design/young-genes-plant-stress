@@ -1,0 +1,169 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [
+        {
+          "key": "6f2107fc32b73ef42ccdbae1b49cdf5d15361710b965801066f706f2cf7ab827",
+          "sha256": "66c4afe22334b012214011b3de14c7f1aa6834cec1c788b8eaa721a15963e839",
+          "bytes": 203717,
+          "kind": "download",
+          "reason": "missing_metadata",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "accession": null,
+          "doi": null,
+          "source_host": "www.biorxiv.org",
+          "request": {
+            "kind": "download",
+            "url": "https://www.biorxiv.org/content/early/2026/04/21/2026.04.17.719161.source.xml",
+            "asset_type": "article",
+            "reason": "missing_metadata",
+            "selection_rationale": "Full-text JATS of the closest primary preprint, needed to reconstruct Methods, denominators, units and age definitions."
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-11-29T14:14:57.751456+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/6f2107fc32b73ef42ccdbae1b49cdf5d15361710b965801066f706f2cf7ab827.xml",
+          "metadata_file": "/work/incoming/6f2107fc32b73ef42ccdbae1b49cdf5d15361710b965801066f706f2cf7ab827.xml"
+        },
+        {
+          "key": "10c1fc978d3c45e33ff120171e205696e2913a49ecd2ee3139fcd378e6b68097",
+          "sha256": "48b7160fc9fdcd2a932c1a014d3256a19532a9787ca8e09bfb52f1bca5b22e57",
+          "bytes": 22119993,
+          "kind": "download",
+          "reason": "missing_metadata",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "accession": null,
+          "doi": null,
+          "source_host": "www.biorxiv.org",
+          "request": {
+            "kind": "download",
+            "url": "https://www.biorxiv.org/content/10.64898/2026.04.17.719161v1.full.pdf",
+            "asset_type": "article",
+            "reason": "missing_metadata",
+            "selection_rationale": "PDF of the same preprint as fallback for tables and figure legends."
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-11-29T14:15:18.923476+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/10c1fc978d3c45e33ff120171e205696e2913a49ecd2ee3139fcd378e6b68097.pdf"
+        },
+        {
+          "key": "d16d80972f40f93c6c4c52704d42fd61aa2dc3218efd1c0094959ddf9e2a3216",
+          "sha256": "1f543e541c32a4cec562a5385a4ba01fd2f51146b5dd46499b71f5b2b5a1b1f9",
+          "bytes": 22339948,
+          "kind": "download",
+          "reason": "missing_metadata",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "accession": null,
+          "doi": null,
+          "source_host": "www.biorxiv.org",
+          "request": {
+            "kind": "download",
+            "url": "https://www.biorxiv.org/content/biorxiv/early/2026/04/21/2026.04.17.719161/DC1/embed/media-1.pdf?download=true",
+            "asset_type": "supplement",
+            "reason": "missing_metadata",
+            "selection_rationale": "Supplementary methods of the closest preprint."
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-11-29T14:15:27.522330+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/d16d80972f40f93c6c4c52704d42fd61aa2dc3218efd1c0094959ddf9e2a3216.pdf"
+        },
+        {
+          "key": "4106aaa365b4239213fc1624da46684144d14bc84187d31b575cb3fceb56e3f7",
+          "sha256": "370b3999238687bee047eb9e7e351dc6ac5dcc93962bcc6676c26739d4b72bda",
+          "bytes": 22880049,
+          "kind": "download",
+          "reason": "missing_metadata",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "accession": null,
+          "doi": null,
+          "source_host": "www.biorxiv.org",
+          "request": {
+            "kind": "download",
+            "url": "https://www.biorxiv.org/content/biorxiv/early/2026/04/21/2026.04.17.719161/DC2/embed/media-2.xlsx?download=true",
+            "asset_type": "supplement",
+            "reason": "missing_metadata",
+            "selection_rationale": "Supplementary tables with per-species counts and denominators."
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-11-29T14:15:36.673174+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/4106aaa365b4239213fc1624da46684144d14bc84187d31b575cb3fceb56e3f7.xlsx"
+        },
+        {
+          "key": "1bea3035ec7d9824d805798fdb05f64cfb8dcb1a6854be81dc2ccf8933c0eabd",
+          "sha256": "3e0fa489160ba614e41e3648e4e3a86f983a0e41dc7e520bf2c4c9c41871378a",
+          "bytes": 11037,
+          "kind": "doi_metadata",
+          "reason": "missing_metadata",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "accession": null,
+          "doi": "10.64898/2026.04.17.719161",
+          "source_host": "api.crossref.org",
+          "request": {
+            "kind": "doi_metadata",
+            "doi": "10.64898/2026.04.17.719161",
+            "reason": "missing_metadata",
+            "selection_rationale": "Verify title, authors, version and status of the preprint."
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-11-29T14:15:37.051515+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/1bea3035ec7d9824d805798fdb05f64cfb8dcb1a6854be81dc2ccf8933c0eabd.json",
+          "metadata_file": "/work/incoming/1bea3035ec7d9824d805798fdb05f64cfb8dcb1a6854be81dc2ccf8933c0eabd.json"
+        },
+        {
+          "key": "dfb0b758cddc933bff4b276db2b996f3e0bcc46c5d1187714700133eb06fc93c",
+          "sha256": "2a62120cdade3069d27ee389dcf25b3ef91bb52b2711d94f73ba5e6546eb3988",
+          "bytes": 4528,
+          "kind": "doi_metadata",
+          "reason": "missing_metadata",
+          "phase": "pre",
+          "storage_group": "metadata",
+          "accession": null,
+          "doi": "10.1016/j.molp.2026.10.001",
+          "source_host": "api.crossref.org",
+          "request": {
+            "kind": "doi_metadata",
+            "doi": "10.1016/j.molp.2026.10.001",
+            "reason": "missing_metadata",
+            "selection_rationale": "Verify the journal version record and its relation to the preprint."
+          },
+          "upstream_checksum_verified": false,
+          "retrieved_utc": "2026-11-29T14:15:37.984893+00:00",
+          "cache_hit": false,
+          "dataset_path": "/datasets/metadata/objects/dfb0b758cddc933bff4b276db2b996f3e0bcc46c5d1187714700133eb06fc93c.json",
+          "metadata_file": "/work/incoming/dfb0b758cddc933bff4b276db2b996f3e0bcc46c5d1187714700133eb06fc93c.json"
+        }
+      ],
+      "compute": []
+    },
+    {
+      "call": 3,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/extract_koh.py",
+          "status": "passed",
+          "outputs": {
+            "koh_extract.json": "08ac0bd1bef77f0e912e055353ef50801018e6724e9b3b1f46188b759315ee91",
+            "koh_supp_heads.json": "84fba57fab92a31fd9fd9908c0b2c863168b7b5e341b282e6010c12518c69e37"
+          }
+        }
+      ]
+    },
+    {
+      "call": 4,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+2026-12-08T17:01:55 vdb-validate.3.4.1 info: Database 'SRR40712799.sra' metadata: md5 ok
+2026-12-08T17:01:55 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-08T17:02:08 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-08T17:02:19 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-08T17:02:19 vdb-validate.3.4.1 info: Column 'SPOT_FILTER': md5 ok
+2026-12-08T17:02:21 vdb-validate.3.4.1 info: Database 'SRR40712799.sra' is consistent

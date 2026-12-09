@@ -1,0 +1,43 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "figures/build_figures.py",
+          "status": "passed",
+          "outputs": {
+            "figures/manifest.json": "9596f962b4057f589f2861c9b364b472e2dc045f369996cfec369ad423c6a0e1",
+            "figures/source_manifest.tsv": "910032babf8031470470a03d7e08226e1ee889dd0ba0ff0badabe92e271c8823",
+            "figures/fig2.png": "7039224e6915692fe2884b758eb95cb31bf3003218e3d3ac48bcbf21f0e898a1",
+            "figures/fig5.png": "287502f3e6caccec0f940365ed8e0a1cd9e6e7dcd23bcda0e94e8c6f1f85326c"
+          }
+        }
+      ]
+    },
+    {
+      "call": 2,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "figures/build_figures.py",
+          "status": "passed",
+          "outputs": {
+            "figures/manifest.json": "4e505b78f73578157c27fa83bf1de7a7e5fbd0645c1bb919a1ab0d385fcc511a",
+            "figures/source_manifest.tsv": "910032babf8031470470a03d7e08226e1ee889dd0ba0ff0badabe92e271c8823",
+            "figures/fig1.png": "78e969017554133e2aa7c1d3b85842477ec099cd3f4ad7a2567f916b1e60c4a6",
+            "figures/fig5.png": "287502f3e6caccec0f940365ed8e0a1cd9e6e7dcd23bcda0e94e8c6f1f85326c"
+          }
+        }
+      ]
+    },
+    {
+      "call": 4,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

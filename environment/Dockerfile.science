@@ -1,0 +1,35 @@
+ARG MAMBA_IMAGE
+ARG PYTHON_IMAGE
+FROM $MAMBA_IMAGE AS mamba
+FROM $PYTHON_IMAGE
+COPY --from=mamba /bin/micromamba /usr/local/bin/micromamba
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates git pandoc libreoffice-writer fonts-dejavu-core poppler-utils && rm -rf /var/lib/apt/lists/*
+ENV MAMBA_ROOT_PREFIX=/opt/conda
+COPY environment/ /tmp/yg-environment/
+# A rebuild uses the explicit lock written by the first build. The first build solves the core
+# environment and then tries each optional tool on its own, so that one package that cannot be
+# solved on this platform is skipped (and recorded) instead of breaking the image.
+RUN if test -s /tmp/yg-environment/bio.explicit.lock.txt; then \
+      micromamba create -y -n bio -f /tmp/yg-environment/bio.explicit.lock.txt; \
+    else \
+      micromamba create -y -n bio -f /tmp/yg-environment/bio_env.yml && \
+      for pkg in $(grep -v '^#' /tmp/yg-environment/optional_tools.txt); do \
+        micromamba install -y -n bio -c conda-forge -c bioconda "$pkg" || echo "$pkg" >> /opt/conda/optional_not_installed.txt; \
+      done; \
+    fi && micromamba clean --all --yes
+COPY environment/requirements.txt /tmp/requirements.txt
+RUN /opt/conda/envs/bio/bin/python -m pip install --no-cache-dir -r /tmp/requirements.txt
+ENV PATH=/opt/conda/envs/bio/bin:$PATH
+ENV PYTHONDONTWRITEBYTECODE=1
+RUN mkdir -p /work /inputs /reference /previous /datasets/metadata /datasets/reference /datasets/discovery /datasets/validation /datasets/exploratory
+# Jobs run under the numeric identity of the host user; give it a passwd entry (see Dockerfile.claude).
+ARG WORKER_UID=1000
+ARG WORKER_GID=1000
+RUN if ! getent passwd "$WORKER_UID" >/dev/null; then \
+      if ! getent group "$WORKER_GID" >/dev/null; then groupadd -g "$WORKER_GID" worker; fi && \
+      useradd -l -u "$WORKER_UID" -g "$WORKER_GID" -M -d /tmp/worker-home -s /usr/sbin/nologin worker; \
+    fi
+USER 1000:1000
+WORKDIR /work
+CMD ["python3","--version"]

@@ -1,0 +1,9 @@
+2026-12-07T09:30:52 vdb-validate.3.4.1 info: Database 'DRR989932.sra' metadata: md5 ok
+2026-12-07T09:30:52 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-07T09:30:52 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-07T09:30:53 vdb-validate.3.4.1 info: Column 'ORIGINAL_QUALITY': md5 ok
+2026-12-07T09:30:54 vdb-validate.3.4.1 info: Column 'RAW_NAME': md5 ok
+2026-12-07T09:30:56 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-07T09:30:56 vdb-validate.3.4.1 info: Column 'SPOT_GROUP': md5 ok
+2026-12-07T09:30:56 vdb-validate.3.4.1 info: Database '/work/.scratch/DRR989932.sra' contains only unaligned reads
+2026-12-07T09:30:57 vdb-validate.3.4.1 info: Database 'DRR989932.sra' is consistent

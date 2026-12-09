@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Agent",
+      "Bash(bash scripts/start.sh:*)",
+      "Bash(bash scripts/setup.sh:*)",
+      "Bash(python -m ygstress:*)",
+      "Bash(python scripts/:*)",
+      "Bash(python -m unittest:*)",
+      "Bash(.venv/bin/python -m ygstress:*)",
+      "Bash(.venv/bin/python -m unittest:*)",
+      "Bash(.venv/bin/python scripts/:*)",
+      "Bash(ps:*)",
+      "Bash(kill:*)"
+    ],
+    "deny": [
+      "Read(./runtime/control/**)",
+      "Read(./runtime/data/validation/**)",
+      "Edit(./runtime/**)",
+      "Read(./author_info.local.json)",
+      "Read(~/.config/ygstress/**)",
+      "Edit(~/.config/ygstress/**)",
+      "Bash(bash scripts/save_secret.sh:*)"
+    ]
+  }
+}

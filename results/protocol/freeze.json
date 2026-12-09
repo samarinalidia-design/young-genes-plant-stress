@@ -1,0 +1,209 @@
+{
+  "contract": {
+    "status": "LOCKED",
+    "data_kind": "real",
+    "features": "features.tsv",
+    "effects": "effects.tsv",
+    "derive_effects_after_freeze": true,
+    "files": [
+      "age_tree.py",
+      "cohort_manifest.tsv",
+      "derivation_job.json",
+      "derive_effects.py",
+      "effects_from_counts.R",
+      "execution_receipts.json",
+      "features.tsv",
+      "independent_primary.py",
+      "index_plan.json",
+      "layout_table.tsv",
+      "prespecified_secondary.py",
+      "protocol.md",
+      "qc/metadata_check.json",
+      "rehearsal.json",
+      "report.json",
+      "sample_manifest.tsv",
+      "scripts/build_layout.py",
+      "scripts/build_sra_downloads.py",
+      "scripts/plan_zea.py",
+      "scripts/quant_one.py",
+      "validation_downloads.json"
+    ],
+    "young_definition": "Lineage-restricted candidate: no homolog (DIAMOND sensitive, 3-iteration MMseqs profile, miniprot search of unannotated outgroup genomes with reversed-protein decoys) beyond a node of age <=70 Ma, equal-density rule of 03_age; ancient = homolog detected at a node >=430 Ma; intermediate/unresolved excluded (include_primary=0). Gene units. Not de novo, not unannotated, not adaptive.",
+    "age_reference_panel": "03_age/features.tsv sha256 33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019; panel genomes/proteomes pinned in 03_age/age_evidence.json sha256 6bf6203ec5019f9a552b076b5cb02b112bc23fd8d5e68468287725339d9a42d8 (15 annotated species, outgroup genomes by taxonomy)",
+    "expected_contrasts": [
+      {
+        "species": "Glycine_max",
+        "contrast_id": "CL_3aa061eb42_drought_or_osmotic"
+      },
+      {
+        "species": "Helianthus_annuus",
+        "contrast_id": "CL_33e491b863_salt"
+      },
+      {
+        "species": "Helianthus_annuus",
+        "contrast_id": "CL_cea0e35d5a_salt"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_8d5842c3ad_cold"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_8d5842c3ad_drought_or_osmotic"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_8d5842c3ad_heat"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_8d5842c3ad_salt"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2b042c13b4_cold"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2b042c13b4_drought_or_osmotic"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2b042c13b4_heat"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2b042c13b4_salt"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2c4aa9aebe_cold"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2c4aa9aebe_drought_or_osmotic"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2c4aa9aebe_heat"
+      },
+      {
+        "species": "Populus_trichocarpa",
+        "contrast_id": "CL_2c4aa9aebe_salt"
+      },
+      {
+        "species": "Beta_vulgaris",
+        "contrast_id": "CL_4fc7121b4d_salt"
+      },
+      {
+        "species": "Vitis_vinifera",
+        "contrast_id": "CL_5047c8d0db_salt"
+      },
+      {
+        "species": "Vitis_vinifera",
+        "contrast_id": "CL_383be3cb5c_salt"
+      },
+      {
+        "species": "Citrus_sinensis",
+        "contrast_id": "CL_439dd21035_drought_or_osmotic"
+      },
+      {
+        "species": "Brassica_napus",
+        "contrast_id": "CL_2da8c3186a_salt"
+      },
+      {
+        "species": "Malus_domestica",
+        "contrast_id": "CL_6ea5343c8e_cold"
+      },
+      {
+        "species": "Malus_domestica",
+        "contrast_id": "CL_98ab65947d_cold"
+      },
+      {
+        "species": "Musa_acuminata",
+        "contrast_id": "CL_40e47389ea_salt"
+      },
+      {
+        "species": "Zea_mays",
+        "contrast_id": "CL_2b20745e10_drought_or_osmotic"
+      }
+    ],
+    "induction_log2fc": 1.0,
+    "fdr": 0.05,
+    "continuous_effect_clip": 10.0,
+    "minimum_matched_young": 50,
+    "minimum_young_coverage": 0.75,
+    "maximum_smd": 0.15,
+    "minimum_taxonomic_families": 6,
+    "bootstrap_replicates": 5000,
+    "alpha": 0.05,
+    "seed": 20261128,
+    "minimum_relevant_risk_difference": 0.05,
+    "matching_cuts": {
+      "control": [
+        0,
+        0.3,
+        0.8,
+        1.3,
+        1.8,
+        2.3,
+        2.8,
+        3.5,
+        12
+      ],
+      "length": [
+        0,
+        2.3,
+        2.5,
+        2.7,
+        2.9,
+        3.1,
+        3.35,
+        3.6,
+        8
+      ],
+      "gc": [
+        0,
+        0.35,
+        0.42,
+        0.5,
+        0.58,
+        0.65,
+        1
+      ],
+      "mappability": [
+        0,
+        0.7,
+        0.9,
+        0.98,
+        1
+      ]
+    },
+    "notes": "All numbers from 05_bias_pilot/analysis_choices.json revision 4 (covariate-only choices on discovery; margin from discovery-only simulations); no validation data used. 'effects' is written by the derivation after the freeze. replay_tolerance 1e-6 as declared in 06_engineer (DESeq2/float noise vs 04 table is <=4.5e-7). Amendment 2026-12-06 (owner decision, metadata only): Zea_mays added to the index plan (same RefSeq CDS annotation that defines its features universe) and the single Zea contrast CL_2b20745e10_drought_or_osmotic added to expected_contrasts by the registered unannotated-control-time rule (single control group serves all treated samples of the stress in the cluster); no criterion changed; no validation expression accessed.",
+    "replay_tolerance": 1e-06
+  },
+  "inputs_sha256": {
+    "age_tree.py": "cc208ef8080d74d1b7a147265b9e4c5f11715cc93ed62ba960d8a6fd5bde2a0e",
+    "cohort_manifest.tsv": "85812007fa0b07bf9acfc628992156a01efd63b34934132654d8d0114163df9e",
+    "derivation_job.json": "54d4a7d3f3a73c1eff7d4ffeb7c4056696af20d93767767b2c66635f5b41d2c0",
+    "derive_effects.py": "c2528008536a8acda6b3d0da93e033ead6f7d85db7b24bc7014c0b0fcf2b398d",
+    "effects_from_counts.R": "9ab25b40a9c0d982c762f29d3ebe5ec80350546d390205b281cea0bfc58dbb92",
+    "execution_receipts.json": "f0744e06c8d43160d50cf9952b5c1eb71fbd32cb8ab204d6e6dc6c01d715c5ff",
+    "features.tsv": "33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019",
+    "independent_primary.py": "7709a9b59eb9da7e35168b154ac4c9d3bf59f4cac83d59084731e9787e3c7f53",
+    "index_plan.json": "b0769a4dc99d3cc75a71eab53c487c663e2e13640eb9ca85096bcc46df51a1f2",
+    "layout_table.tsv": "98bfdfdf212e16d0682839ed21c23c7e3803e01b57dd8b26eaeec7c1900f2284",
+    "prespecified_secondary.py": "6d8dfb98eb708d90495a0f5da83d21d900a3a58d263b3978c7f20e9fccf6a6aa",
+    "protocol.md": "0b09fe51969b22dac0d7daed343574c1a3df57ca4c7bba9e9972f45b218e4d2e",
+    "qc/metadata_check.json": "cc8fc20822b756d703e61dcb0de6b3076d8f2a4c8e5cf533a719db5e4c9bc9f5",
+    "rehearsal.json": "156785a30a7bca2fb00964c637bf4c6bfc16eca280b96f078d3f98fbf90d3b7f",
+    "report.json": "a27d869427e1fe28ccbc80af85ea504c85f14c2b0824fd165db09788dff4bbca",
+    "sample_manifest.tsv": "02ea04639762de38a49c8bb9428e1a1ddedb3430929515f82c217faf9053cbc5",
+    "scripts/build_layout.py": "fdfd24e33c2cec0e760bc99690e1fe620b2b3dbb5b47d70c838fd2f048f07ef5",
+    "scripts/build_sra_downloads.py": "ba457edd948f56fc09013b20c003012ee2e26499da1ba09e6bfcddf49bc6f1b8",
+    "scripts/plan_zea.py": "4025a40b2584c71da614b46198d2f7bb9b3d67fe3c14ba9e1ee70d8ebfdd5701",
+    "scripts/quant_one.py": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+    "validation_downloads.json": "cd9e8ae986db3959b62fbee2e46fda4ac77401f58dd1beb6cccc17664a952043"
+  },
+  "frozen_utc": "2026-12-07T07:45:21.301015+00:00"
+}

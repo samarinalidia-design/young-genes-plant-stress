@@ -1,0 +1,7 @@
+{
+  "approved_utc": "2026-12-07T07:45:08.980519+00:00",
+  "note": "approved by the project owner (local user name and paths removed for this deposit)",
+  "protocol_fingerprint": "c2a956bd55f1a68ec14efe5bfb84b813ed1e22b956af622cf6a440a3a4a931ac",
+  "protocol_directory": "<project>/runtime/control/accepted/08_protocol/v7",
+  "audit_directory": "<project>/runtime/control/accepted/08b_freeze_audit/v7"
+}

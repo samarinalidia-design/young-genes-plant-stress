@@ -1,0 +1,17 @@
+# Adds sra-tools (fasterq-dump, vdb-validate) to the locked scientific image without touching its
+# "bio" environment: every tool used so far keeps its exact build. Added 2026-12-03 so that streamed
+# processing can read SRA runs from the NCBI/AWS open-data mirror, which is ~10x faster than ENA here.
+ARG BASE_IMAGE
+FROM $BASE_IMAGE
+USER root
+COPY environment/sra_env.yml /tmp/sra_env.yml
+COPY environment/sra.explicit.lock.txt /tmp/sra.explicit.lock.txt
+RUN if test -s /tmp/sra.explicit.lock.txt; then \
+      micromamba create -y -n sra -f /tmp/sra.explicit.lock.txt; \
+    else \
+      micromamba create -y -n sra -f /tmp/sra_env.yml; \
+    fi && micromamba clean --all --yes && \
+    for tool in fasterq-dump fastq-dump vdb-validate vdb-dump prefetch srapath; do \
+      ln -sf /opt/conda/envs/sra/bin/$tool /usr/local/bin/$tool; \
+    done
+USER 1000:1000

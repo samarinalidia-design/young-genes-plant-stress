@@ -1,0 +1,9 @@
+{"status": "complete",
+ "summary": "Freeze audit APPROVE. Contract numbers equal analysis_choices.json (log2fc 1, FDR 0.05, gates 50/0.75/0.15, C_fine, margin 0.05, min families 6). The 24 expected_contrasts are exactly the 10 validation studies/families. The 206 stream_quant units are exactly the validation runs, all rna_fastq. No validation result appears anywhere. Rehearsal passed (-0.03600, diff 1.4e-17). Auditor test of the byte-identical consumer (sha256 e2127...991) on discovery SRR18095201/200: vdb-dump PAIRED = XML, explicit PE adapters, ~80% mapped, 28125 genes, rerun identical. The SE/disagreement branches are untested but correct on reading, and all validation units are XML PAIRED. Errata recorded in the frozen audit: E1, protocol.md falsely says SRR18095202 was tested; E2, contract files omits layout_table.tsv (frozen through code_files). Both must be disclosed in 12_article. Residual: ~0.44x attenuation (true RD up to ~0.11 compatible with equivalence), discovery 5 families, consumer change between cohorts, Zea coverage 0.68, approximate S14, no S08 variant. The person releasing the freeze should confirm the locked consumer hash e2127...991; dryrun.json shows an older hash.",
+ "checks": [
+  {"name": "contract_matches_registered_choices", "passed": true, "artifact": "freeze_audit.json"},
+  {"name": "validation_manifest_complete", "passed": true, "artifact": "qc/freeze_dryrun.json"},
+  {"name": "rehearsal_reviewed", "passed": true, "artifact": "qc/rehearsal_review.json"}
+ ],
+ "code_files": ["scripts/compare_se2.py", "qc/se_test2.json", "qc/index_plan_sorghum_test.json"],
+ "copy_files": [], "evidence_requests": [], "compute_jobs": [], "revision_requests": [], "blocker": null}

@@ -1,0 +1,4 @@
+doi	status	full_text_read	unit_denominator_age
+10.64898/2026.04.17.719161	Koh 2026 preprint verified; journal 10.1016/j.molp.2026.10.001	yes (preprint)	unit=orthogroup; 87% = lineage-specific (<10% species with DEG) of 101,692 responsive OGs; age=phylostratum by most basal clade; DEG |log2FC|>1 padj<0.05
+10.1111/nph.16257	Ferrari & Mutwil 2020 Crossref verified; Cyanophora atlas	no	not an age study
+10.1371/journal.pbio.3000862	Weisman 2020 homology detection failure	yes	age bias from detectability

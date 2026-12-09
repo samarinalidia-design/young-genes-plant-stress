@@ -1,0 +1,29 @@
+panel	stratum	label	estimate	ci_low	ci_high	status	n_families	test_id
+a_stratum_family_point	salt	Amaranthaceae	0.04231746097998938			estimated	6.0	
+a_stratum_family_point	salt	Asteraceae	-0.07764689557417537			estimated	6.0	
+a_stratum_family_point	salt	Brassicaceae	-0.033955140877157154			estimated	6.0	
+a_stratum_family_point	salt	Musaceae	-0.030792818431089383			estimated	6.0	
+a_stratum_family_point	salt	Salicaceae	0.03173069180134838			estimated	6.0	
+a_stratum_family_point	salt	Vitaceae	-0.05123720134341887			estimated	6.0	
+a_stratum_estimate	salt	stratum mean	-0.019930650574083837	-0.0695316901934563	0.0296703890452886	estimated	6.0	
+a_stratum_family_point	drought_or_osmotic	Fabaceae	-0.004698987388134833			INSUFFICIENT_LINEAGES	4.0	
+a_stratum_family_point	drought_or_osmotic	Poaceae	-0.040896469840806735			INSUFFICIENT_LINEAGES	4.0	
+a_stratum_family_point	drought_or_osmotic	Rutaceae	-0.011637443387533319			INSUFFICIENT_LINEAGES	4.0	
+a_stratum_family_point	drought_or_osmotic	Salicaceae	-0.03095583934581096			INSUFFICIENT_LINEAGES	4.0	
+a_stratum_estimate	drought_or_osmotic	stratum mean	-0.022047184990571463			INSUFFICIENT_LINEAGES	4.0	
+a_stratum_family_point	cold	Salicaceae	0.05156882688979572			INSUFFICIENT_LINEAGES	1.0	
+a_stratum_estimate	cold	stratum mean	0.05156882688979572			INSUFFICIENT_LINEAGES	1.0	
+a_stratum_family_point	heat	Salicaceae	-0.031014174518511396			INSUFFICIENT_LINEAGES	1.0	
+a_stratum_estimate	heat	stratum mean	-0.031014174518511396			INSUFFICIENT_LINEAGES	1.0	
+b_pgls		rho_0.5_ml_lambda	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	estimated	9.0	pgls_rho_0.5_ml_lambda
+b_pgls		rho_0.5_brownian_lambda1	-0.0242380807489902	-0.0599289421183382	0.0114527806203577	estimated	9.0	pgls_rho_0.5_brownian_lambda1
+b_pgls		rho_0.5_star_lambda0	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	estimated	9.0	pgls_rho_0.5_star_lambda0
+b_pgls		rho_0.5_measurement_error_ml	-0.0300243482281227	-0.0592686113576461	-0.0007800850985993	estimated	9.0	pgls_rho_0.5_measurement_error_ml
+b_pgls		rho_1_ml_lambda	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	estimated	9.0	pgls_rho_1_ml_lambda
+b_pgls		rho_1_brownian_lambda1	-0.0252383336029134	-0.0682039632021766	0.0177272959963496	estimated	9.0	pgls_rho_1_brownian_lambda1
+b_pgls		rho_1_star_lambda0	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	estimated	9.0	pgls_rho_1_star_lambda0
+b_pgls		rho_1_measurement_error_ml	-0.0312841499439246	-0.0637906949855081	0.0012223950976587	estimated	9.0	pgls_rho_1_measurement_error_ml
+b_pgls		rho_2_ml_lambda	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	estimated	9.0	pgls_rho_2_ml_lambda
+b_pgls		rho_2_brownian_lambda1	-0.0264433818688681	-0.0827530436054383	0.0298662798677021	estimated	9.0	pgls_rho_2_brownian_lambda1
+b_pgls		rho_2_star_lambda0	-0.0225794577395134	-0.0495050485034886	0.0043461330244617	estimated	9.0	pgls_rho_2_star_lambda0
+b_pgls		rho_2_measurement_error_ml	-0.0326095561914352	-0.0733145861855365	0.008095473802666	estimated	9.0	pgls_rho_2_measurement_error_ml

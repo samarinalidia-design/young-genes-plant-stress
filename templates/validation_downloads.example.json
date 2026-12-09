@@ -1,0 +1,10 @@
+[
+  {
+    "kind": "download",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE000nnn/GSE000000/suppl/GSE000000_raw_counts.txt.gz",
+    "asset_type": "raw_counts",
+    "source_study_id": "VALIDATION_STUDY_ID",
+    "reason": "replication_gap",
+    "selection_rationale": "Locked validation study of the cohort manifest"
+  }
+]

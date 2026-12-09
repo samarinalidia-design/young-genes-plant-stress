@@ -1,0 +1,72 @@
+{
+  "calls": [
+    {
+      "call": 2,
+      "retrieval": [
+        {
+          "kind": "download",
+          "request": {
+            "kind": "download",
+            "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/v0.1/ALLMB.tre",
+            "asset_type": "reference",
+            "max_bytes": 200000000,
+            "reason": "age_ambiguity",
+            "selection_rationale": "published dated seed-plant tree to test sensitivity of consensus node ages used for age classes; chosen before any stress data"
+          },
+          "error": "Archive returned HTTP 404",
+          "phase": "pre",
+          "storage_group": "reference",
+          "retrieved_utc": "2026-12-06T12:20:33.073611+00:00"
+        },
+        {
+          "kind": "download",
+          "request": {
+            "kind": "download",
+            "url": "https://raw.githubusercontent.com/FePhyFoFum/big_seed_plant_trees/master/v0.1/GBMB.tre",
+            "asset_type": "reference",
+            "max_bytes": 200000000,
+            "reason": "age_ambiguity",
+            "selection_rationale": "GenBank-only dated tree as fallback for the same age-calibration sensitivity"
+          },
+          "error": "Archive returned HTTP 404",
+          "phase": "pre",
+          "storage_group": "reference",
+          "retrieved_utc": "2026-12-06T12:20:33.559268+00:00"
+        }
+      ],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/dated_tree.py",
+          "status": "passed",
+          "outputs": {
+            "qc/dated_tree_summary.json": "4112ad40ac74bf1644ddda4def44383eb7507354f0822d78b6821fe5879d312f"
+          }
+        },
+        {
+          "job": 1,
+          "script": "scripts/synteny.py",
+          "status": "passed",
+          "outputs": {
+            "qc/synteny_log.json": "df8ffa78a194fe86e4e80b264be9ee1c1e4a5f317a9f091d7673f054ae506b7c"
+          }
+        },
+        {
+          "job": 2,
+          "script": "scripts/age_final.py",
+          "status": "passed",
+          "outputs": {
+            "features.tsv": "33ab98eb7924ce1776764e836c9ba9aea13257f8fa8d090d83b421717e9f6019",
+            "age_audit.json": "5ff1354411748d9adc3e6b330dbcad444178d74c6a530ab8e0a831ab2fa26934",
+            "age_evidence.json": "6bf6203ec5019f9a552b076b5cb02b112bc23fd8d5e68468287725339d9a42d8"
+          }
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "figure": "Fig. 1",
+    "pdf": "figures/fig1.pdf",
+    "svg": "figures/fig1.svg",
+    "png": "figures/fig1.png",
+    "source_data": "figures/fig1_source.tsv",
+    "script": "figures/fig1.py",
+    "sha256": {
+      "pdf": "SHA256",
+      "svg": "SHA256",
+      "png": "SHA256",
+      "source_data": "SHA256",
+      "script": "SHA256"
+    },
+    "caption": "Full caption",
+    "n_definition": "n = plant families; points are species",
+    "interval_definition": "95% Student t interval on family means",
+    "data_kind": "real",
+    "visually_reviewed": true,
+    "visual_review_note": "what was looked at and found"
+  }
+]

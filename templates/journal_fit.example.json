@@ -1,0 +1,11 @@
+{
+  "journal": "New Phytologist",
+  "publication_route": "subscription",
+  "status": "REVISION_REQUIRED",
+  "biological_advance": "one paragraph",
+  "main_weaknesses": [
+    "..."
+  ],
+  "human_accountability": "Authors verify meaning, authorship and data availability before any submission",
+  "note": "status is SUBMISSION_READY, REVISION_REQUIRED or BELOW_TARGET_EVIDENCE"
+}

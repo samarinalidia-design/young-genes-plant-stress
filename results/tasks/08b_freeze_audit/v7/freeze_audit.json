@@ -1,0 +1,42 @@
+{
+  "status": "APPROVE",
+  "contract_checks": [
+    {"field": "induction_log2fc", "registered": 1.0, "justified_in": "05_bias_pilot/analysis_choices.json", "agrees": true},
+    {"field": "fdr", "registered": 0.05, "justified_in": "05_bias_pilot/analysis_choices.json", "agrees": true},
+    {"field": "alpha", "registered": 0.05, "justified_in": "05_bias_pilot/analysis_choices.json", "agrees": true},
+    {"field": "minimum_matched_young", "registered": 50, "justified_in": "05_bias_pilot/analysis_choices.json", "agrees": true},
+    {"field": "minimum_young_coverage", "registered": 0.75, "justified_in": "05_bias_pilot/analysis_choices.json", "agrees": true},
+    {"field": "maximum_smd", "registered": 0.15, "justified_in": "05_bias_pilot/analysis_choices.json", "agrees": true},
+    {"field": "minimum_taxonomic_families", "registered": 6, "justified_in": "05_bias_pilot/analysis_choices.json (owner decision A2). Defensible: validation has 10 families, so 6 tolerates loss of 4 to gates; discovery reached 5 under gates, disclosed as limited overlap support", "agrees": true},
+    {"field": "minimum_relevant_risk_difference", "registered": 0.05, "justified_in": "05_bias_pilot/analysis_choices.json margin_justification; ~0.44x attenuation means a true RD up to ~0.11 stays compatible with equivalence. Disclosed in 05b decision_rules and protocol.md. Defensible as an observed-scale margin, not as a claim of no true effect", "agrees": true},
+    {"field": "matching_cuts", "registered": "C_fine", "justified_in": "05_bias_pilot/analysis_choices.json (identical cut vectors)", "agrees": true},
+    {"field": "replay_tolerance", "registered": 1e-06, "justified_in": "06_engineer declaration quoted in contract notes", "agrees": true}
+  ],
+  "validation_manifest": {
+    "studies": 10,
+    "contrasts": 24,
+    "plant_families": 10,
+    "matches_cohort_manifest": true,
+    "downloads": "qc/freeze_dryrun.json: expected_contrasts = the 24 enumerated validation contrasts (none missing, none extra, none in discovery). validation_downloads.json has 206 stream_quant units = the 206 validation runs of cohort_manifest.tsv, all asset_type rna_fastq. No discovery or reserve unit. Every unit species has an index_plan entry. Consumer scripts/quant_one.py is frozen."
+  },
+  "rehearsal": {
+    "read": true,
+    "concerns": [
+      "Rehearsal passed: derivation ok on 7 discovery contrasts, reference -0.03600040, independent diff 1.4e-17 <= 1e-6. It does not exercise the read consumer.",
+      "Auditor test of the byte-identical consumer (sha256 e2127...a47991, qc/se_test2.json) on discovery SRR18095201 and SRR18095200: vdb-validate consistent, vdb-dump PAIRED = XML PAIRED, explicit PE adapters, 80.4%/79.5% mapped, 28125 genes, rerun identical. Together with 08's SRR39029384 test, the paired path is verified on 3 runs. Every validation unit is XML PAIRED.",
+      "The single-end and vdb-dump/XML disagreement branches remain untested on real data. On reading, the code is correct (SE: TruSeq R1 adapter, no --interleaved_in). A failure would stop as consumer_failed and could not bias the result silently.",
+      "ERRATUM E1 (binding disclosure): protocol.md says the consumer 'was tested on discovery mirror objects (paired SRR39029384, SRR18095202)'. This is false for SRR18095202, which had no mirror object and was not run. The example that SRR18095202's second reads have length 0 is also unverified. qc/consumer_test.json is not among the accepted outputs. The actual consumer evidence is SRR39029384 (08) plus SRR18095200/201 (this audit).",
+      "ERRATUM E2: the contract 'files' list omits layout_table.tsv, although the frozen consumer reads it. The file is frozen through 08 code_files. It affects only the logged XML comparison and the fallback when vdb-dump is empty."
+    ]
+  },
+  "residual_risks": [
+    "Margin 0.05 on the observed scale with ~0.44x attenuation: an equivalence reading leaves a true RD up to ~0.11 compatible. This must be stated wherever equivalence is reported.",
+    "Discovery passes only 5 families under the gates (Malus SMD 0.29), so the 6-family minimum is untested on discovery overlap. If validation falls below 6 families, the result is the registered insufficiency category, not a null.",
+    "Validation counts come from the revised consumer and discovery counts from the earlier one (log1p Pearson 0.946 on SRR39029384; no concordance for SRR18095200/201 because the old output format differs). The primary is within-contrast, so this is tolerable but must be disclosed.",
+    "Zea_mays: CDS-to-gene universe coverage 0.68. One pooled-time Poaceae contrast (amendment D3). Poaceae young density is not matched (S10 leave-Poaceae-out is the sensitivity analysis).",
+    "Dated tree unavailable (S14 PGLS approximate). The S08 orthogroup variant was not computed. Discovery RD values existed before the rev-2 gate choices (disclosed).",
+    "analysis_choices.json margin_justification still says 'Simulations to be rerun', although the rev-2 simulations exist. Wording only.",
+    "qc/freeze_dryrun.json lists a quant_one.py hash (8a490c...) from an earlier package state. The current frozen consumer is e2127...a47991, verified byte-identical in qc/se_test2.json. The person releasing the freeze should confirm that the locked consumer hash is e2127...a47991."
+  ],
+  "note": "APPROVE. Contract numbers, the 24 expected_contrasts (10 validation families) and the 206 validation-only downloads equal the registered choices. No validation result appears in protocol.md, the contract, derivation_job.json or rehearsal.json. Errata E1 and E2 are documentation defects that do not change any criterion, file selection or computation. They are recorded here in the frozen audit and must be carried into the article's disclosure of amendments (12_article) rather than reopening the registration. The inter-role revision allowance is exhausted."
+}

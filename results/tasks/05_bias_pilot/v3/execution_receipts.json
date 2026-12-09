@@ -1,0 +1,26 @@
+{
+  "calls": [
+    {
+      "call": 2,
+      "retrieval": [],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/pilot_v3.py",
+          "status": "passed",
+          "outputs": {
+            "overlap_power.tsv": "3c91ceb6f4214b31d49d0da779c9d42423eb5c768922dc0cb72c16936760c142",
+            "qc/gate_summary.json": "32276aa7714bc2f356717f29ce26b3ec96d39a4ef31621d9d81fc2dd3fd22f6a",
+            "qc/legacy_denominators.tsv": "5605f9adedb19609f482439d228da4e36fe10d173d0b8c48ad7c0d7f9f464fa6",
+            "qc/eligible_fraction_by_age.tsv": "a30257c87a5b779a3ca3b0087f74829bb3957ae202c9347e418b8a0db800ec1b"
+          }
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

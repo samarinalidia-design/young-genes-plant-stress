@@ -1,0 +1,142 @@
+{
+ "tolerance": 1e-09,
+ "version": "13_review v3 (after 11_figures/12_article revision)",
+ "controller_independent_replay": {
+  "status": "passed",
+  "reference_estimate": -0.022579457739513427,
+  "independent_estimate": -0.02257945773951341,
+  "absolute_difference": 1.734723475976807e-17,
+  "tolerance": 1e-06,
+  "utc": "2026-12-08T19:58:05.798874+00:00"
+ },
+ "controller_independent_replay_sha256": "e927f0f31e7a9ca29b0eecf364e55c864d1c48fc42983cc9783b057071ea9bcb",
+ "synthesize_sha256": "26863d93e35c2c787bd429b60a07e5c2ac1475ed96feb0a1f9f0d2070a3e781a",
+ "synthesize_rc": 0,
+ "synthesize_stderr_tail": "secondary done; primary reproduced estimate: -0.022579457739513427\ndone 48 tests; 11 claims; primary reproduced -0.022579457739513427\n",
+ "analysis": {
+  "registered_tests.tsv": {
+   "byte_identical": true,
+   "rows": [
+    48,
+    48
+   ],
+   "same_columns": true,
+   "max_abs_numeric_diff": 0.0,
+   "non_numeric_mismatches": 0,
+   "match": true
+  },
+  "precision_and_scope.json": {
+   "byte_identical": true
+  },
+  "claims.json": {
+   "byte_identical": true
+  },
+  "sensitivity_manifest.json": {
+   "byte_identical": true
+  }
+ },
+ "make_figures_patched_sha256": "de48855922ef15a15adc9cf37622ca7d552ad91b555fb3865b768b496e261a85",
+ "make_figures_rc": 0,
+ "make_figures_stderr_tail": "",
+ "figures": {
+  "fig1": {
+   "byte_identical": true,
+   "rows": [
+    186,
+    186
+   ],
+   "same_columns": true,
+   "max_abs_numeric_diff": 0.0,
+   "non_numeric_mismatches": 0,
+   "match": true,
+   "png_byte_identical": true,
+   "svg_byte_identical": false,
+   "pdf_byte_identical": false,
+   "accepted_source_sha256": "269f02202b31c997a3fdc3ff86f751bfea4b26c44fd60e472a25b193838517ad"
+  },
+  "fig2": {
+   "byte_identical": true,
+   "rows": [
+    14,
+    14
+   ],
+   "same_columns": true,
+   "max_abs_numeric_diff": 0.0,
+   "non_numeric_mismatches": 0,
+   "match": true,
+   "png_byte_identical": true,
+   "svg_byte_identical": false,
+   "pdf_byte_identical": false,
+   "accepted_source_sha256": "12c8d37326b2c5d7c4b21e55497939a5f5b283081f703692148ada422b91dc12"
+  },
+  "fig3": {
+   "byte_identical": true,
+   "rows": [
+    27,
+    27
+   ],
+   "same_columns": true,
+   "max_abs_numeric_diff": 0.0,
+   "non_numeric_mismatches": 0,
+   "match": true,
+   "png_byte_identical": true,
+   "svg_byte_identical": false,
+   "pdf_byte_identical": false,
+   "accepted_source_sha256": "ffd3be6efedc7ff89876f75bc7a2e558a4c9fb6bd987416247d7c4a6eaeb7d9f"
+  },
+  "fig4": {
+   "byte_identical": true,
+   "rows": [
+    28,
+    28
+   ],
+   "same_columns": true,
+   "max_abs_numeric_diff": 0.0,
+   "non_numeric_mismatches": 0,
+   "match": true,
+   "png_byte_identical": true,
+   "svg_byte_identical": false,
+   "pdf_byte_identical": false,
+   "accepted_source_sha256": "dd73c6bb885e067f59dd729f04a8fb64135199d305e31f0f85ab328047fd6dde"
+  },
+  "fig5": {
+   "byte_identical": true,
+   "rows": [
+    7,
+    7
+   ],
+   "same_columns": true,
+   "max_abs_numeric_diff": 0.0,
+   "non_numeric_mismatches": 0,
+   "match": true,
+   "png_byte_identical": true,
+   "svg_byte_identical": false,
+   "pdf_byte_identical": false,
+   "accepted_source_sha256": "3373985ec23712d5010f2afa47ed20b53d8516aca2aa5fc7406505ee0dba72d3"
+  }
+ },
+ "captions_identical": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "accepted_manifest_hash_check": {
+  "n": 25,
+  "all_ok": true,
+  "bad": [],
+  "visually_reviewed": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "revision_items": {
+  "F1_fig2_observed_scale_in_caption": true,
+  "A3_fig5_symmetry_in_caption": true
+ },
+ "all_source_tables_match": true
+}

@@ -1,0 +1,9 @@
+# Installed one by one after the core environment (bio_env.yml) on the first build.
+# A package that cannot be solved on this platform is skipped, listed in
+# environment/deployment.lock.json and reported by the preflight; it never breaks the build.
+genmap
+seqkit
+pigz
+blast
+hisat2
+mcscanx

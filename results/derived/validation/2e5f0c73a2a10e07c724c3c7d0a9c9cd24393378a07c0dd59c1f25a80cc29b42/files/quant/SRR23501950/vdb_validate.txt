@@ -1,0 +1,10 @@
+2026-12-08T02:04:17 vdb-validate.3.4.1 info: Database 'SRR23501950.sra' metadata: md5 ok
+2026-12-08T02:04:17 vdb-validate.3.4.1 info: Table 'SEQUENCE' metadata: md5 ok
+2026-12-08T02:04:17 vdb-validate.3.4.1 info: Column 'ALTREAD': md5 ok
+2026-12-08T02:04:18 vdb-validate.3.4.1 info: Column 'QUALITY': md5 ok
+2026-12-08T02:04:21 vdb-validate.3.4.1 info: Column 'READ': md5 ok
+2026-12-08T02:04:21 vdb-validate.3.4.1 info: Column 'READ_LEN': md5 ok
+2026-12-08T02:04:21 vdb-validate.3.4.1 info: Column 'READ_START': md5 ok
+2026-12-08T02:04:21 vdb-validate.3.4.1 info: Column 'READ_TYPE': md5 ok
+2026-12-08T02:04:21 vdb-validate.3.4.1 info: Database '/work/.scratch/SRR23501950.sra' contains only unaligned reads
+2026-12-08T02:04:21 vdb-validate.3.4.1 info: Database 'SRR23501950.sra' is consistent

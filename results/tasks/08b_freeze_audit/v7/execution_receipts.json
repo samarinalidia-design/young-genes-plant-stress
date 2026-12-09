@@ -1,0 +1,162 @@
+{
+  "calls": [
+    {
+      "call": 1,
+      "retrieval": [],
+      "compute": []
+    },
+    {
+      "call": 2,
+      "retrieval": [
+        {
+          "kind": "stream_quant",
+          "request": {
+            "kind": "stream_quant",
+            "reason": "technical_failure",
+            "selection_rationale": "Discovery Sorghum runs of SRP360883 whose archived SRA XML says PAIRED but which the earlier consumer processed as single-end; chosen on layout metadata only, to exercise the single-end and layout-disagreement branches of the frozen consumer (byte-identical copy of 08_protocol/scripts/quant_one.py). No validation study involved.",
+            "consumer": {
+              "runtime": "python",
+              "script": "scripts/quant_one.py",
+              "args": [
+                "--manifest",
+                "{manifest}",
+                "--index-dir",
+                "/work/index",
+                "--out",
+                "/work/quant/{unit}",
+                "--unit",
+                "{unit}",
+                "--cohort-manifest",
+                "/work/cohort_manifest.tsv",
+                "--index-plan",
+                "/work/index_plan.json"
+              ],
+              "outputs": [
+                "quant/{unit}/gene_counts.tsv",
+                "quant/{unit}/fastp.json",
+                "quant/{unit}/salmon_meta_info.json",
+                "quant/{unit}/layout.json",
+                "quant/{unit}/vdb_validate.txt"
+              ],
+              "timeout_seconds": 14400
+            }
+          },
+          "units_requested": 2,
+          "results": [
+            {
+              "unit": "SRR18095201",
+              "status": "consumer_failed",
+              "error": "Scientific job 0 (scripts/quant_one.py) failed. Bounded stderr:\nno transcriptome for Sorghum_bicolor\n"
+            }
+          ],
+          "phase": "pre",
+          "retrieved_utc": "2026-12-06T20:52:12.761404+00:00",
+          "counts": {
+            "processed": 0,
+            "reused": 0,
+            "download_incomplete": 0,
+            "download_failed": 0,
+            "consumer_failed": 1
+          },
+          "stopped": "The consumer failed on unit SRR18095201; later units were not started"
+        }
+      ],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/se_candidates.py",
+          "status": "passed",
+          "outputs": {
+            "qc/se_candidates.json": "588d42fe7b6dc1f2fe449d97759ffe16f11e00a4157235cf6ab1c251ec1194ae"
+          }
+        },
+        {
+          "job": 1,
+          "script": "scripts/compare_se.py",
+          "status": "passed",
+          "outputs": {
+            "qc/se_test.json": "01f4f9c2bbfa65126ae70731ea0332f928f20d86dea5d4b74b93108847d99e4b"
+          }
+        }
+      ]
+    },
+    {
+      "call": 3,
+      "retrieval": [
+        {
+          "kind": "stream_quant",
+          "request": {
+            "kind": "stream_quant",
+            "reason": "technical_failure",
+            "selection_rationale": "Discovery Sorghum runs of SRP360883 whose archived SRA XML says PAIRED while the earlier consumer processed them as single-end; chosen on layout metadata only to exercise the layout-disagreement and single-end branches of the byte-identical frozen consumer. Test-only index plan adds the discovery species' reference. No validation study involved.",
+            "consumer": {
+              "runtime": "python",
+              "script": "scripts/quant_one.py",
+              "args": [
+                "--manifest",
+                "{manifest}",
+                "--index-dir",
+                "/work/index",
+                "--out",
+                "/work/quant/{unit}",
+                "--unit",
+                "{unit}",
+                "--cohort-manifest",
+                "/work/cohort_manifest.tsv",
+                "--index-plan",
+                "/work/qc/index_plan_sorghum_test.json",
+                "--layout-table",
+                "/work/layout_table.tsv"
+              ],
+              "outputs": [
+                "quant/{unit}/gene_counts.tsv",
+                "quant/{unit}/fastp.json",
+                "quant/{unit}/salmon_meta_info.json",
+                "quant/{unit}/layout.json",
+                "quant/{unit}/vdb_validate.txt"
+              ],
+              "timeout_seconds": 14400
+            }
+          },
+          "units_requested": 2,
+          "results": [
+            {
+              "unit": "SRR18095201",
+              "status": "processed",
+              "derived_path": "/datasets/discovery/derived/3b7e66d4650c67445d051931c171ee419bb0e65dad14c75b218989cbe3699fb9"
+            },
+            {
+              "unit": "SRR18095200",
+              "status": "processed",
+              "derived_path": "/datasets/discovery/derived/4036fad9a9bc58595a7980782c89b21dab219fd4dd2cff454dce6076a4ad47fc"
+            }
+          ],
+          "phase": "pre",
+          "retrieved_utc": "2026-12-06T21:23:45.719869+00:00",
+          "counts": {
+            "processed": 2,
+            "reused": 0,
+            "download_incomplete": 0,
+            "download_failed": 0,
+            "consumer_failed": 0
+          }
+        }
+      ],
+      "compute": [
+        {
+          "job": 0,
+          "script": "scripts/compare_se2.py",
+          "status": "passed",
+          "outputs": {
+            "qc/se_test2.json": "8a0415cbeaf022df56ccf447d8e95e33eb6a26679a47f3edb340139020b25130"
+          }
+        }
+      ]
+    },
+    {
+      "call": 4,
+      "retrieval": [],
+      "compute": []
+    }
+  ]
+}

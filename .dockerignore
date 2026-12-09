@@ -1,0 +1,9 @@
+runtime
+.venv
+.git
+*.zip
+project.local.json
+author_info.local.json
+.env
+__pycache__
+user_supplied

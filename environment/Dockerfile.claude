@@ -1,0 +1,17 @@
+ARG NODE_IMAGE
+FROM $NODE_IMAGE
+ARG CLAUDE_CODE_VERSION
+RUN test -n "$CLAUDE_CODE_VERSION" && npm install -g @anthropic-ai/claude-code@"$CLAUDE_CODE_VERSION"
+# Containers run under the numeric identity of the host user. Programs that look the user up
+# fail for an identity without a passwd entry, so one is created when the image has none.
+ARG WORKER_UID=1000
+ARG WORKER_GID=1000
+RUN if ! getent passwd "$WORKER_UID" >/dev/null; then \
+      if ! getent group "$WORKER_GID" >/dev/null; then groupadd -g "$WORKER_GID" worker; fi && \
+      useradd -l -u "$WORKER_UID" -g "$WORKER_GID" -M -d /tmp/worker-home -s /usr/sbin/nologin worker; \
+    fi
+RUN mkdir -p /work /inputs /reference /previous /task
+ENV DISABLE_AUTOUPDATER=1
+USER node
+WORKDIR /work
+CMD ["claude","--version"]

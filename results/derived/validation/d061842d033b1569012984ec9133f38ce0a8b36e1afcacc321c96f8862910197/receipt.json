@@ -1,0 +1,43 @@
+{
+  "unit": "SRR27554393",
+  "group": "validation",
+  "key": "d061842d033b1569012984ec9133f38ce0a8b36e1afcacc321c96f8862910197",
+  "script": "scripts/quant_one.py",
+  "script_sha256": "e212740e38dc45db2aa87867b733d61f99c1e814f6757d9b89b6d06149a47991",
+  "runtime": "python",
+  "args": [
+    "--manifest",
+    "/work/.stream/SRR27554393.json",
+    "--index-dir",
+    "/work/index",
+    "--out",
+    "/work/quant/SRR27554393",
+    "--unit",
+    "SRR27554393",
+    "--cohort-manifest",
+    "/work/cohort_manifest.tsv",
+    "--index-plan",
+    "/work/index_plan.json"
+  ],
+  "outputs": {
+    "quant/SRR27554393/gene_counts.tsv": "0a94ed347d308ad8ea7c0e5193c2df70b69a5e5f7d7c05a0013307c62fdfb8e1",
+    "quant/SRR27554393/fastp.json": "7f3d9f95fc35477de3be5fcc3c3fbaa05f79b6068645ea1f00695e0aa810fc27",
+    "quant/SRR27554393/salmon_meta_info.json": "27f09de7b5184db4e852de3147dc2bab0b1130dbfc41f5cb2d809a9feafe5710",
+    "quant/SRR27554393/layout.json": "07e3c3e65503939fd49c262741f87033c9c53e447f25b5e6646ca0e0fc957d68",
+    "quant/SRR27554393/vdb_validate.txt": "5bcefecd6ed21662d5ca1fbc4954857c164475b971fc51cda1e44f59c78ed322"
+  },
+  "sources": [
+    {
+      "key": "d819dad9327fe5da98bca02a435c008b46a1e8da415d9303f3691bd13b077c2a",
+      "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR27554393/SRR27554393",
+      "accession": null,
+      "expected_md5": null,
+      "sha256": "6b5c7aca8daa907d71615f2ef6c23ca4f3852fe6d8d2db79c5f9aca24ef1e4f0",
+      "bytes": 2489316066,
+      "upstream_checksum_verified": false
+    }
+  ],
+  "derived_utc": "2026-12-08T07:54:54.601946+00:00",
+  "task": "09_confirmation",
+  "phase": "validation"
+}

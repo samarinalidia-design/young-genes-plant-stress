@@ -1,0 +1,29 @@
+{
+ "record_types": {
+  "assembly": 1679,
+  "bioproject": 6204,
+  "gds": 1025,
+  "sra_run": 16351
+ },
+ "checked": {
+  "bioproject": 25205,
+  "biosample": 18028,
+  "assembly_accession": 1679,
+  "study_accession": 16887,
+  "geo_series": 4425,
+  "experiment": 16351,
+  "sample": 16351,
+  "run": 16351
+ },
+ "malformed": {
+  "bioproject": 19
+ },
+ "malformed_examples": {
+  "bioproject": [
+   "PRJDA39809",
+   "PRJDA67163",
+   "PRJEA82777"
+  ]
+ },
+ "duplicate_run_rows": 0
+}

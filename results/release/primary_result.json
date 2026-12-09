@@ -1,0 +1,30 @@
+{
+  "status": "estimated",
+  "estimate": -0.022579457739513427,
+  "units": "probability difference",
+  "estimate_species_weighted": -0.022579457739513427,
+  "n_contrasts": 22,
+  "n_experiment_clusters": 13,
+  "n_species": 9,
+  "n_taxonomic_families": 9,
+  "summary_weighting": "Equal weight per taxonomic family; species averaged within family",
+  "interval_method": "Student t interval on family-level means (cluster-level approach, Ibragimov and Mueller 2010)",
+  "ci_scope": "Variation across taxonomic families of measured study estimates; conditional on RNA effect estimates",
+  "phylogeny_caveat": "Family clustering is not a complete phylogenetic model; prespecified PGLS sensitivity is required",
+  "standard_error": 0.011676297693018358,
+  "degrees_of_freedom": 8,
+  "ci_low": -0.04950504850348862,
+  "ci_high": 0.004346133024461768,
+  "secondary_species_weighted_bootstrap": {
+    "ci_low": -0.042965798879881265,
+    "ci_high": -0.00045837211628196054,
+    "note": "Descriptive only; anti-conservative with few families"
+  },
+  "decision": {
+    "category": "equivalent_within_margin",
+    "margin": 0.05,
+    "rule": "Interval entirely inside (-margin, +margin): no practically relevant difference. Lower bound >= +margin: relevant young excess. Upper bound <= -margin: relevant young deficit. Interval excludes zero but not the margin: direction shown, relevance unresolved. Otherwise inconclusive; p > alpha alone never shows absence of an effect."
+  },
+  "data_kind": "real",
+  "endpoint": "Standardized excess observed stress induction among supported young genes"
+}
