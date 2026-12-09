@@ -1,0 +1,105 @@
+{
+  "name" : "GSM8017724",
+  "accession" : "SAMN39447707",
+  "sraAccession" : "SRS20146938",
+  "webinSubmissionAccountId" : "Webin-40894",
+  "taxId" : 2711,
+  "status" : "PUBLIC",
+  "release" : "2024-03-06T00:00:00Z",
+  "update" : "2025-01-19T19:50:54.559Z",
+  "submitted" : "2024-01-15T17:30:06.200Z",
+  "characteristics" : {
+    "External Id" : [ {
+      "text" : "SAMN39447707",
+      "tag" : "Namespace:BioSample"
+    } ],
+    "INSDC center name" : [ {
+      "text" : "Hunan Agricultural University"
+    } ],
+    "INSDC first public" : [ {
+      "text" : "2024-03-06T00:00:00Z"
+    } ],
+    "INSDC last update" : [ {
+      "text" : "2024-03-06T11:05:29.308Z"
+    } ],
+    "INSDC secondary accession" : [ {
+      "text" : "SRS20146938"
+    } ],
+    "INSDC status" : [ {
+      "text" : "live"
+    } ],
+    "NCBI submission model" : [ {
+      "text" : "Generic"
+    } ],
+    "NCBI submission package" : [ {
+      "text" : "Generic.1.0"
+    } ],
+    "SRA accession" : [ {
+      "text" : "SRS20146938"
+    } ],
+    "cell type" : [ {
+      "text" : "fruit juice sac",
+      "tag" : "attribute"
+    } ],
+    "collection_date" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "developmental stage" : [ {
+      "text" : "postharvest stage",
+      "tag" : "attribute"
+    } ],
+    "geo_loc_name" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "line" : [ {
+      "text" : "‘Tarocco’ Blood orange",
+      "tag" : "attribute"
+    } ],
+    "organism" : [ {
+      "text" : "Citrus sinensis",
+      "ontologyTerms" : [ "http://purl.obolibrary.org/obo/NCBITaxon_2711" ]
+    } ],
+    "source_name" : [ {
+      "text" : "fruit juice sac",
+      "tag" : "attribute"
+    } ],
+    "tissue" : [ {
+      "text" : "fruit juice sac",
+      "tag" : "attribute"
+    } ],
+    "title" : [ {
+      "text" : "Drought treated 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 2"
+    } ],
+    "treatment" : [ {
+      "text" : "Drought",
+      "tag" : "attribute"
+    } ]
+  },
+  "externalReferences" : [ {
+    "url" : "https://www.ebi.ac.uk/ena/browser/view/SAMN39447707",
+    "duo" : [ ]
+  } ],
+  "submittedVia" : "PIPELINE_IMPORT",
+  "create" : "2024-01-15T17:30:06.200Z",
+  "_links" : {
+    "self" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447707"
+    },
+    "applyCurations" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447707{?applyCurations}",
+      "templated" : true
+    },
+    "curationLinks" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447707/curationlinks"
+    },
+    "curationLink" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447707/curationlinks/{hash}",
+      "templated" : true
+    },
+    "structuredData" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/structureddata/SAMN39447707"
+    }
+  }
+}

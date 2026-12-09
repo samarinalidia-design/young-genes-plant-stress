@@ -1,0 +1,207 @@
+run_accession	biological_unit	species	source_text
+DRR989938	SAMD01887386	Glycine max	SAMC3194120_1-DN50_for_GmACO9-OE-1 under drought condition
+DRR989939	SAMD01887387	Glycine max	SAMC3194121_1-DN50_for_GmACO9-OE-2 under drought condition
+DRR989940	SAMD01887388	Glycine max	SAMC3194122_1-DN50_for_GmACO9-OE-3 under drought condition
+DRR989941	SAMD01887389	Glycine max	SAMC3194123_1-GmACO9 OE-1 under drought condition
+DRR989942	SAMD01887390	Glycine max	SAMC3194124_1-GmACO9 OE-2 under drought condition
+DRR989943	SAMD01887391	Glycine max	SAMC3194125_1-GmACO9 OE-3 under drought condition
+DRR989929	SAMD01887377	Glycine max	SAMC3194111_1-DN50-1 under well watered condition
+DRR989930	SAMD01887378	Glycine max	SAMC3194112_1-DN50-2 under well watered condition
+DRR989931	SAMD01887379	Glycine max	SAMC3194113_1-DN50-3 under well watered condition
+DRR989932	SAMD01887380	Glycine max	SAMC3194114_1-GmACO9-OE1-1 under well watered condition
+DRR989933	SAMD01887381	Glycine max	SAMC3194115_1-GmACO9-OE1-2 under well watered condition
+DRR989934	SAMD01887382	Glycine max	SAMC3194116_1-GmACO9-OE1-3 under well watered condition
+DRR1191482	SAMD02099740	Helianthus annuus	combined saline alkali stress for 3 hours
+DRR1191483	SAMD02099741	Helianthus annuus	combined saline alkali stress for 3 hours
+DRR1191484	SAMD02099742	Helianthus annuus	combined saline alkali stress for 3 hours
+DRR1191485	SAMD02099743	Helianthus annuus	combined saline alkali stress for 12 hours
+DRR1191486	SAMD02099744	Helianthus annuus	combined saline alkali stress for 12 hours
+DRR1191487	SAMD02099745	Helianthus annuus	combined saline alkali stress for 12 hours
+DRR1191488	SAMD02099746	Helianthus annuus	combined saline alkali stress for 24 hours
+DRR1191489	SAMD02099747	Helianthus annuus	combined saline alkali stress for 24 hours
+DRR1191490	SAMD02099748	Helianthus annuus	combined saline alkali stress for 24 hours
+DRR1191491	SAMD02099749	Helianthus annuus	combined saline alkali stress for 48 hours
+DRR1191492	SAMD02099750	Helianthus annuus	combined saline alkali stress for 48 hours
+DRR1191493	SAMD02099751	Helianthus annuus	combined saline alkali stress for 48 hours
+DRR1191494	SAMD02099752	Helianthus annuus	combined saline alkali stress for 96 hours
+DRR1191495	SAMD02099753	Helianthus annuus	combined saline alkali stress for 96 hours
+DRR1191496	SAMD02099754	Helianthus annuus	combined saline alkali stress for 96 hours
+DRR1191479	SAMD02099737	Helianthus annuus	control
+DRR1191480	SAMD02099738	Helianthus annuus	control
+DRR1191481	SAMD02099739	Helianthus annuus	control
+DRR1191500	SAMD02099758	Helianthus annuus	combined saline alkali stress for 3 hours
+DRR1191501	SAMD02099759	Helianthus annuus	combined saline alkali stress for 3 hours
+DRR1191502	SAMD02099760	Helianthus annuus	combined saline alkali stress for 3 hours
+DRR1191503	SAMD02099761	Helianthus annuus	combined saline alkali stress for 12 hours
+DRR1191504	SAMD02099762	Helianthus annuus	combined saline alkali stress for 12 hours
+DRR1191505	SAMD02099763	Helianthus annuus	combined saline alkali stress for 12 hours
+DRR1191506	SAMD02099764	Helianthus annuus	combined saline alkali stress for 24 hours
+DRR1191507	SAMD02099765	Helianthus annuus	combined saline alkali stress for 24 hours
+DRR1191508	SAMD02099766	Helianthus annuus	combined saline alkali stress for 24 hours
+DRR1191509	SAMD02099767	Helianthus annuus	combined saline alkali stress for 48 hours
+DRR1191510	SAMD02099768	Helianthus annuus	combined saline alkali stress for 48 hours
+DRR1191511	SAMD02099769	Helianthus annuus	combined saline alkali stress for 48 hours
+DRR1191512	SAMD02099770	Helianthus annuus	combined saline alkali stress for 96 hours
+DRR1191513	SAMD02099771	Helianthus annuus	combined saline alkali stress for 96 hours
+DRR1191514	SAMD02099772	Helianthus annuus	combined saline alkali stress for 96 hours
+DRR1191497	SAMD02099755	Helianthus annuus	control
+DRR1191498	SAMD02099756	Helianthus annuus	control
+DRR1191499	SAMD02099757	Helianthus annuus	control
+ERR1864441	SAMEA102893668	Populus trichocarpa	E-MTAB-5540:Root-prolonged-cold-replicate-1
+ERR1864442	SAMEA102894418	Populus trichocarpa	E-MTAB-5540:Root-prolonged-cold-replicate-2
+ERR1864443	SAMEA102895168	Populus trichocarpa	E-MTAB-5540:Root-prolonged-cold-replicate-3
+ERR1864453	SAMEA102902668	Populus trichocarpa	E-MTAB-5540:Root-short-term-cold-replicate-1
+ERR1864454	SAMEA102903418	Populus trichocarpa	E-MTAB-5540:Root-short-term-cold-replicate-2
+ERR1864455	SAMEA102904168	Populus trichocarpa	E-MTAB-5540:Root-short-term-cold-replicate-3
+ERR1864438	SAMEA102891418	Populus trichocarpa	E-MTAB-5540:Root-control-untreated-replicate-1
+ERR1864439	SAMEA102892168	Populus trichocarpa	E-MTAB-5540:Root-control-untreated-replicate-2
+ERR1864440	SAMEA102892918	Populus trichocarpa	E-MTAB-5540:Root-control-untreated-replicate-3
+ERR1864444	SAMEA102895918	Populus trichocarpa	E-MTAB-5540:Root-prolonged-drought-replicate-1
+ERR1864445	SAMEA102896668	Populus trichocarpa	E-MTAB-5540:Root-prolonged-drought-replicate-2
+ERR1864446	SAMEA102897418	Populus trichocarpa	E-MTAB-5540:Root-prolonged-drought-replicate-3
+ERR1864456	SAMEA102904918	Populus trichocarpa	E-MTAB-5540:Root-short-term-drought-replicate-1
+ERR1864457	SAMEA102905668	Populus trichocarpa	E-MTAB-5540:Root-short-term-drought-replicate-2
+ERR1864458	SAMEA102906418	Populus trichocarpa	E-MTAB-5540:Root-short-term-drought-replicate-3
+ERR1864447	SAMEA102898168	Populus trichocarpa	E-MTAB-5540:Root-prolonged-heat-replicate-1
+ERR1864448	SAMEA102898918	Populus trichocarpa	E-MTAB-5540:Root-prolonged-heat-replicate-2
+ERR1864449	SAMEA102899668	Populus trichocarpa	E-MTAB-5540:Root-prolonged-heat-replicate-3
+ERR1864459	SAMEA102907168	Populus trichocarpa	E-MTAB-5540:Root-short-term-heat-replicate-1
+ERR1864460	SAMEA102907918	Populus trichocarpa	E-MTAB-5540:Root-short-term-heat-replicate-2
+ERR1864461	SAMEA102908668	Populus trichocarpa	E-MTAB-5540:Root-short-term-heat-replicate-3
+ERR1864450	SAMEA102900418	Populus trichocarpa	E-MTAB-5540:Root-prolonged-salt-replicate-1
+ERR1864451	SAMEA102901168	Populus trichocarpa	E-MTAB-5540:Root-prolonged-salt-replicate-2
+ERR1864452	SAMEA102901918	Populus trichocarpa	E-MTAB-5540:Root-prolonged-salt-replicate-3
+ERR1864462	SAMEA102909418	Populus trichocarpa	E-MTAB-5540:Root-short-term-salt-replicate-1
+ERR1864463	SAMEA102910168	Populus trichocarpa	E-MTAB-5540:Root-short-term-salt-replicate-2
+ERR1864464	SAMEA102910918	Populus trichocarpa	E-MTAB-5540:Root-short-term-salt-replicate-3
+ERR1864468	SAMEA102913918	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-cold-replicate-1
+ERR1864469	SAMEA102914668	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-cold-replicate-2
+ERR1864470	SAMEA102915418	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-cold-replicate-3
+ERR1864480	SAMEA102922918	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-cold-replicate-1
+ERR1864481	SAMEA102923668	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-cold-replicate-2
+ERR1864482	SAMEA102924418	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-cold-replicate-3
+ERR1864465	SAMEA102911668	Populus trichocarpa	E-MTAB-5540:Stem-xylem-control-untreated-replicate-1
+ERR1864466	SAMEA102912418	Populus trichocarpa	E-MTAB-5540:Stem-xylem-control-untreated-replicate-2
+ERR1864467	SAMEA102913168	Populus trichocarpa	E-MTAB-5540:Stem-xylem-control-untreated-replicate-3
+ERR1864471	SAMEA102916168	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-drought-replicate-1
+ERR1864472	SAMEA102916918	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-drought-replicate-2
+ERR1864473	SAMEA102917668	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-drought-replicate-3
+ERR1864483	SAMEA102925168	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-drought-replicate-1
+ERR1864484	SAMEA102925918	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-drought-replicate-2
+ERR1864485	SAMEA102926668	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-drought-replicate-3
+ERR1864474	SAMEA102918418	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-heat-replicate-1
+ERR1864475	SAMEA102919168	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-heat-replicate-2
+ERR1864476	SAMEA102919918	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-heat-replicate-3
+ERR1864486	SAMEA102927418	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-heat-replicate-1
+ERR1864487	SAMEA102928168	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-heat-replicate-2
+ERR1864488	SAMEA102928918	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-heat-replicate-3
+ERR1864477	SAMEA102920668	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-salt-replicate-1
+ERR1864478	SAMEA102921418	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-salt-replicate-2
+ERR1864479	SAMEA102922168	Populus trichocarpa	E-MTAB-5540:Stem-xylem-prolonged-salt-replicate-3
+ERR1864489	SAMEA102929668	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-salt-replicate-1
+ERR1864490	SAMEA102930418	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-salt-replicate-2
+ERR1864491	SAMEA102931168	Populus trichocarpa	E-MTAB-5540:Stem-xylem-short-term-salt-replicate-3
+ERR1864414	SAMEA102873418	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-cold-replicate-1
+ERR1864415	SAMEA102874168	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-cold-replicate-2
+ERR1864416	SAMEA102874918	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-cold-replicate-3
+ERR1864426	SAMEA102882418	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-cold-replicate-1
+ERR1864427	SAMEA102883168	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-cold-replicate-2
+ERR1864428	SAMEA102883918	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-cold-replicate-3
+ERR1864411	SAMEA102871168	Populus trichocarpa	E-MTAB-5540:Leaf-control-untreated-replicate-1
+ERR1864412	SAMEA102871918	Populus trichocarpa	E-MTAB-5540:Leaf-control-untreated-replicate-2
+ERR1864413	SAMEA102872668	Populus trichocarpa	E-MTAB-5540:Leaf-control-untreated-replicate-3
+ERR1864417	SAMEA102875668	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-drought-replicate-1
+ERR1864418	SAMEA102876418	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-drought-replicate-2
+ERR1864419	SAMEA102877168	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-drought-replicate-3
+ERR1864429	SAMEA102884668	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-drought-replicate-1
+ERR1864430	SAMEA102885418	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-drought-replicate-2
+ERR1864420	SAMEA102877918	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-heat-replicate-1
+ERR1864421	SAMEA102878668	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-heat-replicate-2
+ERR1864422	SAMEA102879418	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-heat-replicate-3
+ERR1864432	SAMEA102886918	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-heat-replicate-1
+ERR1864433	SAMEA102887668	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-heat-replicate-2
+ERR1864434	SAMEA102888418	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-heat-replicate-3
+ERR1864423	SAMEA102880168	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-salt-replicate-1
+ERR1864424	SAMEA102880918	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-salt-replicate-2
+ERR1864425	SAMEA102881668	Populus trichocarpa	E-MTAB-5540:Leaf-prolonged-salt-replicate-3
+ERR1864435	SAMEA102889168	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-salt-replicate-1
+ERR1864436	SAMEA102889918	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-salt-replicate-2
+ERR1864437	SAMEA102890668	Populus trichocarpa	E-MTAB-5540:Leaf-short-term-salt-replicate-3
+SRR23501950	SAMN33329856	Beta vulgaris	300 mmol·L-1 NaCl
+SRR23501944	SAMN33329852	Beta vulgaris	300 mmol·L-1 NaCl
+SRR23501942	SAMN33329854	Beta vulgaris	300 mmol·L-1 NaCl
+SRR23501952	SAMN33329846	Beta vulgaris	blank control
+SRR23501948	SAMN33329848	Beta vulgaris	blank control
+SRR23501946	SAMN33329850	Beta vulgaris	blank control
+SRR27050451	SAMN38646016	Vitis vinifera	High salinity
+SRR27050450	SAMN38646017	Vitis vinifera	High salinity
+SRR27050449	SAMN38646018	Vitis vinifera	High salinity
+SRR27050441	SAMN38646010	Vitis vinifera	Low salinity
+SRR27050440	SAMN38646011	Vitis vinifera	Low salinity
+SRR27050439	SAMN38646012	Vitis vinifera	Low salinity
+SRR27050455	SAMN38646004	Vitis vinifera	Control
+SRR27050454	SAMN38646005	Vitis vinifera	Control
+SRR27050445	SAMN38646006	Vitis vinifera	Control
+SRR27050453	SAMN38646014	Vitis vinifera	Low salinity
+SRR27050452	SAMN38646015	Vitis vinifera	Low salinity
+SRR27050448	SAMN38646019	Vitis vinifera	High salinity
+SRR27050447	SAMN38646020	Vitis vinifera	High salinity
+SRR27050446	SAMN38646021	Vitis vinifera	High salinity
+SRR27050438	SAMN38646013	Vitis vinifera	Low salinity
+SRR27050444	SAMN38646007	Vitis vinifera	Control
+SRR27050443	SAMN38646008	Vitis vinifera	Control
+SRR27050442	SAMN38646009	Vitis vinifera	Control
+SRR27554390	SAMN39447711	Citrus sinensis	GSM8017720: Drought treated 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 1
+SRR27554389	SAMN39447710	Citrus sinensis	GSM8017721: Drought treated 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 2
+SRR27554391	SAMN39447709	Citrus sinensis	GSM8017722: Drought treated 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 3
+SRR27554388	SAMN39447708	Citrus sinensis	GSM8017723: Drought treated 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 1
+SRR27554392	SAMN39447707	Citrus sinensis	GSM8017724: Drought treated 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 2
+SRR27554387	SAMN39447706	Citrus sinensis	GSM8017725: Drought treated 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 3
+SRR27554386	SAMN39447705	Citrus sinensis	GSM8017726: Drought treated 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 1
+SRR27554385	SAMN39447704	Citrus sinensis	GSM8017727: Drought treated 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 2
+SRR27554384	SAMN39447703	Citrus sinensis	GSM8017728: Drought treated 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 3
+SRR27554401	SAMN39447720	Citrus sinensis	GSM8017711: Control 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 1
+SRR27554400	SAMN39447719	Citrus sinensis	GSM8017712: Control 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 2
+SRR27554397	SAMN39447718	Citrus sinensis	GSM8017713: Control 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 3
+SRR27554396	SAMN39447717	Citrus sinensis	GSM8017714: Control 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 1
+SRR27554398	SAMN39447716	Citrus sinensis	GSM8017715: Control 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 2
+SRR27554395	SAMN39447715	Citrus sinensis	GSM8017716: Control 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 3
+SRR27554399	SAMN39447714	Citrus sinensis	GSM8017717: Control 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 1
+SRR27554394	SAMN39447713	Citrus sinensis	GSM8017718: Control 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 2
+SRR27554393	SAMN39447712	Citrus sinensis	GSM8017719: Control 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 3
+SRR33824011	SAMN48890115	Brassica napus	salt stress 6h
+SRR33824010	SAMN48890116	Brassica napus	salt stress 6h
+SRR33824009	SAMN48890117	Brassica napus	salt stress 6h
+SRR33824008	SAMN48890118	Brassica napus	salt stress 12h
+SRR33824007	SAMN48890119	Brassica napus	salt stress 12h
+SRR33824006	SAMN48890120	Brassica napus	salt stress 12h
+SRR33824019	SAMN48890112	Brassica napus	control
+SRR33824018	SAMN48890113	Brassica napus	control
+SRR33824012	SAMN48890114	Brassica napus	control
+SRR39073918	SAMN60723899	Malus domestica	Ca
+SRR39073917	SAMN60723900	Malus domestica	Ca
+SRR39073916	SAMN60723901	Malus domestica	Ca
+SRR39073922	SAMN60723896	Malus domestica	Control
+SRR39073921	SAMN60723897	Malus domestica	Control
+SRR39073919	SAMN60723898	Malus domestica	Control
+SRR39073925	SAMN60723893	Malus domestica	Ca
+SRR39073924	SAMN60723894	Malus domestica	Ca
+SRR39073923	SAMN60723895	Malus domestica	Ca
+SRR39073928	SAMN60723890	Malus domestica	Control
+SRR39073927	SAMN60723891	Malus domestica	Control
+SRR39073926	SAMN60723892	Malus domestica	Control
+SRR39575316	SAMN61554194	Zea mays	moderate drought for 10 days
+SRR39575315	SAMN61554195	Zea mays	moderate drought for 10 days
+SRR39575314	SAMN61554196	Zea mays	moderate drought for 10 days
+SRR39575336	SAMN61554191	Zea mays	well-watered
+SRR39575335	SAMN61554192	Zea mays	well-watered
+SRR39575324	SAMN61554193	Zea mays	well-watered
+SRR39575313	SAMN61554197	Zea mays	Severe drought for 13 days
+SRR39575312	SAMN61554198	Zea mays	Severe drought for 13 days
+SRR39575311	SAMN61554199	Zea mays	Severe drought for 13 days
+SRR40712657	SAMN63138747	Musa acuminata	salinity
+SRR40712799	SAMN63141965	Musa acuminata	salinity
+SRR40712882	SAMN63157986	Musa acuminata	salinity
+SRR40712289	SAMN63118735	Musa acuminata	control
+SRR40712290	SAMN63125342	Musa acuminata	control
+SRR40712816	SAMN63128457	Musa acuminata	control

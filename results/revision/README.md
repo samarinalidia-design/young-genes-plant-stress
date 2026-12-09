@@ -4,6 +4,10 @@ These analyses were **not pre-specified**. They were added after the primary res
 review, and use the frozen effect and feature tables without change. They do not replace the registered primary
 reading in `results/release/primary_result.json`.
 
+**Superseded in part by `results/revision2/`:** these analyses use the frozen contrasts, which pooled time points,
+doses and genotypes. With strata restored, the relative young-gene deficit of R1 (O/E 0.58) was not supported
+(O/E 0.75, 0.49 to 1.16).
+
 `exploratory_revision.py` rebuilds the matching cells and gates exactly as
 `results/protocol/frozen_inputs/independent_primary.py`, checks that every per-contrast primary risk difference equals
 `results/release/contrast_estimates.tsv` (to < 1e-9), and then computes:

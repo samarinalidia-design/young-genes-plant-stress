@@ -1,0 +1,430 @@
+{
+ "mode": "pooled",
+ "contrasts": {
+  "CL_2b042c13b4_cold": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864465",
+    "ERR1864466",
+    "ERR1864467"
+   ],
+   "treated": [
+    "ERR1864468",
+    "ERR1864469",
+    "ERR1864470",
+    "ERR1864480",
+    "ERR1864481",
+    "ERR1864482"
+   ]
+  },
+  "CL_2b042c13b4_drought_or_osmotic": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864465",
+    "ERR1864466",
+    "ERR1864467"
+   ],
+   "treated": [
+    "ERR1864471",
+    "ERR1864472",
+    "ERR1864473",
+    "ERR1864483",
+    "ERR1864484",
+    "ERR1864485"
+   ]
+  },
+  "CL_2b042c13b4_heat": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864465",
+    "ERR1864466",
+    "ERR1864467"
+   ],
+   "treated": [
+    "ERR1864474",
+    "ERR1864475",
+    "ERR1864476",
+    "ERR1864486",
+    "ERR1864487",
+    "ERR1864488"
+   ]
+  },
+  "CL_2b042c13b4_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864465",
+    "ERR1864466",
+    "ERR1864467"
+   ],
+   "treated": [
+    "ERR1864477",
+    "ERR1864478",
+    "ERR1864479",
+    "ERR1864489",
+    "ERR1864490",
+    "ERR1864491"
+   ]
+  },
+  "CL_2b20745e10_drought_or_osmotic": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR39575336",
+    "SRR39575335",
+    "SRR39575324"
+   ],
+   "treated": [
+    "SRR39575316",
+    "SRR39575315",
+    "SRR39575314",
+    "SRR39575313",
+    "SRR39575312",
+    "SRR39575311"
+   ]
+  },
+  "CL_2c4aa9aebe_cold": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864411",
+    "ERR1864412",
+    "ERR1864413"
+   ],
+   "treated": [
+    "ERR1864414",
+    "ERR1864415",
+    "ERR1864416",
+    "ERR1864426",
+    "ERR1864427",
+    "ERR1864428"
+   ]
+  },
+  "CL_2c4aa9aebe_drought_or_osmotic": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864411",
+    "ERR1864412",
+    "ERR1864413"
+   ],
+   "treated": [
+    "ERR1864417",
+    "ERR1864418",
+    "ERR1864419",
+    "ERR1864429",
+    "ERR1864430"
+   ]
+  },
+  "CL_2c4aa9aebe_heat": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864411",
+    "ERR1864412",
+    "ERR1864413"
+   ],
+   "treated": [
+    "ERR1864420",
+    "ERR1864421",
+    "ERR1864422",
+    "ERR1864432",
+    "ERR1864433",
+    "ERR1864434"
+   ]
+  },
+  "CL_2c4aa9aebe_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864411",
+    "ERR1864412",
+    "ERR1864413"
+   ],
+   "treated": [
+    "ERR1864423",
+    "ERR1864424",
+    "ERR1864425",
+    "ERR1864435",
+    "ERR1864436",
+    "ERR1864437"
+   ]
+  },
+  "CL_2da8c3186a_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR33824019",
+    "SRR33824018",
+    "SRR33824012"
+   ],
+   "treated": [
+    "SRR33824011",
+    "SRR33824010",
+    "SRR33824009",
+    "SRR33824008",
+    "SRR33824007",
+    "SRR33824006"
+   ]
+  },
+  "CL_33e491b863_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "DRR1191479",
+    "DRR1191480",
+    "DRR1191481"
+   ],
+   "treated": [
+    "DRR1191482",
+    "DRR1191483",
+    "DRR1191484",
+    "DRR1191485",
+    "DRR1191486",
+    "DRR1191487",
+    "DRR1191488",
+    "DRR1191489",
+    "DRR1191490",
+    "DRR1191491",
+    "DRR1191492",
+    "DRR1191493",
+    "DRR1191494",
+    "DRR1191495",
+    "DRR1191496"
+   ]
+  },
+  "CL_383be3cb5c_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR27050444",
+    "SRR27050443",
+    "SRR27050442"
+   ],
+   "treated": [
+    "SRR27050453",
+    "SRR27050452",
+    "SRR27050448",
+    "SRR27050447",
+    "SRR27050446",
+    "SRR27050438"
+   ]
+  },
+  "CL_3aa061eb42_drought_or_osmotic": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "DRR989929",
+    "DRR989930",
+    "DRR989931",
+    "DRR989932",
+    "DRR989933",
+    "DRR989934"
+   ],
+   "treated": [
+    "DRR989938",
+    "DRR989939",
+    "DRR989940",
+    "DRR989941",
+    "DRR989942",
+    "DRR989943"
+   ]
+  },
+  "CL_40e47389ea_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR40712289",
+    "SRR40712290",
+    "SRR40712816"
+   ],
+   "treated": [
+    "SRR40712657",
+    "SRR40712799",
+    "SRR40712882"
+   ]
+  },
+  "CL_439dd21035_drought_or_osmotic": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR27554401",
+    "SRR27554400",
+    "SRR27554397",
+    "SRR27554396",
+    "SRR27554398",
+    "SRR27554395",
+    "SRR27554399",
+    "SRR27554394",
+    "SRR27554393"
+   ],
+   "treated": [
+    "SRR27554390",
+    "SRR27554389",
+    "SRR27554391",
+    "SRR27554388",
+    "SRR27554392",
+    "SRR27554387",
+    "SRR27554386",
+    "SRR27554385",
+    "SRR27554384"
+   ]
+  },
+  "CL_4fc7121b4d_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR23501952",
+    "SRR23501948",
+    "SRR23501946"
+   ],
+   "treated": [
+    "SRR23501950",
+    "SRR23501944",
+    "SRR23501942"
+   ]
+  },
+  "CL_5047c8d0db_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR27050455",
+    "SRR27050454",
+    "SRR27050445"
+   ],
+   "treated": [
+    "SRR27050451",
+    "SRR27050450",
+    "SRR27050449",
+    "SRR27050441",
+    "SRR27050440",
+    "SRR27050439"
+   ]
+  },
+  "CL_6ea5343c8e_cold": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR39073922",
+    "SRR39073921",
+    "SRR39073919"
+   ],
+   "treated": [
+    "SRR39073918",
+    "SRR39073917",
+    "SRR39073916"
+   ]
+  },
+  "CL_8d5842c3ad_cold": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864438",
+    "ERR1864439",
+    "ERR1864440"
+   ],
+   "treated": [
+    "ERR1864441",
+    "ERR1864442",
+    "ERR1864443",
+    "ERR1864453",
+    "ERR1864454",
+    "ERR1864455"
+   ]
+  },
+  "CL_8d5842c3ad_drought_or_osmotic": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864438",
+    "ERR1864439",
+    "ERR1864440"
+   ],
+   "treated": [
+    "ERR1864444",
+    "ERR1864445",
+    "ERR1864446",
+    "ERR1864456",
+    "ERR1864457",
+    "ERR1864458"
+   ]
+  },
+  "CL_8d5842c3ad_heat": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864438",
+    "ERR1864439",
+    "ERR1864440"
+   ],
+   "treated": [
+    "ERR1864447",
+    "ERR1864448",
+    "ERR1864449",
+    "ERR1864459",
+    "ERR1864460",
+    "ERR1864461"
+   ]
+  },
+  "CL_8d5842c3ad_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "ERR1864438",
+    "ERR1864439",
+    "ERR1864440"
+   ],
+   "treated": [
+    "ERR1864450",
+    "ERR1864451",
+    "ERR1864452",
+    "ERR1864462",
+    "ERR1864463",
+    "ERR1864464"
+   ]
+  },
+  "CL_98ab65947d_cold": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "SRR39073928",
+    "SRR39073927",
+    "SRR39073926"
+   ],
+   "treated": [
+    "SRR39073925",
+    "SRR39073924",
+    "SRR39073923"
+   ]
+  },
+  "CL_cea0e35d5a_salt": {
+   "status": "ok",
+   "stratum": "pooled",
+   "control": [
+    "DRR1191497",
+    "DRR1191498",
+    "DRR1191499"
+   ],
+   "treated": [
+    "DRR1191500",
+    "DRR1191501",
+    "DRR1191502",
+    "DRR1191503",
+    "DRR1191504",
+    "DRR1191505",
+    "DRR1191506",
+    "DRR1191507",
+    "DRR1191508",
+    "DRR1191509",
+    "DRR1191510",
+    "DRR1191511",
+    "DRR1191512",
+    "DRR1191513",
+    "DRR1191514"
+   ]
+  }
+ }
+}

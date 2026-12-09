@@ -1,0 +1,105 @@
+{
+  "name" : "CS_peel_Ca1",
+  "accession" : "SAMN60723893",
+  "sraAccession" : "SRS29486192",
+  "webinSubmissionAccountId" : "Webin-40894",
+  "taxId" : 3750,
+  "status" : "PUBLIC",
+  "release" : "2026-11-26T00:00:00Z",
+  "update" : "2026-12-08T08:32:35.320Z",
+  "submitted" : "2026-06-09T11:41:59.920Z",
+  "characteristics" : {
+    "External Id" : [ {
+      "text" : "SAMN60723893",
+      "tag" : "Namespace:BioSample"
+    } ],
+    "INSDC center name" : [ {
+      "text" : "ELGO-DIMITRA"
+    } ],
+    "INSDC first public" : [ {
+      "text" : "2026-11-26T00:00:00Z"
+    } ],
+    "INSDC last update" : [ {
+      "text" : "2026-11-26T10:13:02.123Z"
+    } ],
+    "INSDC secondary accession" : [ {
+      "text" : "SRS29486192"
+    } ],
+    "INSDC status" : [ {
+      "text" : "live"
+    } ],
+    "NCBI submission model" : [ {
+      "text" : "Plant"
+    } ],
+    "NCBI submission package" : [ {
+      "text" : "Plant.1.0"
+    } ],
+    "SRA accession" : [ {
+      "text" : "SRS29486192"
+    } ],
+    "age" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "collection_date" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "cultivar" : [ {
+      "text" : "King Roat",
+      "tag" : "attribute"
+    } ],
+    "dev_stage" : [ {
+      "text" : "3 months cold storage",
+      "tag" : "attribute"
+    } ],
+    "geo_loc_name" : [ {
+      "text" : "Greece: Arnissa Edessa",
+      "tag" : "attribute"
+    } ],
+    "organism" : [ {
+      "text" : "Malus domestica",
+      "ontologyTerms" : [ "http://purl.obolibrary.org/obo/NCBITaxon_3750" ]
+    } ],
+    "replicate" : [ {
+      "text" : "biological replicate 1",
+      "tag" : "attribute"
+    } ],
+    "tissue" : [ {
+      "text" : "peel",
+      "tag" : "attribute"
+    } ],
+    "title" : [ {
+      "text" : "M16"
+    } ],
+    "treatment" : [ {
+      "text" : "Ca",
+      "tag" : "attribute"
+    } ]
+  },
+  "externalReferences" : [ {
+    "url" : "https://www.ebi.ac.uk/ena/browser/view/SAMN60723893",
+    "duo" : [ ]
+  } ],
+  "submittedVia" : "PIPELINE_IMPORT",
+  "create" : "2026-06-09T11:41:59.920Z",
+  "_links" : {
+    "self" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN60723893"
+    },
+    "applyCurations" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN60723893{?applyCurations}",
+      "templated" : true
+    },
+    "curationLinks" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN60723893/curationlinks"
+    },
+    "curationLink" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN60723893/curationlinks/{hash}",
+      "templated" : true
+    },
+    "structuredData" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/structureddata/SAMN60723893"
+    }
+  }
+}

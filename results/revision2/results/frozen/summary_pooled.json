@@ -1,0 +1,383 @@
+{
+ "all_young": {
+  "label": "pooled:all_young",
+  "k": 9,
+  "n_contrasts": 22,
+  "rd": {
+   "estimate": -0.02257945773951341,
+   "ci_low": -0.04950504850348861,
+   "ci_high": 0.004346133024461785,
+   "p": 0.08919796941646034
+  },
+  "oe": {
+   "ratio": 0.5822227364493926,
+   "ci_low": 0.36534106858816157,
+   "ci_high": 0.9278543913735164,
+   "p": 0.02807645144805311
+  },
+  "rd_unmatched": {
+   "estimate": 0.029573490832050846,
+   "ci_low": -0.02078804091313087,
+   "ci_high": 0.07993502257723256,
+   "p": 0.21269830277775909
+  },
+  "paired_shift": {
+   "estimate": -0.05215294857156425,
+   "ci_low": -0.08544729346493335,
+   "ci_high": -0.01885860367819516,
+   "p": 0.006860020737549688,
+   "families_negative": 9
+  },
+  "rd_random_effects": {
+   "estimate": -0.027436290745247952,
+   "ci_low": -0.05282967535426429,
+   "ci_high": -0.002042906136231617,
+   "I2": 0.9226916723325952
+  },
+  "leave_one_out": [
+   {
+    "drop": "Amaranthaceae",
+    "estimate": -0.030691572579451258,
+    "ci_low": -0.05320905540519481,
+    "ci_high": -0.008174089753707706,
+    "inside_margin": false
+   },
+   {
+    "drop": "Asteraceae",
+    "estimate": -0.015696028010180663,
+    "ci_low": -0.040984227185219865,
+    "ci_high": 0.009592171164858544,
+    "inside_margin": true
+   },
+   {
+    "drop": "Brassicaceae",
+    "estimate": -0.02115749734730795,
+    "ci_low": -0.052231338778609956,
+    "ci_high": 0.009916344083994052,
+    "inside_margin": false
+   },
+   {
+    "drop": "Fabaceae",
+    "estimate": -0.024814516533435742,
+    "ci_low": -0.05554246795353876,
+    "ci_high": 0.00591343488666728,
+    "inside_margin": false
+   },
+   {
+    "drop": "Musaceae",
+    "estimate": -0.021552787653066414,
+    "ci_low": -0.05273839333310446,
+    "ci_high": 0.009632818026971635,
+    "inside_margin": false
+   },
+   {
+    "drop": "Poaceae",
+    "estimate": -0.02028983122685176,
+    "ci_low": -0.050988886923675064,
+    "ci_high": 0.010409224469971546,
+    "inside_margin": false
+   },
+   {
+    "drop": "Rutaceae",
+    "estimate": -0.023947209533510923,
+    "ci_low": -0.05503853932907232,
+    "ci_high": 0.007144120262050475,
+    "inside_margin": false
+   },
+   {
+    "drop": "Salicaceae",
+    "estimate": -0.026068436982790766,
+    "ci_low": -0.05594498302322129,
+    "ci_high": 0.003808109057639758,
+    "inside_margin": false
+   },
+   {
+    "drop": "Vitaceae",
+    "estimate": -0.018997239789025226,
+    "ci_low": -0.048794357535039135,
+    "ci_high": 0.010799877956988682,
+    "inside_margin": true
+   }
+  ],
+  "contrasts_failing_gates": [
+   "CL_6ea5343c8e_cold",
+   "CL_98ab65947d_cold"
+  ],
+  "families": {
+   "Amaranthaceae": {
+    "rd": 0.04231746097998936,
+    "rd_unmatched": 0.11706467965553044,
+    "oe": 1.2537421961309114
+   },
+   "Asteraceae": {
+    "rd": -0.0776468955741754,
+    "rd_unmatched": -0.04040089227475751,
+    "oe": 0.1813547489151082
+   },
+   "Brassicaceae": {
+    "rd": -0.0339551408771571,
+    "rd_unmatched": -0.015890793503215817,
+    "oe": 0.6092022550056053
+   },
+   "Fabaceae": {
+    "rd": -0.00469898738813476,
+    "rd_unmatched": 0.12975775474813714,
+    "oe": 0.9863395454353951
+   },
+   "Musaceae": {
+    "rd": -0.0307928184310894,
+    "rd_unmatched": -0.026371383490301367,
+    "oe": 0.7043767879294442
+   },
+   "Poaceae": {
+    "rd": -0.04089646984080664,
+    "rd_unmatched": -0.013038773805707927,
+    "oe": 0.5528973758486466
+   },
+   "Rutaceae": {
+    "rd": -0.01163744338753332,
+    "rd_unmatched": -0.0013323340827712548,
+    "oe": 0.3551841221916525
+   },
+   "Salicaceae": {
+    "rd": 0.005332376206705423,
+    "rd_unmatched": 0.09095509363005931,
+    "oe": 1.0041215101798997
+   },
+   "Vitaceae": {
+    "rd": -0.05123720134341888,
+    "rd_unmatched": 0.02541806661148458,
+    "oe": 0.40512397816766943
+   }
+  }
+ },
+ "synteny_young": {
+  "label": "pooled:synteny_young",
+  "k": 5,
+  "n_contrasts": 6,
+  "rd": {
+   "estimate": -0.004197059334825078,
+   "ci_low": -0.10326139088696046,
+   "ci_high": 0.09486727221731031,
+   "p": 0.9120311398053176
+  },
+  "oe": {
+   "ratio": 0.6143940780021357,
+   "ci_low": 0.23175135947432388,
+   "ci_high": 1.6288149676460306,
+   "p": 0.23767616438848738
+  },
+  "rd_unmatched": {
+   "estimate": 0.059185873863499314,
+   "ci_low": -0.09489066922481539,
+   "ci_high": 0.21326241695181403,
+   "p": 0.3462815366502107
+  },
+  "paired_shift": {
+   "estimate": -0.0633829331983244,
+   "ci_low": -0.1315475962211467,
+   "ci_high": 0.004781729824497899,
+   "p": 0.06121888059731077,
+   "families_negative": 5
+  },
+  "rd_random_effects": {
+   "estimate": -0.043351040050965704,
+   "ci_low": -0.10418722738935457,
+   "ci_high": 0.017485147287423154,
+   "I2": 0.7819837443957837
+  },
+  "leave_one_out": [
+   {
+    "drop": "Amaranthaceae",
+    "estimate": -0.03506299335352229,
+    "ci_low": -0.10860164439768077,
+    "ci_high": 0.03847565769063619,
+    "inside_margin": false
+   },
+   {
+    "drop": "Asteraceae",
+    "estimate": 0.013063070260295425,
+    "ci_low": -0.11523663332301394,
+    "ci_high": 0.1413627738436048,
+    "inside_margin": false
+   },
+   {
+    "drop": "Brassicaceae",
+    "estimate": 0.00829968141787337,
+    "ci_low": -0.12900813546036316,
+    "ci_high": 0.14560749829610992,
+    "inside_margin": false
+   },
+   {
+    "drop": "Fabaceae",
+    "estimate": -0.013232919763196219,
+    "ci_low": -0.15504744441473114,
+    "ci_high": 0.12858160488833872,
+    "inside_margin": false
+   },
+   {
+    "drop": "Poaceae",
+    "estimate": 0.005947864764424323,
+    "ci_low": -0.1345949304779962,
+    "ci_high": 0.14649066000684485,
+    "inside_margin": false
+   }
+  ],
+  "contrasts_failing_gates": [
+   "CL_2b042c13b4_cold",
+   "CL_2b042c13b4_drought_or_osmotic",
+   "CL_2b042c13b4_heat",
+   "CL_2b042c13b4_salt",
+   "CL_2c4aa9aebe_cold",
+   "CL_2c4aa9aebe_drought_or_osmotic",
+   "CL_2c4aa9aebe_heat",
+   "CL_2c4aa9aebe_salt",
+   "CL_383be3cb5c_salt",
+   "CL_40e47389ea_salt",
+   "CL_439dd21035_drought_or_osmotic",
+   "CL_5047c8d0db_salt",
+   "CL_6ea5343c8e_cold",
+   "CL_8d5842c3ad_cold",
+   "CL_8d5842c3ad_drought_or_osmotic",
+   "CL_8d5842c3ad_heat",
+   "CL_8d5842c3ad_salt",
+   "CL_98ab65947d_cold"
+  ],
+  "families": {
+   "Amaranthaceae": {
+    "rd": 0.11926667673996376,
+    "rd_unmatched": 0.2094456320364828,
+    "oe": 1.6725179192621575
+   },
+   "Asteraceae": {
+    "rd": -0.07323757771530709,
+    "rd_unmatched": -0.03655426907377533,
+    "oe": 0.23884294644501758
+   },
+   "Brassicaceae": {
+    "rd": -0.054184022345618865,
+    "rd_unmatched": -0.04188988990112932,
+    "oe": 0.38601644070018426
+   },
+   "Fabaceae": {
+    "rd": 0.03194638237865949,
+    "rd_unmatched": 0.17876519891687162,
+    "oe": 1.089034278556138
+   },
+   "Poaceae": {
+    "rd": -0.04477675573182268,
+    "rd_unmatched": -0.013837302660953163,
+    "oe": 0.5213202003259029
+   }
+  }
+ },
+ "strict_young": {
+  "label": "pooled:strict_young",
+  "k": 4,
+  "n_contrasts": 5,
+  "rd": {
+   "estimate": -0.018535489682725996,
+   "ci_low": -0.16506355387050767,
+   "ci_high": 0.12799257450505566,
+   "p": 0.7142317165901503
+  },
+  "oe": {
+   "ratio": 0.49458925538136816,
+   "ci_low": 0.12899225127494632,
+   "ci_high": 1.89638159750614,
+   "p": 0.19408711254044064
+  },
+  "rd_unmatched": {
+   "estimate": 0.026848034159963327,
+   "ci_low": -0.16697431541944452,
+   "ci_high": 0.2206703837393712,
+   "p": 0.6891702815679409
+  },
+  "paired_shift": {
+   "estimate": -0.04538352384268932,
+   "ci_low": -0.09360541063960379,
+   "ci_high": 0.0028383629542251473,
+   "p": 0.0578933629761709,
+   "families_negative": 4
+  },
+  "rd_random_effects": {
+   "estimate": -0.05652474537933628,
+   "ci_low": -0.12881065495632366,
+   "ci_high": 0.01576116419765109,
+   "I2": 0.7185945016000659
+  },
+  "leave_one_out": [
+   {
+    "drop": "Amaranthaceae",
+    "estimate": -0.06446954515695591,
+    "ci_low": -0.08369471135744377,
+    "ci_high": -0.04524437895646804,
+    "inside_margin": false
+   },
+   {
+    "drop": "Asteraceae",
+    "estimate": -0.0003014603385322982,
+    "ci_low": -0.25755836504827884,
+    "ci_high": 0.25695544437121426,
+    "inside_margin": false
+   },
+   {
+    "drop": "Brassicaceae",
+    "estimate": -0.004187038005514378,
+    "ci_low": -0.27039865751473086,
+    "ci_high": 0.26202458150370206,
+    "inside_margin": false
+   },
+   {
+    "drop": "Poaceae",
+    "estimate": -0.005183915229901394,
+    "ci_low": -0.27330895104694897,
+    "ci_high": 0.26294112058714614,
+    "inside_margin": false
+   }
+  ],
+  "contrasts_failing_gates": [
+   "CL_2b042c13b4_cold",
+   "CL_2b042c13b4_drought_or_osmotic",
+   "CL_2b042c13b4_heat",
+   "CL_2b042c13b4_salt",
+   "CL_2c4aa9aebe_cold",
+   "CL_2c4aa9aebe_drought_or_osmotic",
+   "CL_2c4aa9aebe_heat",
+   "CL_2c4aa9aebe_salt",
+   "CL_383be3cb5c_salt",
+   "CL_3aa061eb42_drought_or_osmotic",
+   "CL_40e47389ea_salt",
+   "CL_439dd21035_drought_or_osmotic",
+   "CL_5047c8d0db_salt",
+   "CL_6ea5343c8e_cold",
+   "CL_8d5842c3ad_cold",
+   "CL_8d5842c3ad_drought_or_osmotic",
+   "CL_8d5842c3ad_heat",
+   "CL_8d5842c3ad_salt",
+   "CL_98ab65947d_cold"
+  ],
+  "families": {
+   "Amaranthaceae": {
+    "rd": 0.11926667673996376,
+    "rd_unmatched": 0.2094456320364828,
+    "oe": 1.6725179192621575
+   },
+   "Asteraceae": {
+    "rd": -0.07323757771530709,
+    "rd_unmatched": -0.03655426907377533,
+    "oe": 0.23884294644501758
+   },
+   "Brassicaceae": {
+    "rd": -0.06158084471436085,
+    "rd_unmatched": -0.03751657854883734,
+    "oe": 0.367071666967727
+   },
+   "Poaceae": {
+    "rd": -0.0585902130411998,
+    "rd_unmatched": -0.027982647774016822,
+    "oe": 0.40807937541495926
+   }
+  }
+ }
+}

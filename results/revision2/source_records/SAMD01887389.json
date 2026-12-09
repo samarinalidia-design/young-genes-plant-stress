@@ -1,0 +1,129 @@
+{
+  "name" : "SAMD01887389",
+  "accession" : "SAMD01887389",
+  "sraAccession" : "DRS678960",
+  "webinSubmissionAccountId" : "Webin-40894",
+  "taxId" : 3847,
+  "status" : "PUBLIC",
+  "release" : "2026-04-28T00:00:00Z",
+  "update" : "2026-05-04T08:11:56.242Z",
+  "submitted" : "2026-04-29T01:09:38.183Z",
+  "characteristics" : {
+    "External Id" : [ {
+      "text" : "SAMD01887389",
+      "tag" : "Namespace:BioSample"
+    } ],
+    "INSDC center name" : [ {
+      "text" : "InInstitute of Genetics and Developmental Biology, Chinese Academy of Sciences"
+    } ],
+    "INSDC first public" : [ {
+      "text" : "2026-04-28T00:00:00Z"
+    } ],
+    "INSDC last update" : [ {
+      "text" : "2026-05-01T03:28:29.553Z"
+    } ],
+    "INSDC secondary accession" : [ {
+      "text" : "DRS678960"
+    } ],
+    "INSDC status" : [ {
+      "text" : "live"
+    } ],
+    "NCBI submission model" : [ {
+      "text" : "Plant"
+    } ],
+    "NCBI submission package" : [ {
+      "text" : "Plant.1.0"
+    } ],
+    "SRA accession" : [ {
+      "text" : "DRS678960"
+    } ],
+    "age" : [ {
+      "text" : "4 week",
+      "tag" : "attribute"
+    } ],
+    "biomaterial_provider" : [ {
+      "text" : "IGDB ZhixiTian",
+      "tag" : "attribute"
+    } ],
+    "collection_date" : [ {
+      "text" : "missing: data agreement established pre-2023",
+      "tag" : "attribute"
+    } ],
+    "cultivar" : [ {
+      "text" : "Dongnong No.50",
+      "tag" : "attribute"
+    } ],
+    "dev_stage" : [ {
+      "text" : "V4",
+      "tag" : "attribute"
+    } ],
+    "ecotype" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "geo_loc_name" : [ {
+      "text" : "missing: data agreement established pre-2023",
+      "tag" : "attribute"
+    } ],
+    "isolate" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "ngdc_project_id" : [ {
+      "text" : "PRJCA021500",
+      "tag" : "attribute"
+    } ],
+    "ngdc_release_date" : [ {
+      "text" : "2025-11-24",
+      "tag" : "attribute"
+    } ],
+    "ngdc_sample_id" : [ {
+      "text" : "SAMC3194123",
+      "tag" : "attribute"
+    } ],
+    "organism" : [ {
+      "text" : "Glycine max",
+      "ontologyTerms" : [ "http://purl.obolibrary.org/obo/NCBITaxon_3847" ]
+    } ],
+    "sample_name" : [ {
+      "text" : "SAMC3194123_1-GmACO9 OE-1 under drought condition",
+      "tag" : "attribute"
+    } ],
+    "strain" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "tissue" : [ {
+      "text" : "leaf",
+      "tag" : "attribute"
+    } ],
+    "title" : [ {
+      "text" : "1-GmACO9 OE-1 under drought condition (SAMC3194123)"
+    } ]
+  },
+  "externalReferences" : [ {
+    "url" : "https://www.ebi.ac.uk/ena/browser/view/SAMD01887389",
+    "duo" : [ ]
+  } ],
+  "submittedVia" : "PIPELINE_IMPORT",
+  "create" : "2026-04-29T01:09:38.183Z",
+  "_links" : {
+    "self" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMD01887389"
+    },
+    "applyCurations" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMD01887389{?applyCurations}",
+      "templated" : true
+    },
+    "curationLinks" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMD01887389/curationlinks"
+    },
+    "curationLink" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMD01887389/curationlinks/{hash}",
+      "templated" : true
+    },
+    "structuredData" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/structureddata/SAMD01887389"
+    }
+  }
+}

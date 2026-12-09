@@ -1,0 +1,207 @@
+run_accession	biological_unit	species	study_id	experiment_cluster	taxonomic_family	condition	arm	stratum	tissue	genotype	control_stratum
+DRR989938	SAMD01887386	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	drought_or_osmotic	treated	DN50_WT	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	DN50_WT
+DRR989939	SAMD01887387	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	drought_or_osmotic	treated	DN50_WT	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	DN50_WT
+DRR989940	SAMD01887388	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	drought_or_osmotic	treated	DN50_WT	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	DN50_WT
+DRR989941	SAMD01887389	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	drought_or_osmotic	treated	GmACO9_OE	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	GmACO9_OE
+DRR989942	SAMD01887390	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	drought_or_osmotic	treated	GmACO9_OE	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	GmACO9_OE
+DRR989943	SAMD01887391	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	drought_or_osmotic	treated	GmACO9_OE	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	GmACO9_OE
+DRR989929	SAMD01887377	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	control	control	DN50_WT	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	DN50_WT
+DRR989930	SAMD01887378	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	control	control	DN50_WT	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	DN50_WT
+DRR989931	SAMD01887379	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	control	control	DN50_WT	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	DN50_WT
+DRR989932	SAMD01887380	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	control	control	GmACO9_OE	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	GmACO9_OE
+DRR989933	SAMD01887381	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	control	control	GmACO9_OE	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	GmACO9_OE
+DRR989934	SAMD01887382	Glycine max	DRP017538	CL_3aa061eb42	Fabaceae	control	control	GmACO9_OE	tissue=leaf	cultivar=dongnong no.50 | ecotype=missing | strain=missing	GmACO9_OE
+DRR1191482	SAMD02099740	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	3h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191483	SAMD02099741	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	3h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191484	SAMD02099742	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	3h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191485	SAMD02099743	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	12h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191486	SAMD02099744	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	12h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191487	SAMD02099745	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	12h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191488	SAMD02099746	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	24h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191489	SAMD02099747	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	24h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191490	SAMD02099748	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	24h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191491	SAMD02099749	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	48h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191492	SAMD02099750	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	48h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191493	SAMD02099751	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	48h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191494	SAMD02099752	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	96h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191495	SAMD02099753	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	96h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191496	SAMD02099754	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	salt	treated	96h	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191479	SAMD02099737	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	control	control	untreated	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191480	SAMD02099738	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	control	control	untreated	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191481	SAMD02099739	Helianthus annuus	DRP020848	CL_33e491b863	Asteraceae	control	control	untreated	tissue=root	cultivar=k-27 | ecotype=missing | genotype=salt alkali tolerant hybrid k-27 | strain=missing	untreated
+DRR1191500	SAMD02099758	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	3h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191501	SAMD02099759	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	3h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191502	SAMD02099760	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	3h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191503	SAMD02099761	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	12h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191504	SAMD02099762	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	12h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191505	SAMD02099763	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	12h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191506	SAMD02099764	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	24h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191507	SAMD02099765	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	24h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191508	SAMD02099766	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	24h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191509	SAMD02099767	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	48h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191510	SAMD02099768	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	48h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191511	SAMD02099769	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	48h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191512	SAMD02099770	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	96h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191513	SAMD02099771	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	96h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191514	SAMD02099772	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	salt	treated	96h	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191497	SAMD02099755	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	control	control	untreated	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191498	SAMD02099756	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	control	control	untreated	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+DRR1191499	SAMD02099757	Helianthus annuus	DRP020848	CL_cea0e35d5a	Asteraceae	control	control	untreated	tissue=root	cultivar=k-7 | ecotype=missing | genotype=salt alkali sensitive hybrid k-7 | strain=missing	untreated
+ERR1864441	SAMEA102893668	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	cold	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864442	SAMEA102894418	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	cold	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864443	SAMEA102895168	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	cold	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864453	SAMEA102902668	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	cold	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864454	SAMEA102903418	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	cold	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864455	SAMEA102904168	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	cold	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864438	SAMEA102891418	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	control	control	untreated	organism part=root	cultivar=nisqually-1	untreated
+ERR1864439	SAMEA102892168	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	control	control	untreated	organism part=root	cultivar=nisqually-1	untreated
+ERR1864440	SAMEA102892918	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	control	control	untreated	organism part=root	cultivar=nisqually-1	untreated
+ERR1864444	SAMEA102895918	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864445	SAMEA102896668	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864446	SAMEA102897418	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864456	SAMEA102904918	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	drought_or_osmotic	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864457	SAMEA102905668	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	drought_or_osmotic	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864458	SAMEA102906418	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	drought_or_osmotic	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864447	SAMEA102898168	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	heat	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864448	SAMEA102898918	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	heat	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864449	SAMEA102899668	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	heat	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864459	SAMEA102907168	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	heat	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864460	SAMEA102907918	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	heat	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864461	SAMEA102908668	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	heat	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864450	SAMEA102900418	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	salt	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864451	SAMEA102901168	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	salt	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864452	SAMEA102901918	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	salt	treated	prolonged	organism part=root	cultivar=nisqually-1	untreated
+ERR1864462	SAMEA102909418	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	salt	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864463	SAMEA102910168	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	salt	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864464	SAMEA102910918	Populus trichocarpa	ERP021848	CL_8d5842c3ad	Salicaceae	salt	treated	short_term	organism part=root	cultivar=nisqually-1	untreated
+ERR1864468	SAMEA102913918	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	cold	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864469	SAMEA102914668	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	cold	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864470	SAMEA102915418	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	cold	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864480	SAMEA102922918	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	cold	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864481	SAMEA102923668	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	cold	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864482	SAMEA102924418	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	cold	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864465	SAMEA102911668	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	control	control	untreated	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864466	SAMEA102912418	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	control	control	untreated	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864467	SAMEA102913168	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	control	control	untreated	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864471	SAMEA102916168	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864472	SAMEA102916918	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864473	SAMEA102917668	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864483	SAMEA102925168	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	drought_or_osmotic	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864484	SAMEA102925918	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	drought_or_osmotic	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864485	SAMEA102926668	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	drought_or_osmotic	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864474	SAMEA102918418	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	heat	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864475	SAMEA102919168	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	heat	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864476	SAMEA102919918	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	heat	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864486	SAMEA102927418	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	heat	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864487	SAMEA102928168	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	heat	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864488	SAMEA102928918	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	heat	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864477	SAMEA102920668	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	salt	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864478	SAMEA102921418	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	salt	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864479	SAMEA102922168	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	salt	treated	prolonged	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864489	SAMEA102929668	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	salt	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864490	SAMEA102930418	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	salt	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864491	SAMEA102931168	Populus trichocarpa	ERP021848	CL_2b042c13b4	Salicaceae	salt	treated	short_term	organism part=stem xylem	cultivar=nisqually-1	untreated
+ERR1864414	SAMEA102873418	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	cold	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864415	SAMEA102874168	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	cold	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864416	SAMEA102874918	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	cold	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864426	SAMEA102882418	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	cold	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864427	SAMEA102883168	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	cold	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864428	SAMEA102883918	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	cold	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864411	SAMEA102871168	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	control	control	untreated	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864412	SAMEA102871918	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	control	control	untreated	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864413	SAMEA102872668	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	control	control	untreated	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864417	SAMEA102875668	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864418	SAMEA102876418	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864419	SAMEA102877168	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	drought_or_osmotic	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864429	SAMEA102884668	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	drought_or_osmotic	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864430	SAMEA102885418	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	drought_or_osmotic	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864420	SAMEA102877918	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	heat	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864421	SAMEA102878668	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	heat	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864422	SAMEA102879418	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	heat	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864432	SAMEA102886918	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	heat	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864433	SAMEA102887668	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	heat	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864434	SAMEA102888418	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	heat	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864423	SAMEA102880168	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	salt	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864424	SAMEA102880918	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	salt	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864425	SAMEA102881668	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	salt	treated	prolonged	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864435	SAMEA102889168	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	salt	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864436	SAMEA102889918	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	salt	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+ERR1864437	SAMEA102890668	Populus trichocarpa	ERP021848	CL_2c4aa9aebe	Salicaceae	salt	treated	short_term	organism part=vascular leaf	cultivar=nisqually-1	untreated
+SRR23501950	SAMN33329856	Beta vulgaris	SRP423106	CL_4fc7121b4d	Amaranthaceae	salt	treated	single	tissue=leaves	cultivar=o68	single
+SRR23501944	SAMN33329852	Beta vulgaris	SRP423106	CL_4fc7121b4d	Amaranthaceae	salt	treated	single	tissue=leaves	cultivar=o68	single
+SRR23501942	SAMN33329854	Beta vulgaris	SRP423106	CL_4fc7121b4d	Amaranthaceae	salt	treated	single	tissue=leaves	cultivar=o68	single
+SRR23501952	SAMN33329846	Beta vulgaris	SRP423106	CL_4fc7121b4d	Amaranthaceae	control	control	single	tissue=leaves	cultivar=o68	single
+SRR23501948	SAMN33329848	Beta vulgaris	SRP423106	CL_4fc7121b4d	Amaranthaceae	control	control	single	tissue=leaves	cultivar=o68	single
+SRR23501946	SAMN33329850	Beta vulgaris	SRP423106	CL_4fc7121b4d	Amaranthaceae	control	control	single	tissue=leaves	cultivar=o68	single
+SRR27050451	SAMN38646016	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	salt	treated	high_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050450	SAMN38646017	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	salt	treated	high_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050449	SAMN38646018	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	salt	treated	high_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050441	SAMN38646010	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	salt	treated	low_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050440	SAMN38646011	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	salt	treated	low_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050439	SAMN38646012	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	salt	treated	low_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050455	SAMN38646004	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	control	control	untreated	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050454	SAMN38646005	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	control	control	untreated	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050445	SAMN38646006	Vitis vinifera	SRP475721	CL_5047c8d0db	Vitaceae	control	control	untreated	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050453	SAMN38646014	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	salt	treated	low_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050452	SAMN38646015	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	salt	treated	low_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050448	SAMN38646019	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	salt	treated	high_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050447	SAMN38646020	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	salt	treated	high_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050446	SAMN38646021	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	salt	treated	high_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050438	SAMN38646013	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	salt	treated	low_NaCl	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050444	SAMN38646007	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	control	control	untreated	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050443	SAMN38646008	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	control	control	untreated	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27050442	SAMN38646009	Vitis vinifera	SRP475721	CL_383be3cb5c	Vitaceae	control	control	untreated	tissue=suspension cells	cultivar=cabernet sauvignon	untreated
+SRR27554390	SAMN39447711	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_0d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_0d
+SRR27554389	SAMN39447710	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_0d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_0d
+SRR27554391	SAMN39447709	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_0d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_0d
+SRR27554388	SAMN39447708	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_30d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_30d
+SRR27554392	SAMN39447707	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_30d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_30d
+SRR27554387	SAMN39447706	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_30d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_30d
+SRR27554386	SAMN39447705	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_50d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_50d
+SRR27554385	SAMN39447704	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_50d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_50d
+SRR27554384	SAMN39447703	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	drought_or_osmotic	treated	storage_50d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_50d
+SRR27554401	SAMN39447720	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_0d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_0d
+SRR27554400	SAMN39447719	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_0d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_0d
+SRR27554397	SAMN39447718	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_0d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_0d
+SRR27554396	SAMN39447717	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_30d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_30d
+SRR27554398	SAMN39447716	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_30d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_30d
+SRR27554395	SAMN39447715	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_30d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_30d
+SRR27554399	SAMN39447714	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_50d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_50d
+SRR27554394	SAMN39447713	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_50d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_50d
+SRR27554393	SAMN39447712	Citrus sinensis	SRP483818	CL_439dd21035	Rutaceae	control	control	storage_50d	source_name=fruit juice sac | tissue=fruit juice sac | cell type=fruit juice sac	line='tarocco' blood orange	storage_50d
+SRR33824011	SAMN48890115	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	salt	treated	6h	tissue=leave	cultivar=darmor	untreated
+SRR33824010	SAMN48890116	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	salt	treated	6h	tissue=leave	cultivar=darmor	untreated
+SRR33824009	SAMN48890117	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	salt	treated	6h	tissue=leave	cultivar=darmor	untreated
+SRR33824008	SAMN48890118	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	salt	treated	12h	tissue=leave	cultivar=darmor	untreated
+SRR33824007	SAMN48890119	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	salt	treated	12h	tissue=leave	cultivar=darmor	untreated
+SRR33824006	SAMN48890120	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	salt	treated	12h	tissue=leave	cultivar=darmor	untreated
+SRR33824019	SAMN48890112	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	control	control	untreated	tissue=leave	cultivar=darmor	untreated
+SRR33824018	SAMN48890113	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	control	control	untreated	tissue=leave	cultivar=darmor	untreated
+SRR33824012	SAMN48890114	Brassica napus	SRP589820	CL_2da8c3186a	Brassicaceae	control	control	untreated	tissue=leave	cultivar=darmor	untreated
+SRR39073918	SAMN60723899	Malus domestica	SRP708137	CL_6ea5343c8e	Rosaceae	cold	treated	single	tissue=mesocarp	cultivar=king roat	single
+SRR39073917	SAMN60723900	Malus domestica	SRP708137	CL_6ea5343c8e	Rosaceae	cold	treated	single	tissue=mesocarp	cultivar=king roat	single
+SRR39073916	SAMN60723901	Malus domestica	SRP708137	CL_6ea5343c8e	Rosaceae	cold	treated	single	tissue=mesocarp	cultivar=king roat	single
+SRR39073922	SAMN60723896	Malus domestica	SRP708137	CL_6ea5343c8e	Rosaceae	control	control	single	tissue=mesocarp	cultivar=king roat	single
+SRR39073921	SAMN60723897	Malus domestica	SRP708137	CL_6ea5343c8e	Rosaceae	control	control	single	tissue=mesocarp	cultivar=king roat	single
+SRR39073919	SAMN60723898	Malus domestica	SRP708137	CL_6ea5343c8e	Rosaceae	control	control	single	tissue=mesocarp	cultivar=king roat	single
+SRR39073925	SAMN60723893	Malus domestica	SRP708137	CL_98ab65947d	Rosaceae	cold	treated	single	tissue=peel	cultivar=king roat	single
+SRR39073924	SAMN60723894	Malus domestica	SRP708137	CL_98ab65947d	Rosaceae	cold	treated	single	tissue=peel	cultivar=king roat	single
+SRR39073923	SAMN60723895	Malus domestica	SRP708137	CL_98ab65947d	Rosaceae	cold	treated	single	tissue=peel	cultivar=king roat	single
+SRR39073928	SAMN60723890	Malus domestica	SRP708137	CL_98ab65947d	Rosaceae	control	control	single	tissue=peel	cultivar=king roat	single
+SRR39073927	SAMN60723891	Malus domestica	SRP708137	CL_98ab65947d	Rosaceae	control	control	single	tissue=peel	cultivar=king roat	single
+SRR39073926	SAMN60723892	Malus domestica	SRP708137	CL_98ab65947d	Rosaceae	control	control	single	tissue=peel	cultivar=king roat	single
+SRR39575316	SAMN61554194	Zea mays	SRP717202	CL_2b20745e10	Poaceae	drought_or_osmotic	treated	moderate_10d	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575315	SAMN61554195	Zea mays	SRP717202	CL_2b20745e10	Poaceae	drought_or_osmotic	treated	moderate_10d	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575314	SAMN61554196	Zea mays	SRP717202	CL_2b20745e10	Poaceae	drought_or_osmotic	treated	moderate_10d	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575336	SAMN61554191	Zea mays	SRP717202	CL_2b20745e10	Poaceae	control	control	untreated	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575335	SAMN61554192	Zea mays	SRP717202	CL_2b20745e10	Poaceae	control	control	untreated	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575324	SAMN61554193	Zea mays	SRP717202	CL_2b20745e10	Poaceae	control	control	untreated	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575313	SAMN61554197	Zea mays	SRP717202	CL_2b20745e10	Poaceae	drought_or_osmotic	treated	severe_13d	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575312	SAMN61554198	Zea mays	SRP717202	CL_2b20745e10	Poaceae	drought_or_osmotic	treated	severe_13d	tissue=leaf	cultivar=b104(wild)	untreated
+SRR39575311	SAMN61554199	Zea mays	SRP717202	CL_2b20745e10	Poaceae	drought_or_osmotic	treated	severe_13d	tissue=leaf	cultivar=b104(wild)	untreated
+SRR40712657	SAMN63138747	Musa acuminata	SRP737369	CL_40e47389ea	Musaceae	salt	treated	single	tissue=leaf	cultivar=mas	single
+SRR40712799	SAMN63141965	Musa acuminata	SRP737369	CL_40e47389ea	Musaceae	salt	treated	single	tissue=leaf	cultivar=mas	single
+SRR40712882	SAMN63157986	Musa acuminata	SRP737369	CL_40e47389ea	Musaceae	salt	treated	single	tissue=leaf	cultivar=mas	single
+SRR40712289	SAMN63118735	Musa acuminata	SRP737369	CL_40e47389ea	Musaceae	control	control	single	tissue=leaf	cultivar=mas	single
+SRR40712290	SAMN63125342	Musa acuminata	SRP737369	CL_40e47389ea	Musaceae	control	control	single	tissue=leaf	cultivar=mas	single
+SRR40712816	SAMN63128457	Musa acuminata	SRP737369	CL_40e47389ea	Musaceae	control	control	single	tissue=leaf	cultivar=mas	single

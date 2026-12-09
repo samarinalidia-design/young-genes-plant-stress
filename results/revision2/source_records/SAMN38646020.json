@@ -1,0 +1,105 @@
+{
+  "name" : "H_7_2",
+  "accession" : "SAMN38646020",
+  "sraAccession" : "SRS19728461",
+  "domain" : "self.BiosampleImportNCBI",
+  "taxId" : 29760,
+  "status" : "PUBLIC",
+  "release" : "2023-12-08T00:00:00Z",
+  "update" : "2024-01-27T04:34:52.617Z",
+  "submitted" : "2023-12-04T18:36:04.023Z",
+  "characteristics" : {
+    "External Id" : [ {
+      "text" : "SAMN38646020",
+      "tag" : "Namespace:BioSample"
+    } ],
+    "INSDC center name" : [ {
+      "text" : "China Agricultural University"
+    } ],
+    "INSDC first public" : [ {
+      "text" : "2023-12-08T00:00:00Z"
+    } ],
+    "INSDC last update" : [ {
+      "text" : "2023-12-08T09:35:02.204Z"
+    } ],
+    "INSDC secondary accession" : [ {
+      "text" : "SRS19728461"
+    } ],
+    "INSDC status" : [ {
+      "text" : "live"
+    } ],
+    "NCBI submission model" : [ {
+      "text" : "Plant"
+    } ],
+    "NCBI submission package" : [ {
+      "text" : "Plant.1.0"
+    } ],
+    "SRA accession" : [ {
+      "text" : "SRS19728461"
+    } ],
+    "age" : [ {
+      "text" : "7 days",
+      "tag" : "attribute"
+    } ],
+    "collection_date" : [ {
+      "text" : "2021-12-15",
+      "tag" : "attribute"
+    } ],
+    "cultivar" : [ {
+      "text" : "Cabernet Sauvignon",
+      "tag" : "attribute"
+    } ],
+    "geo_loc_name" : [ {
+      "text" : "China",
+      "tag" : "attribute"
+    } ],
+    "organism" : [ {
+      "text" : "Vitis vinifera",
+      "ontologyTerms" : [ "http://purl.obolibrary.org/obo/NCBITaxon_29760" ]
+    } ],
+    "replicate" : [ {
+      "text" : "replicate = biological replicate 17",
+      "tag" : "attribute"
+    } ],
+    "sample_type" : [ {
+      "text" : "suspension cells",
+      "tag" : "attribute"
+    } ],
+    "tissue" : [ {
+      "text" : "suspension cells",
+      "tag" : "attribute"
+    } ],
+    "title" : [ {
+      "text" : "Plant sample from Vitis vinifera"
+    } ],
+    "treatment" : [ {
+      "text" : "High salinity",
+      "tag" : "attribute"
+    } ]
+  },
+  "externalReferences" : [ {
+    "url" : "https://www.ebi.ac.uk/ena/browser/view/SAMN38646020",
+    "duo" : [ ]
+  } ],
+  "submittedVia" : "PIPELINE_IMPORT",
+  "create" : "2023-12-04T18:36:04.023Z",
+  "_links" : {
+    "self" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN38646020"
+    },
+    "applyCurations" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN38646020{?applyCurations}",
+      "templated" : true
+    },
+    "curationLinks" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN38646020/curationlinks"
+    },
+    "curationLink" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN38646020/curationlinks/{hash}",
+      "templated" : true
+    },
+    "structuredData" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/structureddata/SAMN38646020"
+    }
+  }
+}

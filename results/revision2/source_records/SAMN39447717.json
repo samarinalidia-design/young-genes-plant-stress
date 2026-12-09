@@ -1,0 +1,105 @@
+{
+  "name" : "GSM8017714",
+  "accession" : "SAMN39447717",
+  "sraAccession" : "SRS20146928",
+  "webinSubmissionAccountId" : "Webin-40894",
+  "taxId" : 2711,
+  "status" : "PUBLIC",
+  "release" : "2024-03-06T00:00:00Z",
+  "update" : "2025-01-19T19:51:02.857Z",
+  "submitted" : "2024-01-15T17:30:07.390Z",
+  "characteristics" : {
+    "External Id" : [ {
+      "text" : "SAMN39447717",
+      "tag" : "Namespace:BioSample"
+    } ],
+    "INSDC center name" : [ {
+      "text" : "Hunan Agricultural University"
+    } ],
+    "INSDC first public" : [ {
+      "text" : "2024-03-06T00:00:00Z"
+    } ],
+    "INSDC last update" : [ {
+      "text" : "2024-03-06T11:05:28.524Z"
+    } ],
+    "INSDC secondary accession" : [ {
+      "text" : "SRS20146928"
+    } ],
+    "INSDC status" : [ {
+      "text" : "live"
+    } ],
+    "NCBI submission model" : [ {
+      "text" : "Generic"
+    } ],
+    "NCBI submission package" : [ {
+      "text" : "Generic.1.0"
+    } ],
+    "SRA accession" : [ {
+      "text" : "SRS20146928"
+    } ],
+    "cell type" : [ {
+      "text" : "fruit juice sac",
+      "tag" : "attribute"
+    } ],
+    "collection_date" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "developmental stage" : [ {
+      "text" : "postharvest stage",
+      "tag" : "attribute"
+    } ],
+    "geo_loc_name" : [ {
+      "text" : "missing",
+      "tag" : "attribute"
+    } ],
+    "line" : [ {
+      "text" : "‘Tarocco’ Blood orange",
+      "tag" : "attribute"
+    } ],
+    "organism" : [ {
+      "text" : "Citrus sinensis",
+      "ontologyTerms" : [ "http://purl.obolibrary.org/obo/NCBITaxon_2711" ]
+    } ],
+    "source_name" : [ {
+      "text" : "fruit juice sac",
+      "tag" : "attribute"
+    } ],
+    "tissue" : [ {
+      "text" : "fruit juice sac",
+      "tag" : "attribute"
+    } ],
+    "title" : [ {
+      "text" : "Control 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 1"
+    } ],
+    "treatment" : [ {
+      "text" : "Control",
+      "tag" : "attribute"
+    } ]
+  },
+  "externalReferences" : [ {
+    "url" : "https://www.ebi.ac.uk/ena/browser/view/SAMN39447717",
+    "duo" : [ ]
+  } ],
+  "submittedVia" : "PIPELINE_IMPORT",
+  "create" : "2024-01-15T17:30:07.390Z",
+  "_links" : {
+    "self" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447717"
+    },
+    "applyCurations" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447717{?applyCurations}",
+      "templated" : true
+    },
+    "curationLinks" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447717/curationlinks"
+    },
+    "curationLink" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/samples/SAMN39447717/curationlinks/{hash}",
+      "templated" : true
+    },
+    "structuredData" : {
+      "href" : "https://www.ebi.ac.uk/biosamples/structureddata/SAMN39447717"
+    }
+  }
+}
