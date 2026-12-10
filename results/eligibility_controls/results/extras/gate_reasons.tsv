@@ -1,0 +1,50 @@
+contrast	species	family	n_young_eligible	n_matched	coverage	max_smd_after	passes	reason	n_control	n_treated
+CL_2b042c13b4_cold__prolonged	Populus_trichocarpa	Salicaceae	53	50	0.9433962264150944	0.07713256920115692	True		3	3
+CL_2b042c13b4_cold__short_term	Populus_trichocarpa	Salicaceae	53	49	0.9245283018867925	0.054553559785001066	False	fewer than 50 matched young genes	3	3
+CL_2b042c13b4_drought_or_osmotic__prolonged	Populus_trichocarpa	Salicaceae	53	50	0.9433962264150944	0.08386367989750297	True		3	3
+CL_2b042c13b4_drought_or_osmotic__short_term	Populus_trichocarpa	Salicaceae	53	49	0.9245283018867925	0.0644483742708526	False	fewer than 50 matched young genes	3	3
+CL_2b042c13b4_heat__prolonged	Populus_trichocarpa	Salicaceae	53	50	0.9433962264150944	0.09450251611481174	True		3	3
+CL_2b042c13b4_heat__short_term	Populus_trichocarpa	Salicaceae	53	50	0.9433962264150944	0.07076206304331505	True		3	3
+CL_2b042c13b4_salt__prolonged	Populus_trichocarpa	Salicaceae	53	49	0.9245283018867925	0.04881620924691275	False	fewer than 50 matched young genes	3	3
+CL_2b042c13b4_salt__short_term	Populus_trichocarpa	Salicaceae	53	50	0.9433962264150944	0.09003257869926251	True		3	3
+CL_2b20745e10_drought_or_osmotic__moderate_10d	Zea_mays	Poaceae	836	790	0.9449760765550239	0.07611409217793165	True		3	3
+CL_2b20745e10_drought_or_osmotic__severe_13d	Zea_mays	Poaceae	835	784	0.9389221556886228	0.07678334870766267	True		3	3
+CL_2c4aa9aebe_cold__prolonged	Populus_trichocarpa	Salicaceae	57	52	0.9122807017543859	0.0582670803354064	True		3	3
+CL_2c4aa9aebe_cold__short_term	Populus_trichocarpa	Salicaceae	57	52	0.9122807017543859	0.06566159402566438	True		3	3
+CL_2c4aa9aebe_drought_or_osmotic__prolonged	Populus_trichocarpa	Salicaceae	57	52	0.9122807017543859	0.06810462996451153	True		3	3
+CL_2c4aa9aebe_heat__prolonged	Populus_trichocarpa	Salicaceae	57	52	0.9122807017543859	0.050615356703649535	True		3	3
+CL_2c4aa9aebe_heat__short_term	Populus_trichocarpa	Salicaceae	57	52	0.9122807017543859	0.058105096024144064	True		3	3
+CL_2c4aa9aebe_salt__prolonged	Populus_trichocarpa	Salicaceae	57	52	0.9122807017543859	0.06068162975404087	True		3	3
+CL_2c4aa9aebe_salt__short_term	Populus_trichocarpa	Salicaceae	57	52	0.9122807017543859	0.05935405045528106	True		3	3
+CL_2da8c3186a_salt__12h	Brassica_napus	Brassicaceae	457	416	0.9102844638949672	0.1619812357211886	False	SMD > 0.15	3	3
+CL_2da8c3186a_salt__6h	Brassica_napus	Brassicaceae	458	412	0.8995633187772926	0.14615439436914082	True		3	3
+CL_33e491b863_salt__12h	Helianthus_annuus	Asteraceae	637	585	0.9183673469387755	0.08173407881360761	True		3	3
+CL_33e491b863_salt__24h	Helianthus_annuus	Asteraceae	637	587	0.9215070643642073	0.08004032433628837	True		3	3
+CL_33e491b863_salt__3h	Helianthus_annuus	Asteraceae	637	586	0.9199372056514914	0.08044455859840176	True		3	3
+CL_33e491b863_salt__48h	Helianthus_annuus	Asteraceae	637	585	0.9183673469387755	0.08168927491809808	True		3	3
+CL_33e491b863_salt__96h	Helianthus_annuus	Asteraceae	637	587	0.9215070643642073	0.07969531508343808	True		3	3
+CL_383be3cb5c_salt__high_NaCl	Vitis_vinifera	Vitaceae	40	31	0.775	0.08672469666681017	False	fewer than 50 matched young genes	3	3
+CL_383be3cb5c_salt__low_NaCl	Vitis_vinifera	Vitaceae	40	34	0.85	0.11661593482280229	False	fewer than 50 matched young genes	3	3
+CL_3aa061eb42_drought_or_osmotic__DN50_WT	Glycine_max	Fabaceae	141	134	0.950354609929078	0.0637575713998137	True		3	3
+CL_40e47389ea_salt__single	Musa_acuminata	Musaceae	156	137	0.8782051282051282	0.08967215504533034	True		3	3
+CL_439dd21035_drought_or_osmotic__storage_0d	Citrus_sinensis	Rutaceae	53	47	0.8867924528301887	0.13735466294887777	False	fewer than 50 matched young genes	3	3
+CL_439dd21035_drought_or_osmotic__storage_30d	Citrus_sinensis	Rutaceae	65	52	0.8	0.10147935097007402	True		3	3
+CL_439dd21035_drought_or_osmotic__storage_50d	Citrus_sinensis	Rutaceae	70	59	0.8428571428571429	0.12541150879720644	True		3	3
+CL_4fc7121b4d_salt__single	Beta_vulgaris	Amaranthaceae	171	143	0.8362573099415205	0.06702678336980386	True		3	3
+CL_5047c8d0db_salt__high_NaCl	Vitis_vinifera	Vitaceae	50	42	0.84	0.1375379339002733	False	fewer than 50 matched young genes	3	3
+CL_5047c8d0db_salt__low_NaCl	Vitis_vinifera	Vitaceae	50	39	0.78	0.07967318151281427	False	fewer than 50 matched young genes	3	3
+CL_6ea5343c8e_cold__single	Malus_domestica	Rosaceae	152	139	0.9144736842105263	0.19010799554054789	False	SMD > 0.15	3	3
+CL_8d5842c3ad_cold__prolonged	Populus_trichocarpa	Salicaceae	65	63	0.9692307692307692	0.108286351606467	True		3	3
+CL_8d5842c3ad_cold__short_term	Populus_trichocarpa	Salicaceae	65	63	0.9692307692307692	0.029620163449894453	True		3	3
+CL_8d5842c3ad_drought_or_osmotic__prolonged	Populus_trichocarpa	Salicaceae	65	62	0.9538461538461539	0.09985002791209598	True		3	3
+CL_8d5842c3ad_drought_or_osmotic__short_term	Populus_trichocarpa	Salicaceae	65	62	0.9538461538461539	0.10665319632072567	True		3	3
+CL_8d5842c3ad_heat__prolonged	Populus_trichocarpa	Salicaceae	65	61	0.9384615384615385	0.11082072338161084	True		3	3
+CL_8d5842c3ad_heat__short_term	Populus_trichocarpa	Salicaceae	65	61	0.9384615384615385	0.10059709716408692	True		3	3
+CL_8d5842c3ad_salt__prolonged	Populus_trichocarpa	Salicaceae	65	62	0.9538461538461539	0.1017899049329637	True		3	3
+CL_8d5842c3ad_salt__short_term	Populus_trichocarpa	Salicaceae	65	62	0.9538461538461539	0.1059780853818804	True		3	3
+CL_98ab65947d_cold__single	Malus_domestica	Rosaceae	150	144	0.96	0.20038632831725114	False	SMD > 0.15	3	3
+CL_cea0e35d5a_salt__12h	Helianthus_annuus	Asteraceae	672	629	0.9360119047619048	0.06659472531977012	True		3	3
+CL_cea0e35d5a_salt__24h	Helianthus_annuus	Asteraceae	672	629	0.9360119047619048	0.06604592351711693	True		3	3
+CL_cea0e35d5a_salt__3h	Helianthus_annuus	Asteraceae	672	628	0.9345238095238095	0.06917229058182793	True		3	3
+CL_cea0e35d5a_salt__48h	Helianthus_annuus	Asteraceae	672	632	0.9404761904761905	0.07172950980692944	True		3	3
+CL_cea0e35d5a_salt__96h	Helianthus_annuus	Asteraceae	672	629	0.9360119047619048	0.07210821477155288	True		3	3

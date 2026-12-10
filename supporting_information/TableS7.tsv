@@ -1,0 +1,207 @@
+Run	Species	Cluster	Condition	Treatment level	Control level	Source record text
+SRR23501946	Beta vulgaris	CL_4fc7121b4d	control	single	single	blank control
+SRR23501948	Beta vulgaris	CL_4fc7121b4d	control	single	single	blank control
+SRR23501952	Beta vulgaris	CL_4fc7121b4d	control	single	single	blank control
+SRR23501942	Beta vulgaris	CL_4fc7121b4d	salt	single	single	300 mmol·L-1 NaCl
+SRR23501944	Beta vulgaris	CL_4fc7121b4d	salt	single	single	300 mmol·L-1 NaCl
+SRR23501950	Beta vulgaris	CL_4fc7121b4d	salt	single	single	300 mmol·L-1 NaCl
+SRR33824012	Brassica napus	CL_2da8c3186a	control	untreated	untreated	control
+SRR33824018	Brassica napus	CL_2da8c3186a	control	untreated	untreated	control
+SRR33824019	Brassica napus	CL_2da8c3186a	control	untreated	untreated	control
+SRR33824006	Brassica napus	CL_2da8c3186a	salt	12h	untreated	salt stress 12h
+SRR33824007	Brassica napus	CL_2da8c3186a	salt	12h	untreated	salt stress 12h
+SRR33824008	Brassica napus	CL_2da8c3186a	salt	12h	untreated	salt stress 12h
+SRR33824009	Brassica napus	CL_2da8c3186a	salt	6h	untreated	salt stress 6h
+SRR33824010	Brassica napus	CL_2da8c3186a	salt	6h	untreated	salt stress 6h
+SRR33824011	Brassica napus	CL_2da8c3186a	salt	6h	untreated	salt stress 6h
+SRR27554397	Citrus sinensis	CL_439dd21035	control	storage_0d	storage_0d	GSM8017713: Control 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 3
+SRR27554400	Citrus sinensis	CL_439dd21035	control	storage_0d	storage_0d	GSM8017712: Control 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 2
+SRR27554401	Citrus sinensis	CL_439dd21035	control	storage_0d	storage_0d	GSM8017711: Control 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 1
+SRR27554395	Citrus sinensis	CL_439dd21035	control	storage_30d	storage_30d	GSM8017716: Control 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 3
+SRR27554396	Citrus sinensis	CL_439dd21035	control	storage_30d	storage_30d	GSM8017714: Control 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 1
+SRR27554398	Citrus sinensis	CL_439dd21035	control	storage_30d	storage_30d	GSM8017715: Control 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 2
+SRR27554393	Citrus sinensis	CL_439dd21035	control	storage_50d	storage_50d	GSM8017719: Control 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 3
+SRR27554394	Citrus sinensis	CL_439dd21035	control	storage_50d	storage_50d	GSM8017718: Control 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 2
+SRR27554399	Citrus sinensis	CL_439dd21035	control	storage_50d	storage_50d	GSM8017717: Control 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 1
+SRR27554389	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_0d	storage_0d	GSM8017721: Drought treated 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 2
+SRR27554390	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_0d	storage_0d	GSM8017720: Drought treated 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 1
+SRR27554391	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_0d	storage_0d	GSM8017722: Drought treated 'Tarocco' Blood orange juice sac, 0 days after storage, Biol rep 3
+SRR27554387	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_30d	storage_30d	GSM8017725: Drought treated 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 3
+SRR27554388	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_30d	storage_30d	GSM8017723: Drought treated 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 1
+SRR27554392	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_30d	storage_30d	GSM8017724: Drought treated 'Tarocco' Blood orange juice sac, 30 days after storage, Biol rep 2
+SRR27554384	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_50d	storage_50d	GSM8017728: Drought treated 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 3
+SRR27554385	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_50d	storage_50d	GSM8017727: Drought treated 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 2
+SRR27554386	Citrus sinensis	CL_439dd21035	drought_or_osmotic	storage_50d	storage_50d	GSM8017726: Drought treated 'Tarocco' Blood orange juice sac, 50 days after storage, Biol rep 1
+DRR989929	Glycine max	CL_3aa061eb42	control	DN50_WT	DN50_WT	SAMC3194111_1-DN50-1 under well watered condition
+DRR989930	Glycine max	CL_3aa061eb42	control	DN50_WT	DN50_WT	SAMC3194112_1-DN50-2 under well watered condition
+DRR989931	Glycine max	CL_3aa061eb42	control	DN50_WT	DN50_WT	SAMC3194113_1-DN50-3 under well watered condition
+DRR989932	Glycine max	CL_3aa061eb42	control	GmACO9_OE	GmACO9_OE	SAMC3194114_1-GmACO9-OE1-1 under well watered condition
+DRR989933	Glycine max	CL_3aa061eb42	control	GmACO9_OE	GmACO9_OE	SAMC3194115_1-GmACO9-OE1-2 under well watered condition
+DRR989934	Glycine max	CL_3aa061eb42	control	GmACO9_OE	GmACO9_OE	SAMC3194116_1-GmACO9-OE1-3 under well watered condition
+DRR989938	Glycine max	CL_3aa061eb42	drought_or_osmotic	DN50_WT	DN50_WT	SAMC3194120_1-DN50_for_GmACO9-OE-1 under drought condition
+DRR989939	Glycine max	CL_3aa061eb42	drought_or_osmotic	DN50_WT	DN50_WT	SAMC3194121_1-DN50_for_GmACO9-OE-2 under drought condition
+DRR989940	Glycine max	CL_3aa061eb42	drought_or_osmotic	DN50_WT	DN50_WT	SAMC3194122_1-DN50_for_GmACO9-OE-3 under drought condition
+DRR989941	Glycine max	CL_3aa061eb42	drought_or_osmotic	GmACO9_OE	GmACO9_OE	SAMC3194123_1-GmACO9 OE-1 under drought condition
+DRR989942	Glycine max	CL_3aa061eb42	drought_or_osmotic	GmACO9_OE	GmACO9_OE	SAMC3194124_1-GmACO9 OE-2 under drought condition
+DRR989943	Glycine max	CL_3aa061eb42	drought_or_osmotic	GmACO9_OE	GmACO9_OE	SAMC3194125_1-GmACO9 OE-3 under drought condition
+DRR1191479	Helianthus annuus	CL_33e491b863	control	untreated	untreated	control
+DRR1191480	Helianthus annuus	CL_33e491b863	control	untreated	untreated	control
+DRR1191481	Helianthus annuus	CL_33e491b863	control	untreated	untreated	control
+DRR1191485	Helianthus annuus	CL_33e491b863	salt	12h	untreated	combined saline alkali stress for 12 hours
+DRR1191486	Helianthus annuus	CL_33e491b863	salt	12h	untreated	combined saline alkali stress for 12 hours
+DRR1191487	Helianthus annuus	CL_33e491b863	salt	12h	untreated	combined saline alkali stress for 12 hours
+DRR1191488	Helianthus annuus	CL_33e491b863	salt	24h	untreated	combined saline alkali stress for 24 hours
+DRR1191489	Helianthus annuus	CL_33e491b863	salt	24h	untreated	combined saline alkali stress for 24 hours
+DRR1191490	Helianthus annuus	CL_33e491b863	salt	24h	untreated	combined saline alkali stress for 24 hours
+DRR1191482	Helianthus annuus	CL_33e491b863	salt	3h	untreated	combined saline alkali stress for 3 hours
+DRR1191483	Helianthus annuus	CL_33e491b863	salt	3h	untreated	combined saline alkali stress for 3 hours
+DRR1191484	Helianthus annuus	CL_33e491b863	salt	3h	untreated	combined saline alkali stress for 3 hours
+DRR1191491	Helianthus annuus	CL_33e491b863	salt	48h	untreated	combined saline alkali stress for 48 hours
+DRR1191492	Helianthus annuus	CL_33e491b863	salt	48h	untreated	combined saline alkali stress for 48 hours
+DRR1191493	Helianthus annuus	CL_33e491b863	salt	48h	untreated	combined saline alkali stress for 48 hours
+DRR1191494	Helianthus annuus	CL_33e491b863	salt	96h	untreated	combined saline alkali stress for 96 hours
+DRR1191495	Helianthus annuus	CL_33e491b863	salt	96h	untreated	combined saline alkali stress for 96 hours
+DRR1191496	Helianthus annuus	CL_33e491b863	salt	96h	untreated	combined saline alkali stress for 96 hours
+DRR1191497	Helianthus annuus	CL_cea0e35d5a	control	untreated	untreated	control
+DRR1191498	Helianthus annuus	CL_cea0e35d5a	control	untreated	untreated	control
+DRR1191499	Helianthus annuus	CL_cea0e35d5a	control	untreated	untreated	control
+DRR1191503	Helianthus annuus	CL_cea0e35d5a	salt	12h	untreated	combined saline alkali stress for 12 hours
+DRR1191504	Helianthus annuus	CL_cea0e35d5a	salt	12h	untreated	combined saline alkali stress for 12 hours
+DRR1191505	Helianthus annuus	CL_cea0e35d5a	salt	12h	untreated	combined saline alkali stress for 12 hours
+DRR1191506	Helianthus annuus	CL_cea0e35d5a	salt	24h	untreated	combined saline alkali stress for 24 hours
+DRR1191507	Helianthus annuus	CL_cea0e35d5a	salt	24h	untreated	combined saline alkali stress for 24 hours
+DRR1191508	Helianthus annuus	CL_cea0e35d5a	salt	24h	untreated	combined saline alkali stress for 24 hours
+DRR1191500	Helianthus annuus	CL_cea0e35d5a	salt	3h	untreated	combined saline alkali stress for 3 hours
+DRR1191501	Helianthus annuus	CL_cea0e35d5a	salt	3h	untreated	combined saline alkali stress for 3 hours
+DRR1191502	Helianthus annuus	CL_cea0e35d5a	salt	3h	untreated	combined saline alkali stress for 3 hours
+DRR1191509	Helianthus annuus	CL_cea0e35d5a	salt	48h	untreated	combined saline alkali stress for 48 hours
+DRR1191510	Helianthus annuus	CL_cea0e35d5a	salt	48h	untreated	combined saline alkali stress for 48 hours
+DRR1191511	Helianthus annuus	CL_cea0e35d5a	salt	48h	untreated	combined saline alkali stress for 48 hours
+DRR1191512	Helianthus annuus	CL_cea0e35d5a	salt	96h	untreated	combined saline alkali stress for 96 hours
+DRR1191513	Helianthus annuus	CL_cea0e35d5a	salt	96h	untreated	combined saline alkali stress for 96 hours
+DRR1191514	Helianthus annuus	CL_cea0e35d5a	salt	96h	untreated	combined saline alkali stress for 96 hours
+SRR39073919	Malus domestica	CL_6ea5343c8e	control	single	single	Control
+SRR39073921	Malus domestica	CL_6ea5343c8e	control	single	single	Control
+SRR39073922	Malus domestica	CL_6ea5343c8e	control	single	single	Control
+SRR39073916	Malus domestica	CL_6ea5343c8e	cold	single	single	Ca
+SRR39073917	Malus domestica	CL_6ea5343c8e	cold	single	single	Ca
+SRR39073918	Malus domestica	CL_6ea5343c8e	cold	single	single	Ca
+SRR39073926	Malus domestica	CL_98ab65947d	control	single	single	Control
+SRR39073927	Malus domestica	CL_98ab65947d	control	single	single	Control
+SRR39073928	Malus domestica	CL_98ab65947d	control	single	single	Control
+SRR39073923	Malus domestica	CL_98ab65947d	cold	single	single	Ca
+SRR39073924	Malus domestica	CL_98ab65947d	cold	single	single	Ca
+SRR39073925	Malus domestica	CL_98ab65947d	cold	single	single	Ca
+SRR40712289	Musa acuminata	CL_40e47389ea	control	single	single	control
+SRR40712290	Musa acuminata	CL_40e47389ea	control	single	single	control
+SRR40712816	Musa acuminata	CL_40e47389ea	control	single	single	control
+SRR40712657	Musa acuminata	CL_40e47389ea	salt	single	single	salinity
+SRR40712799	Musa acuminata	CL_40e47389ea	salt	single	single	salinity
+SRR40712882	Musa acuminata	CL_40e47389ea	salt	single	single	salinity
+ERR1864465	Populus trichocarpa	CL_2b042c13b4	control	untreated	untreated	E-MTAB-5540:Stem-xylem-control-untreated-replicate-1
+ERR1864466	Populus trichocarpa	CL_2b042c13b4	control	untreated	untreated	E-MTAB-5540:Stem-xylem-control-untreated-replicate-2
+ERR1864467	Populus trichocarpa	CL_2b042c13b4	control	untreated	untreated	E-MTAB-5540:Stem-xylem-control-untreated-replicate-3
+ERR1864468	Populus trichocarpa	CL_2b042c13b4	cold	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-cold-replicate-1
+ERR1864469	Populus trichocarpa	CL_2b042c13b4	cold	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-cold-replicate-2
+ERR1864470	Populus trichocarpa	CL_2b042c13b4	cold	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-cold-replicate-3
+ERR1864471	Populus trichocarpa	CL_2b042c13b4	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-drought-replicate-1
+ERR1864472	Populus trichocarpa	CL_2b042c13b4	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-drought-replicate-2
+ERR1864473	Populus trichocarpa	CL_2b042c13b4	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-drought-replicate-3
+ERR1864474	Populus trichocarpa	CL_2b042c13b4	heat	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-heat-replicate-1
+ERR1864475	Populus trichocarpa	CL_2b042c13b4	heat	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-heat-replicate-2
+ERR1864476	Populus trichocarpa	CL_2b042c13b4	heat	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-heat-replicate-3
+ERR1864477	Populus trichocarpa	CL_2b042c13b4	salt	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-salt-replicate-1
+ERR1864478	Populus trichocarpa	CL_2b042c13b4	salt	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-salt-replicate-2
+ERR1864479	Populus trichocarpa	CL_2b042c13b4	salt	prolonged	untreated	E-MTAB-5540:Stem-xylem-prolonged-salt-replicate-3
+ERR1864480	Populus trichocarpa	CL_2b042c13b4	cold	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-cold-replicate-1
+ERR1864481	Populus trichocarpa	CL_2b042c13b4	cold	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-cold-replicate-2
+ERR1864482	Populus trichocarpa	CL_2b042c13b4	cold	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-cold-replicate-3
+ERR1864483	Populus trichocarpa	CL_2b042c13b4	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-drought-replicate-1
+ERR1864484	Populus trichocarpa	CL_2b042c13b4	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-drought-replicate-2
+ERR1864485	Populus trichocarpa	CL_2b042c13b4	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-drought-replicate-3
+ERR1864486	Populus trichocarpa	CL_2b042c13b4	heat	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-heat-replicate-1
+ERR1864487	Populus trichocarpa	CL_2b042c13b4	heat	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-heat-replicate-2
+ERR1864488	Populus trichocarpa	CL_2b042c13b4	heat	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-heat-replicate-3
+ERR1864489	Populus trichocarpa	CL_2b042c13b4	salt	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-salt-replicate-1
+ERR1864490	Populus trichocarpa	CL_2b042c13b4	salt	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-salt-replicate-2
+ERR1864491	Populus trichocarpa	CL_2b042c13b4	salt	short_term	untreated	E-MTAB-5540:Stem-xylem-short-term-salt-replicate-3
+ERR1864411	Populus trichocarpa	CL_2c4aa9aebe	control	untreated	untreated	E-MTAB-5540:Leaf-control-untreated-replicate-1
+ERR1864412	Populus trichocarpa	CL_2c4aa9aebe	control	untreated	untreated	E-MTAB-5540:Leaf-control-untreated-replicate-2
+ERR1864413	Populus trichocarpa	CL_2c4aa9aebe	control	untreated	untreated	E-MTAB-5540:Leaf-control-untreated-replicate-3
+ERR1864414	Populus trichocarpa	CL_2c4aa9aebe	cold	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-cold-replicate-1
+ERR1864415	Populus trichocarpa	CL_2c4aa9aebe	cold	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-cold-replicate-2
+ERR1864416	Populus trichocarpa	CL_2c4aa9aebe	cold	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-cold-replicate-3
+ERR1864417	Populus trichocarpa	CL_2c4aa9aebe	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-drought-replicate-1
+ERR1864418	Populus trichocarpa	CL_2c4aa9aebe	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-drought-replicate-2
+ERR1864419	Populus trichocarpa	CL_2c4aa9aebe	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-drought-replicate-3
+ERR1864420	Populus trichocarpa	CL_2c4aa9aebe	heat	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-heat-replicate-1
+ERR1864421	Populus trichocarpa	CL_2c4aa9aebe	heat	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-heat-replicate-2
+ERR1864422	Populus trichocarpa	CL_2c4aa9aebe	heat	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-heat-replicate-3
+ERR1864423	Populus trichocarpa	CL_2c4aa9aebe	salt	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-salt-replicate-1
+ERR1864424	Populus trichocarpa	CL_2c4aa9aebe	salt	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-salt-replicate-2
+ERR1864425	Populus trichocarpa	CL_2c4aa9aebe	salt	prolonged	untreated	E-MTAB-5540:Leaf-prolonged-salt-replicate-3
+ERR1864426	Populus trichocarpa	CL_2c4aa9aebe	cold	short_term	untreated	E-MTAB-5540:Leaf-short-term-cold-replicate-1
+ERR1864427	Populus trichocarpa	CL_2c4aa9aebe	cold	short_term	untreated	E-MTAB-5540:Leaf-short-term-cold-replicate-2
+ERR1864428	Populus trichocarpa	CL_2c4aa9aebe	cold	short_term	untreated	E-MTAB-5540:Leaf-short-term-cold-replicate-3
+ERR1864429	Populus trichocarpa	CL_2c4aa9aebe	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Leaf-short-term-drought-replicate-1
+ERR1864430	Populus trichocarpa	CL_2c4aa9aebe	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Leaf-short-term-drought-replicate-2
+ERR1864432	Populus trichocarpa	CL_2c4aa9aebe	heat	short_term	untreated	E-MTAB-5540:Leaf-short-term-heat-replicate-1
+ERR1864433	Populus trichocarpa	CL_2c4aa9aebe	heat	short_term	untreated	E-MTAB-5540:Leaf-short-term-heat-replicate-2
+ERR1864434	Populus trichocarpa	CL_2c4aa9aebe	heat	short_term	untreated	E-MTAB-5540:Leaf-short-term-heat-replicate-3
+ERR1864435	Populus trichocarpa	CL_2c4aa9aebe	salt	short_term	untreated	E-MTAB-5540:Leaf-short-term-salt-replicate-1
+ERR1864436	Populus trichocarpa	CL_2c4aa9aebe	salt	short_term	untreated	E-MTAB-5540:Leaf-short-term-salt-replicate-2
+ERR1864437	Populus trichocarpa	CL_2c4aa9aebe	salt	short_term	untreated	E-MTAB-5540:Leaf-short-term-salt-replicate-3
+ERR1864438	Populus trichocarpa	CL_8d5842c3ad	control	untreated	untreated	E-MTAB-5540:Root-control-untreated-replicate-1
+ERR1864439	Populus trichocarpa	CL_8d5842c3ad	control	untreated	untreated	E-MTAB-5540:Root-control-untreated-replicate-2
+ERR1864440	Populus trichocarpa	CL_8d5842c3ad	control	untreated	untreated	E-MTAB-5540:Root-control-untreated-replicate-3
+ERR1864441	Populus trichocarpa	CL_8d5842c3ad	cold	prolonged	untreated	E-MTAB-5540:Root-prolonged-cold-replicate-1
+ERR1864442	Populus trichocarpa	CL_8d5842c3ad	cold	prolonged	untreated	E-MTAB-5540:Root-prolonged-cold-replicate-2
+ERR1864443	Populus trichocarpa	CL_8d5842c3ad	cold	prolonged	untreated	E-MTAB-5540:Root-prolonged-cold-replicate-3
+ERR1864444	Populus trichocarpa	CL_8d5842c3ad	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Root-prolonged-drought-replicate-1
+ERR1864445	Populus trichocarpa	CL_8d5842c3ad	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Root-prolonged-drought-replicate-2
+ERR1864446	Populus trichocarpa	CL_8d5842c3ad	drought_or_osmotic	prolonged	untreated	E-MTAB-5540:Root-prolonged-drought-replicate-3
+ERR1864447	Populus trichocarpa	CL_8d5842c3ad	heat	prolonged	untreated	E-MTAB-5540:Root-prolonged-heat-replicate-1
+ERR1864448	Populus trichocarpa	CL_8d5842c3ad	heat	prolonged	untreated	E-MTAB-5540:Root-prolonged-heat-replicate-2
+ERR1864449	Populus trichocarpa	CL_8d5842c3ad	heat	prolonged	untreated	E-MTAB-5540:Root-prolonged-heat-replicate-3
+ERR1864450	Populus trichocarpa	CL_8d5842c3ad	salt	prolonged	untreated	E-MTAB-5540:Root-prolonged-salt-replicate-1
+ERR1864451	Populus trichocarpa	CL_8d5842c3ad	salt	prolonged	untreated	E-MTAB-5540:Root-prolonged-salt-replicate-2
+ERR1864452	Populus trichocarpa	CL_8d5842c3ad	salt	prolonged	untreated	E-MTAB-5540:Root-prolonged-salt-replicate-3
+ERR1864453	Populus trichocarpa	CL_8d5842c3ad	cold	short_term	untreated	E-MTAB-5540:Root-short-term-cold-replicate-1
+ERR1864454	Populus trichocarpa	CL_8d5842c3ad	cold	short_term	untreated	E-MTAB-5540:Root-short-term-cold-replicate-2
+ERR1864455	Populus trichocarpa	CL_8d5842c3ad	cold	short_term	untreated	E-MTAB-5540:Root-short-term-cold-replicate-3
+ERR1864456	Populus trichocarpa	CL_8d5842c3ad	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Root-short-term-drought-replicate-1
+ERR1864457	Populus trichocarpa	CL_8d5842c3ad	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Root-short-term-drought-replicate-2
+ERR1864458	Populus trichocarpa	CL_8d5842c3ad	drought_or_osmotic	short_term	untreated	E-MTAB-5540:Root-short-term-drought-replicate-3
+ERR1864459	Populus trichocarpa	CL_8d5842c3ad	heat	short_term	untreated	E-MTAB-5540:Root-short-term-heat-replicate-1
+ERR1864460	Populus trichocarpa	CL_8d5842c3ad	heat	short_term	untreated	E-MTAB-5540:Root-short-term-heat-replicate-2
+ERR1864461	Populus trichocarpa	CL_8d5842c3ad	heat	short_term	untreated	E-MTAB-5540:Root-short-term-heat-replicate-3
+ERR1864462	Populus trichocarpa	CL_8d5842c3ad	salt	short_term	untreated	E-MTAB-5540:Root-short-term-salt-replicate-1
+ERR1864463	Populus trichocarpa	CL_8d5842c3ad	salt	short_term	untreated	E-MTAB-5540:Root-short-term-salt-replicate-2
+ERR1864464	Populus trichocarpa	CL_8d5842c3ad	salt	short_term	untreated	E-MTAB-5540:Root-short-term-salt-replicate-3
+SRR27050442	Vitis vinifera	CL_383be3cb5c	control	untreated	untreated	Control
+SRR27050443	Vitis vinifera	CL_383be3cb5c	control	untreated	untreated	Control
+SRR27050444	Vitis vinifera	CL_383be3cb5c	control	untreated	untreated	Control
+SRR27050446	Vitis vinifera	CL_383be3cb5c	salt	high_NaCl	untreated	High salinity
+SRR27050447	Vitis vinifera	CL_383be3cb5c	salt	high_NaCl	untreated	High salinity
+SRR27050448	Vitis vinifera	CL_383be3cb5c	salt	high_NaCl	untreated	High salinity
+SRR27050438	Vitis vinifera	CL_383be3cb5c	salt	low_NaCl	untreated	Low salinity
+SRR27050452	Vitis vinifera	CL_383be3cb5c	salt	low_NaCl	untreated	Low salinity
+SRR27050453	Vitis vinifera	CL_383be3cb5c	salt	low_NaCl	untreated	Low salinity
+SRR27050445	Vitis vinifera	CL_5047c8d0db	control	untreated	untreated	Control
+SRR27050454	Vitis vinifera	CL_5047c8d0db	control	untreated	untreated	Control
+SRR27050455	Vitis vinifera	CL_5047c8d0db	control	untreated	untreated	Control
+SRR27050449	Vitis vinifera	CL_5047c8d0db	salt	high_NaCl	untreated	High salinity
+SRR27050450	Vitis vinifera	CL_5047c8d0db	salt	high_NaCl	untreated	High salinity
+SRR27050451	Vitis vinifera	CL_5047c8d0db	salt	high_NaCl	untreated	High salinity
+SRR27050439	Vitis vinifera	CL_5047c8d0db	salt	low_NaCl	untreated	Low salinity
+SRR27050440	Vitis vinifera	CL_5047c8d0db	salt	low_NaCl	untreated	Low salinity
+SRR27050441	Vitis vinifera	CL_5047c8d0db	salt	low_NaCl	untreated	Low salinity
+SRR39575324	Zea mays	CL_2b20745e10	control	untreated	untreated	well-watered
+SRR39575335	Zea mays	CL_2b20745e10	control	untreated	untreated	well-watered
+SRR39575336	Zea mays	CL_2b20745e10	control	untreated	untreated	well-watered
+SRR39575314	Zea mays	CL_2b20745e10	drought_or_osmotic	moderate_10d	untreated	moderate drought for 10 days
+SRR39575315	Zea mays	CL_2b20745e10	drought_or_osmotic	moderate_10d	untreated	moderate drought for 10 days
+SRR39575316	Zea mays	CL_2b20745e10	drought_or_osmotic	moderate_10d	untreated	moderate drought for 10 days
+SRR39575311	Zea mays	CL_2b20745e10	drought_or_osmotic	severe_13d	untreated	Severe drought for 13 days
+SRR39575312	Zea mays	CL_2b20745e10	drought_or_osmotic	severe_13d	untreated	Severe drought for 13 days
+SRR39575313	Zea mays	CL_2b20745e10	drought_or_osmotic	severe_13d	untreated	Severe drought for 13 days

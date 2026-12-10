@@ -1,0 +1,358 @@
+{
+ "mode": "strata",
+ "threshold": 10,
+ "source": "results/per_level_contrasts/effects/effects_strata.tsv.gz",
+ "reproduction": "registered rule reproduced exactly (eligible sets identical, |padj difference| < 1e-6) in every contrast",
+ "contrasts": {
+  "CL_2b042c13b4_cold__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 21289,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 611,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_cold__short_term": {
+   "n_control": 3,
+   "eligible_registered": 20987,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 309,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_drought_or_osmotic__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 21960,
+   "eligible_controls": 20676,
+   "admitted_only_by_treated_reads": 1284,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_drought_or_osmotic__short_term": {
+   "n_control": 3,
+   "eligible_registered": 21648,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 970,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_heat__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 21536,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 858,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_heat__short_term": {
+   "n_control": 3,
+   "eligible_registered": 21321,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 643,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_salt__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 22238,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 1560,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_salt__short_term": {
+   "n_control": 3,
+   "eligible_registered": 21262,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 584,
+   "added_by_control_rule": 0
+  },
+  "CL_2b20745e10_drought_or_osmotic__moderate_10d": {
+   "n_control": 3,
+   "eligible_registered": 21856,
+   "eligible_controls": 20684,
+   "admitted_only_by_treated_reads": 1172,
+   "added_by_control_rule": 0
+  },
+  "CL_2b20745e10_drought_or_osmotic__severe_13d": {
+   "n_control": 3,
+   "eligible_registered": 22423,
+   "eligible_controls": 20678,
+   "admitted_only_by_treated_reads": 1745,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_cold__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 21242,
+   "eligible_controls": 20824,
+   "admitted_only_by_treated_reads": 418,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_cold__short_term": {
+   "n_control": 3,
+   "eligible_registered": 21009,
+   "eligible_controls": 20835,
+   "admitted_only_by_treated_reads": 174,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_drought_or_osmotic__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 21739,
+   "eligible_controls": 20835,
+   "admitted_only_by_treated_reads": 904,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_heat__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 21388,
+   "eligible_controls": 20835,
+   "admitted_only_by_treated_reads": 553,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_heat__short_term": {
+   "n_control": 3,
+   "eligible_registered": 21242,
+   "eligible_controls": 20835,
+   "admitted_only_by_treated_reads": 407,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_salt__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 21747,
+   "eligible_controls": 20835,
+   "admitted_only_by_treated_reads": 912,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_salt__short_term": {
+   "n_control": 3,
+   "eligible_registered": 21321,
+   "eligible_controls": 20835,
+   "admitted_only_by_treated_reads": 486,
+   "added_by_control_rule": 0
+  },
+  "CL_2da8c3186a_salt__12h": {
+   "n_control": 3,
+   "eligible_registered": 47013,
+   "eligible_controls": 40879,
+   "admitted_only_by_treated_reads": 6134,
+   "added_by_control_rule": 0
+  },
+  "CL_2da8c3186a_salt__6h": {
+   "n_control": 3,
+   "eligible_registered": 46160,
+   "eligible_controls": 40960,
+   "admitted_only_by_treated_reads": 5200,
+   "added_by_control_rule": 0
+  },
+  "CL_33e491b863_salt__12h": {
+   "n_control": 3,
+   "eligible_registered": 27957,
+   "eligible_controls": 25939,
+   "admitted_only_by_treated_reads": 2018,
+   "added_by_control_rule": 0
+  },
+  "CL_33e491b863_salt__24h": {
+   "n_control": 3,
+   "eligible_registered": 28105,
+   "eligible_controls": 25991,
+   "admitted_only_by_treated_reads": 2114,
+   "added_by_control_rule": 0
+  },
+  "CL_33e491b863_salt__3h": {
+   "n_control": 3,
+   "eligible_registered": 28181,
+   "eligible_controls": 25986,
+   "admitted_only_by_treated_reads": 2195,
+   "added_by_control_rule": 0
+  },
+  "CL_33e491b863_salt__48h": {
+   "n_control": 3,
+   "eligible_registered": 28119,
+   "eligible_controls": 25987,
+   "admitted_only_by_treated_reads": 2132,
+   "added_by_control_rule": 0
+  },
+  "CL_33e491b863_salt__96h": {
+   "n_control": 3,
+   "eligible_registered": 28349,
+   "eligible_controls": 25988,
+   "admitted_only_by_treated_reads": 2361,
+   "added_by_control_rule": 0
+  },
+  "CL_383be3cb5c_salt__high_NaCl": {
+   "n_control": 3,
+   "eligible_registered": 15448,
+   "eligible_controls": 13971,
+   "admitted_only_by_treated_reads": 1477,
+   "added_by_control_rule": 0
+  },
+  "CL_383be3cb5c_salt__low_NaCl": {
+   "n_control": 3,
+   "eligible_registered": 15756,
+   "eligible_controls": 13954,
+   "admitted_only_by_treated_reads": 1802,
+   "added_by_control_rule": 0
+  },
+  "CL_3aa061eb42_drought_or_osmotic__DN50_WT": {
+   "n_control": 3,
+   "eligible_registered": 32931,
+   "eligible_controls": 30641,
+   "admitted_only_by_treated_reads": 2290,
+   "added_by_control_rule": 0
+  },
+  "CL_3aa061eb42_drought_or_osmotic__GmACO9_OE": {
+   "n_control": 3,
+   "eligible_registered": 32836,
+   "eligible_controls": 30335,
+   "admitted_only_by_treated_reads": 2501,
+   "added_by_control_rule": 0
+  },
+  "CL_40e47389ea_salt__single": {
+   "n_control": 3,
+   "eligible_registered": 45928,
+   "eligible_controls": 41477,
+   "admitted_only_by_treated_reads": 4451,
+   "added_by_control_rule": 0
+  },
+  "CL_439dd21035_drought_or_osmotic__storage_0d": {
+   "n_control": 3,
+   "eligible_registered": 14777,
+   "eligible_controls": 14332,
+   "admitted_only_by_treated_reads": 445,
+   "added_by_control_rule": 0
+  },
+  "CL_439dd21035_drought_or_osmotic__storage_30d": {
+   "n_control": 3,
+   "eligible_registered": 14943,
+   "eligible_controls": 14517,
+   "admitted_only_by_treated_reads": 426,
+   "added_by_control_rule": 0
+  },
+  "CL_439dd21035_drought_or_osmotic__storage_50d": {
+   "n_control": 3,
+   "eligible_registered": 15186,
+   "eligible_controls": 14754,
+   "admitted_only_by_treated_reads": 432,
+   "added_by_control_rule": 0
+  },
+  "CL_4fc7121b4d_salt__single": {
+   "n_control": 3,
+   "eligible_registered": 16243,
+   "eligible_controls": 15433,
+   "admitted_only_by_treated_reads": 810,
+   "added_by_control_rule": 0
+  },
+  "CL_5047c8d0db_salt__high_NaCl": {
+   "n_control": 3,
+   "eligible_registered": 16591,
+   "eligible_controls": 15568,
+   "admitted_only_by_treated_reads": 1023,
+   "added_by_control_rule": 0
+  },
+  "CL_5047c8d0db_salt__low_NaCl": {
+   "n_control": 3,
+   "eligible_registered": 16414,
+   "eligible_controls": 15568,
+   "admitted_only_by_treated_reads": 846,
+   "added_by_control_rule": 0
+  },
+  "CL_6ea5343c8e_cold__single": {
+   "n_control": 3,
+   "eligible_registered": 21218,
+   "eligible_controls": 19913,
+   "admitted_only_by_treated_reads": 1305,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_cold__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 23677,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 527,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_cold__short_term": {
+   "n_control": 3,
+   "eligible_registered": 23529,
+   "eligible_controls": 23149,
+   "admitted_only_by_treated_reads": 380,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_drought_or_osmotic__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 23799,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 649,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_drought_or_osmotic__short_term": {
+   "n_control": 3,
+   "eligible_registered": 23710,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 560,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_heat__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 23860,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 710,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_heat__short_term": {
+   "n_control": 3,
+   "eligible_registered": 23760,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 610,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_salt__prolonged": {
+   "n_control": 3,
+   "eligible_registered": 23753,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 603,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_salt__short_term": {
+   "n_control": 3,
+   "eligible_registered": 23999,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 849,
+   "added_by_control_rule": 0
+  },
+  "CL_98ab65947d_cold__single": {
+   "n_control": 3,
+   "eligible_registered": 21755,
+   "eligible_controls": 20605,
+   "admitted_only_by_treated_reads": 1150,
+   "added_by_control_rule": 0
+  },
+  "CL_cea0e35d5a_salt__12h": {
+   "n_control": 3,
+   "eligible_registered": 28214,
+   "eligible_controls": 26343,
+   "admitted_only_by_treated_reads": 1871,
+   "added_by_control_rule": 0
+  },
+  "CL_cea0e35d5a_salt__24h": {
+   "n_control": 3,
+   "eligible_registered": 28189,
+   "eligible_controls": 26366,
+   "admitted_only_by_treated_reads": 1823,
+   "added_by_control_rule": 0
+  },
+  "CL_cea0e35d5a_salt__3h": {
+   "n_control": 3,
+   "eligible_registered": 28368,
+   "eligible_controls": 26357,
+   "admitted_only_by_treated_reads": 2011,
+   "added_by_control_rule": 0
+  },
+  "CL_cea0e35d5a_salt__48h": {
+   "n_control": 3,
+   "eligible_registered": 28174,
+   "eligible_controls": 26363,
+   "admitted_only_by_treated_reads": 1811,
+   "added_by_control_rule": 0
+  },
+  "CL_cea0e35d5a_salt__96h": {
+   "n_control": 3,
+   "eligible_registered": 28191,
+   "eligible_controls": 26365,
+   "admitted_only_by_treated_reads": 1826,
+   "added_by_control_rule": 0
+  }
+ }
+}

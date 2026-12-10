@@ -1,0 +1,10 @@
+Row	Setting	RD	Interval	k	Category	P(Holm)
+S01	log2 fold-change threshold 0.585	-0.0326	-0.0593 to -0.0059	9	negative, relevance unresolved	0.8099
+S02	log2 fold-change threshold 2	-0.0246	-0.0388 to -0.0104	9	non-zero but within margin	0.1575
+S11	ancient plus intermediate comparator	-0.0229	-0.0410 to -0.0048	9	non-zero but within margin	0.7331
+S13	minimum young coverage 0.8	-0.0334	-0.0592 to -0.0076	7	negative, relevance unresolved	0.7331
+S10	leave out Amaranthaceae	-0.0307	-0.0532 to -0.0082	8	negative, relevance unresolved	0.5691
+PGLS	measurement-error model, scaling 0.5	-0.0300	-0.0593 to -0.0008	9	not classified	1.0000
+Continuous	mean log2 fold change	-0.2084	-0.4139 to -0.0029	9	not classified	1.0000
+S06	equivalence margin 0.03	-0.0226	-0.0495 to 0.0043	9	inconclusive	1.0000
+Suppression	down-regulation endpoint	+0.0339	-0.0086 to 0.0763	9	inconclusive	1.0000

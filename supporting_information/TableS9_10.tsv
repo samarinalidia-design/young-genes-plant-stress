@@ -1,0 +1,7 @@
+Population	n young / ancient	Young induced	Ancient induced	Difference
+Basally expressed (control-sample rule)	10,461 / 688,540	+8.65 (+2.74 to +14.56)	+8.19 (+4.11 to +12.28)	+0.46 (-3.30 to +4.21)
+Basally expressed, registered-rule adjusted P (fixed calls)	10,461 / 688,540	+8.65 (+2.74 to +14.56)	+8.19 (+4.10 to +12.28)	+0.46 (-3.29 to +4.21)
+Registered rule (basal + treated-sample reads only)	12,503 / 715,083	+12.92 (+3.02 to +22.81)	+9.47 (+4.66 to +14.27)	+3.45 (-2.73 to +9.64)
+Eligible only through treated-sample reads (registered rule only)	2,042 / 26,543	+30.58 (+6.78 to +54.39)	+37.72 (+16.65 to +58.78)	-7.13 (-17.30 to +3.04)
+Not eligible under control-sample rule (detected induction)	53,861 / 237,904	+2.15 (+0.01 to +4.28)	+5.21 (+1.41 to +9.02)	-3.07 (-5.03 to -1.10)
+All annotated genes (detected induction)	64,322 / 926,444	+3.64 (+0.77 to +6.52)	+7.20 (+3.14 to +11.26)	-3.55 (-5.38 to -1.73)

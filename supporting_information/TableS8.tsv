@@ -1,0 +1,11 @@
+Species	Young genes	Panel relatives ≤ 70 Ma	Next node > 70 Ma	Effective young class
+Beta vulgaris	804	Chenopodium quinoa, Spinacia oleracea (30 Ma)	115	no homologue beyond the deepest panel node ≤ 70 Ma
+Brassica napus	4160	Brassica rapa (0.1), Arabidopsis thaliana, A. lyrata, Capsella rubella (24), Carica papaya (70)	100	no homologue beyond the deepest panel node ≤ 70 Ma
+Citrus sinensis	404	none	97	species-specific (no panel relative ≤ 70 Ma)
+Glycine max	682	Phaseolus vulgaris, Vigna unguiculata (19), Lotus japonicus, Medicago truncatula (54)	100	no homologue beyond the deepest panel node ≤ 70 Ma
+Helianthus annuus	4762	Lactuca sativa (35)	90	no homologue beyond the deepest panel node ≤ 70 Ma
+Musa acuminata	546	none	105	species-specific (no panel relative ≤ 70 Ma)
+Populus trichocarpa	221	Manihot esculenta, Ricinus communis (70)	105	no homologue beyond the deepest panel node ≤ 70 Ma
+Vitis vinifera	378	none	117	species-specific (no panel relative ≤ 70 Ma)
+Zea mays	2768	Sorghum bicolor (12), Setaria italica (25), Brachypodium distachyon, Oryza sativa, O. brachyantha (55)	100	no homologue beyond the deepest panel node ≤ 70 Ma
+Malus domestica	756	Prunus persica (50), Fragaria vesca (70)	93	no homologue beyond the deepest panel node ≤ 70 Ma

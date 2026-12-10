@@ -1,0 +1,7 @@
+Scenario	Rule	Unmatched difference	Matched difference	Young eligible (%)	Ancient eligible (%)	FDR among induced (%)
+null	registered	-0.00 (0.00)	-0.00 (0.00)	61.1	94.2	-
+null	control-sample	-0.00 (0.00)	-0.00 (0.00)	52.2	90.9	-
+flat	registered	+2.57 (0.99)	+0.41 (0.92)	63.3	94.5	0.4
+flat	control-sample	+0.06 (0.98)	+0.03 (1.01)	52.3	90.9	0.3
+decreasing	registered	+7.99 (1.17)	+0.86 (1.08)	65.4	95.0	0.4
+decreasing	control-sample	+2.84 (1.06)	+0.28 (1.09)	52.2	90.9	0.3

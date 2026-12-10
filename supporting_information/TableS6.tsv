@@ -1,0 +1,42 @@
+Section	Record	Permalink (commit ca280e2)
+Design and pre-specification	technical specification	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/docs/TECHNICAL_SPEC_RU.md
+Design and pre-specification	search protocol	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/00b_search_protocol/v2/search_protocol.json
+Design and pre-specification	frozen protocol	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/protocol.md
+Design and pre-specification	freeze record	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/freeze.json
+Design and pre-specification	freeze audit	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/08b_freeze_audit/v7/freeze_audit.json
+Design and pre-specification	bias pilot	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/05_bias_pilot/v3
+Cohort, species and units of analysis	archive catalog	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/01_catalog/v11/archive_catalog.tsv.gz
+Cohort, species and units of analysis	cohort construction	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/02_cohorts/v6
+Cohort, species and units of analysis	cohort manifest	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/cohort_manifest.tsv
+Cohort, species and units of analysis	sample manifest	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/sample_manifest.tsv
+Gene age and matching	gene-age evidence	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/03_age/v7/age_evidence.json
+Gene age and matching	age audit	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/03_age/v7/age_audit.json
+Gene age and matching	age scripts	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/03_age/v7/scripts
+Gene age and matching	gene features and age classes	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/features.tsv.gz
+RNA quantification and effect estimation	discovery RNA-seq	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/04_discovery_rna/v9
+RNA quantification and effect estimation	quantification consumer	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/scripts/quant_one.py
+RNA quantification and effect estimation	per-run counts	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/derived
+RNA quantification and effect estimation	effect derivation (Python)	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/derive_effects.py
+RNA quantification and effect estimation	effect derivation (R)	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/effects_from_counts.R
+Estimator and uncertainty	reference estimator	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/ygstress/analysis.py
+Estimator and uncertainty	independent estimator	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/independent_primary.py
+Estimator and uncertainty	reviewer replay	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/13_review/v3/reproducibility
+Sensitivity and exploratory analyses	pre-specified secondary analyses	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/protocol/frozen_inputs/prespecified_secondary.py
+Sensitivity and exploratory analyses	registered and sensitivity analyses	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/10_synthesis/v1/analysis/registered_tests.tsv
+Sensitivity and exploratory analyses	synthesis script	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/10_synthesis/v1/scripts/synthesize.py
+Use of AI tools	pipeline controller	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/ygstress/runner.py
+Use of AI tools	agent roles	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/.claude/agents
+Use of AI tools	task list	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/config/tasks.json
+Use of AI tools	role list	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/config/roles.json
+Software and environment	container environment	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/environment
+Cohort and eligibility	per-contrast estimates	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/release/contrast_estimates.tsv
+Primary confirmatory result	primary result	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/release/primary_result.json
+Primary confirmatory result	controller replay	https://github.com/samarinalidia-design/young-genes-plant-stress/blob/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/release/independent_replay.json
+Stress strata and analyses that could not be run	figures with source data and scripts	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/ca280e2ad5c07b5ade0a03a7df0cb8cd9ea94cd5/results/tasks/11_figures/v3/figures
+Analyses	per-level contrasts: source records, design, effects, matching analyses	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/4a999ea7b668b636541befec437b1b89acf8fd4d/results/per_level_contrasts
+Analyses	matching diagnostics: decomposition, covariate variants, independent control expression	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/4a999ea7b668b636541befec437b1b89acf8fd4d/results/matching_diagnostics
+Analyses	relative scale, precision weighting, age resolution, attenuation	https://github.com/samarinalidia-design/young-genes-plant-stress/tree/4a999ea7b668b636541befec437b1b89acf8fd4d/results/relative_scale
+Analyses (this revision)	control-sample eligibility: effects tables (make_effects.py), 2×2 and admitted-gene analyses (primary_extras.py), per-kb and independent control expression (per_kb_and_independent.py), gene populations and fixed calls (populations.py), simulation (simulate_filters.py), within-family trends (within_family_trend.py), gate outcomes (gate_reasons.py)	results/eligibility_controls/ at commit [[COMMIT]]
+Analyses (this revision)	review analyses of the registered rule (review4_analyses.py)	results/review4/ at commit [[COMMIT]]
+Replication plan (this revision)	pre-specified plan, hash and amendments log for the reserve cohort; quantification, tximport check and analysis scripts (run_quant.py, prepare_references.py, quant_one_tx.py, tx_effects.R, analyse_cohort.py, predictions.py)	results/reserve_validation/ at commit [[COMMIT]]
+Figures (this revision)	Figs 1-4 and S1-S8, source data and figure script (make_figures.py)	figures/ at commit [[COMMIT]]

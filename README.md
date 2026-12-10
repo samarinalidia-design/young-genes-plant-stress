@@ -2,28 +2,38 @@
 
 Code, specification, agent configuration, protocol and results of the study
 
-> Samarina L. *The association between gene age and abiotic stress induction in angiosperms depends on the choice
-> of reference genes.* Manuscript in preparation for New Phytologist.
+> Samarina L. *Gene eligibility and reference sets shape estimates of age-dependent stress induction in
+> angiosperms.* Manuscript submitted to New Phytologist. This repository state (tag `nph-submission-2026-12`)
+> contains the code, input tables, results and figures of exactly that version.
 
 Author: Lidiia Samarina, Universitat de Barcelona, Barcelona, Spain. ORCID [0000-0002-0500-1198](https://orcid.org/0000-0002-0500-1198).
 
 ## The study in brief
 
-A secondary analysis of public RNA-seq experiments in nine angiosperm families. Abiotic-stress induction
+A secondary analysis of public RNA-seq experiments (ten studies, one per angiosperm family). Abiotic-stress induction
 (log2 fold change ≥ 1, adjusted P ≤ 0.05) of lineage-restricted ("young", ≤ 70 Ma) genes is compared with that of
 all ancient (≥ 430 Ma) genes and of ancient genes matched on control expression, coding length, GC content and
-mappability, with one contrast per treatment level (44 contrasts).
+mappability, with one contrast per treatment level.
 
-- Young genes were induced more often than all ancient genes (14.6% vs 9.6%; +5.07 points, −1.62 to +11.77) but not
-  more often than matched ancient genes (14.0% vs 15.5%; −1.48 points, −4.50 to +1.54). The shift caused by matching,
-  −6.55 points (−11.26 to −1.85), was negative in all nine families.
-- The shift comes from the reference set (−5.92 points) rather than from the young set (−0.63), is carried by control
-  expression (matching without it: −0.37 points), and persists with control expression measured in independent
-  control samples (−7.37 points).
+**Primary analysis of the manuscript** (testable genes: ≥ 10 reads in at least three control samples; 38 contrasts,
+eight families; `results/eligibility_controls/`):
+
+- Unmatched young-minus-ancient difference +0.46 percentage points (95% interval −3.30 to +4.21); matched difference
+  −1.49 (−4.61 to +1.62); shift caused by matching −1.95 (−4.00 to +0.10), negative in five of eight families. No higher
+  mean induction frequency of young genes was detected; equivalence is not claimed (the interval crosses ±5 points in
+  five of eight leave-one-family-out analyses).
+- Genes eligible only through reads in treated samples made up 19% of eligible and 44% of induced young genes, but 5%
+  and 18% of ancient genes; within this group 30.6% of young and 37.7% of ancient genes met the induction criterion.
+
+**Registered eligibility rule, reported alongside** (≥ 10 reads in any three samples, treated or control; 44 contrasts,
+nine families; `results/per_level_contrasts/`, `results/matching_diagnostics/`): unmatched +5.07 (−1.62 to +11.77),
+matched −1.48 (−4.50 to +1.54), shift −6.55 (−11.26 to −1.85). This rule admits genes silent in controls only when they
+are induced; it is the source of the larger shift reported in earlier versions of this repository.
 
 The endpoint, estimator, gates and cohort were fixed in a time-stamped protocol (`results/protocol/`, release in
-`results/release/`); that protocol pooled treatment levels within studies, and its contrasts are analysed as a
-sensitivity analysis.
+`results/release/`). That protocol pooled treatment levels within studies and used the registered eligibility rule;
+both were changed after the data had been analysed, so every analysis of the manuscript is exploratory. A replication
+in four reserve studies is specified in advance in `results/reserve_validation/PLAN.md` (SHA-256 in `PLAN.sha256`).
 
 ## How the work was done
 
@@ -52,7 +62,11 @@ decision is dated in `CHANGELOG_RU.md`. Setup and operation are described in `RE
 | `results/per_level_contrasts/` | One contrast per treatment level: treatment levels from BioSample/GEO records (`source_records/`, `design/`), DESeq2 effects (`effects/`), matched and unmatched comparisons and stricter age sets (`results/`). See its README. |
 | `results/matching_diagnostics/` | Decomposition of the matching shift, covariate-specific matching, independent control expression, continuous endpoint, age boundaries. See its README. |
 | `results/relative_scale/` | Relative-scale, precision-weighted, age-resolution and attenuation analyses on pooled contrasts. |
-| `figures/` | All figures of the manuscript (Figs 1-3, S1-S5) with source data and `make_figures.py`. |
+| `results/eligibility_controls/` | **Primary analysis**: effects tables with control-sample eligibility, matched/unmatched estimates, diagnostics, gene populations, simulation of the eligibility rules, gate outcomes. See its README. |
+| `results/review4/` | Alternative eligibility thresholds, leave-one-family-out, salt-only and baseline-expression analyses. See its README. |
+| `results/reserve_validation/` | Pre-specified, hash-locked replication plan for the four reserve studies, with quantification and analysis scripts (not yet run). See its README. |
+| `figures/` | All figures of the manuscript (Figs 1-4, S1-S8; PDF, PNG, TIFF) with source data and `make_figures.py`. |
+| `supporting_information/` | Supporting Information Tables S1-S9 of the manuscript as tab-separated files. |
 | `results/derived/` | Per-run quantification (206 validation runs; 51 discovery runs in 89 folders): `gene_counts.tsv.gz`, salmon metadata, fastp report, layout check, `vdb_validate.txt`, `receipt.json` naming the SRA run and consumer. |
 
 Files larger than 5 MB and all per-run `gene_counts.tsv` are stored gzip-compressed (`gzip -n -9`);
@@ -69,8 +83,10 @@ are public and not redistributed. The manuscript itself is not part of this repo
    `results/release/primary_result.json` (SHA-256 6570ee65b963f4a277d2d436a1c6a560edcea8a3a52658908dad313bfab0d367).
 3. From counts: `derive_effects.py` / `effects_from_counts.R` in `results/protocol/frozen_inputs/` with the per-run counts.
 4. From raw reads: `results/protocol/frozen_inputs/scripts/quant_one.py` (SRA → fasterq-dump → fastp → salmon).
-5. Analyses: see the READMEs in `results/per_level_contrasts/`, `results/matching_diagnostics/` and `results/relative_scale/`.
-6. Figures: `python figures/make_figures.py . figures` (Figs 1-3 and S2; Figs S1 and S3-S5 are from `results/tasks/11_figures/v3/figures/`).
+5. Analyses: primary analysis in `results/eligibility_controls/` (commands in its README); further analyses in
+   `results/review4/`, `results/per_level_contrasts/`, `results/matching_diagnostics/` and `results/relative_scale/`.
+6. Figures: `python figures/make_figures.py . figures` (Figs 1-4, S2 and S6-S8; Figs S1 and S3-S5 are from
+   `results/tasks/11_figures/v3/figures/`). SHA-256 of every figure file: Supporting Information Table S4.
 
 ## Use of AI
 

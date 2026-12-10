@@ -1,0 +1,176 @@
+{
+ "mode": "pooled",
+ "threshold": 10,
+ "source": "results/protocol/frozen_inputs/effects.tsv.gz",
+ "reproduction": "registered rule reproduced exactly (eligible sets identical, |padj difference| < 1e-6) in every contrast",
+ "contrasts": {
+  "CL_2b042c13b4_cold": {
+   "n_control": 3,
+   "eligible_registered": 21434,
+   "eligible_controls": 20668,
+   "admitted_only_by_treated_reads": 766,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_drought_or_osmotic": {
+   "n_control": 3,
+   "eligible_registered": 22236,
+   "eligible_controls": 20651,
+   "admitted_only_by_treated_reads": 1585,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_heat": {
+   "n_control": 3,
+   "eligible_registered": 21810,
+   "eligible_controls": 20664,
+   "admitted_only_by_treated_reads": 1146,
+   "added_by_control_rule": 0
+  },
+  "CL_2b042c13b4_salt": {
+   "n_control": 3,
+   "eligible_registered": 22396,
+   "eligible_controls": 20674,
+   "admitted_only_by_treated_reads": 1722,
+   "added_by_control_rule": 0
+  },
+  "CL_2b20745e10_drought_or_osmotic": {
+   "n_control": 3,
+   "eligible_registered": 22748,
+   "eligible_controls": 20666,
+   "admitted_only_by_treated_reads": 2082,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_cold": {
+   "n_control": 3,
+   "eligible_registered": 21261,
+   "eligible_controls": 20777,
+   "admitted_only_by_treated_reads": 484,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_drought_or_osmotic": {
+   "n_control": 3,
+   "eligible_registered": 21903,
+   "eligible_controls": 20830,
+   "admitted_only_by_treated_reads": 1073,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_heat": {
+   "n_control": 3,
+   "eligible_registered": 21525,
+   "eligible_controls": 20834,
+   "admitted_only_by_treated_reads": 691,
+   "added_by_control_rule": 0
+  },
+  "CL_2c4aa9aebe_salt": {
+   "n_control": 3,
+   "eligible_registered": 21911,
+   "eligible_controls": 20835,
+   "admitted_only_by_treated_reads": 1076,
+   "added_by_control_rule": 0
+  },
+  "CL_2da8c3186a_salt": {
+   "n_control": 3,
+   "eligible_registered": 48701,
+   "eligible_controls": 40854,
+   "admitted_only_by_treated_reads": 7847,
+   "added_by_control_rule": 0
+  },
+  "CL_33e491b863_salt": {
+   "n_control": 3,
+   "eligible_registered": 30341,
+   "eligible_controls": 25992,
+   "admitted_only_by_treated_reads": 4349,
+   "added_by_control_rule": 0
+  },
+  "CL_383be3cb5c_salt": {
+   "n_control": 3,
+   "eligible_registered": 16552,
+   "eligible_controls": 14192,
+   "admitted_only_by_treated_reads": 2360,
+   "added_by_control_rule": 0
+  },
+  "CL_3aa061eb42_drought_or_osmotic": {
+   "n_control": 6,
+   "eligible_registered": 33915,
+   "eligible_controls": 31856,
+   "admitted_only_by_treated_reads": 2059,
+   "added_by_control_rule": 0
+  },
+  "CL_40e47389ea_salt": {
+   "n_control": 3,
+   "eligible_registered": 45928,
+   "eligible_controls": 41477,
+   "admitted_only_by_treated_reads": 4451,
+   "added_by_control_rule": 0
+  },
+  "CL_439dd21035_drought_or_osmotic": {
+   "n_control": 9,
+   "eligible_registered": 15716,
+   "eligible_controls": 15399,
+   "admitted_only_by_treated_reads": 317,
+   "added_by_control_rule": 0
+  },
+  "CL_4fc7121b4d_salt": {
+   "n_control": 3,
+   "eligible_registered": 16243,
+   "eligible_controls": 15433,
+   "admitted_only_by_treated_reads": 810,
+   "added_by_control_rule": 0
+  },
+  "CL_5047c8d0db_salt": {
+   "n_control": 3,
+   "eligible_registered": 16966,
+   "eligible_controls": 15567,
+   "admitted_only_by_treated_reads": 1399,
+   "added_by_control_rule": 0
+  },
+  "CL_6ea5343c8e_cold": {
+   "n_control": 3,
+   "eligible_registered": 21218,
+   "eligible_controls": 19913,
+   "admitted_only_by_treated_reads": 1305,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_cold": {
+   "n_control": 3,
+   "eligible_registered": 23841,
+   "eligible_controls": 23140,
+   "admitted_only_by_treated_reads": 701,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_drought_or_osmotic": {
+   "n_control": 3,
+   "eligible_registered": 24012,
+   "eligible_controls": 23148,
+   "admitted_only_by_treated_reads": 864,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_heat": {
+   "n_control": 3,
+   "eligible_registered": 24097,
+   "eligible_controls": 23150,
+   "admitted_only_by_treated_reads": 947,
+   "added_by_control_rule": 0
+  },
+  "CL_8d5842c3ad_salt": {
+   "n_control": 3,
+   "eligible_registered": 24288,
+   "eligible_controls": 23149,
+   "admitted_only_by_treated_reads": 1139,
+   "added_by_control_rule": 0
+  },
+  "CL_98ab65947d_cold": {
+   "n_control": 3,
+   "eligible_registered": 21755,
+   "eligible_controls": 20605,
+   "admitted_only_by_treated_reads": 1150,
+   "added_by_control_rule": 0
+  },
+  "CL_cea0e35d5a_salt": {
+   "n_control": 3,
+   "eligible_registered": 30134,
+   "eligible_controls": 26361,
+   "admitted_only_by_treated_reads": 3773,
+   "added_by_control_rule": 0
+  }
+ }
+}

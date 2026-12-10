@@ -1,0 +1,15 @@
+Cohort	Species (family)	Study	BioProject / GEO	Study title (archive)	Platform	Runs control / treated	Replicates per contrast
+reserve	Brassica napus (Brassicaceae)	DRP020530	PRJDB44693	2026 Stress resistance research in Brassica napus (PRJCA057465)	Illumina NovaSeq 6000	6 / 12	see PLAN.md
+reserve	Medicago truncatula (Fabaceae)	SRP306387	PRJNA701852	Comparative transcriptome analysis of salt stress-induced leaf senescence in Medicago truncatula	Illumina NovaSeq 6000	12 / 9	see PLAN.md
+reserve	Oryza sativa (Poaceae)	DRP017729	PRJDB41526	Histone modification complex JMJ704-HDA709 negatively regulates salinity tolerance in rice (PRJCA049593)	Illumina NovaSeq 6000	6 / 6	see PLAN.md
+reserve	Solanum lycopersicum (Solanaceae)	SRP595868	PRJNA1283911	Tomato drought-responsive transcription factor TINY1 suppresses embryonic growth	NextSeq 550	3 / 3	see PLAN.md
+validation	Beta vulgaris (Amaranthaceae)	SRP423106	PRJNA935929	m6A-seq for sugar beet leaves	Illumina NovaSeq 6000	3 / 3	3 / 3
+validation	Brassica napus (Brassicaceae)	SRP589820	PRJNA1271985	Expression changes of Brassica napus under salt stress	Illumina NovaSeq 6000	3 / 6	3 / 3
+validation	Citrus sinensis (Rutaceae)	SRP483818	GSE253283; PRJNA1064964	Transcriptomics and metabolomics reveal the underlying mechanism of drought treatment on anthocyanin accumulation in postharvest blood orange fruit	Illumina NovaSeq 6000	9 / 9	3 / 3
+validation	Glycine max (Fabaceae)	DRP017538	PRJDB29788	Natural allelic diversities of GmACO9 confer drought tolerance in soybean (PRJCA021500)	Illumina HiSeq 2500	6 / 6	3 / 3
+validation	Helianthus annuus (Asteraceae)	DRP020848	PRJDB44847	Transcriptomic Data of Sunflower Seedlings under Combined Saline&Alkali Stress (PRJCA058986)	Illumina NovaSeq 6000	6 / 30	3 / 3
+validation	Malus domestica (Rosaceae)	SRP708137	PRJNA1476668	Physiological and molecular basis of bitter pit development in apple fruit	Illumina NovaSeq 6000	6 / 6	3 / 3
+validation	Musa acuminata (Musaceae)	SRP737369	PRJNA1299623	Salinity stress study of Musa acuminata cv. Mas using RNA sequencing	DNBSEQ-G50	3 / 3	3 / 3
+validation	Populus trichocarpa (Salicaceae)	ERP021848	PRJEB19784	High resolution survey of drought, high salinity, heat and cold stress-induced  transcriptome of bioenergy feedstock model plant western poplar (Populus trichocarpa) accession Nisqually-1	Illumina HiSeq 2000	9 / 71	3 / 3
+validation	Vitis vinifera (Vitaceae)	SRP475721	PRJNA1048521	The effects of salinity stress on the biosynthesis of proanthocyanidins and anthocyanins in grape suspension cells	Illumina NovaSeq 6000	6 / 12	3 / 3
+validation	Zea mays (Poaceae)	SRP717202	PRJNA1493269	Transcriptome profiling of leaf tissues from ZmEIL2 overexpression, knockout and wild-type B104 maize seedlings under drought stress	MGISEQ-2000RS	3 / 6	3 / 3

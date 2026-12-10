@@ -1,0 +1,50 @@
+Contrast	Species	Eligible young	Matched young	Coverage	Max SMD	Replicates	Gate
+CL_4fc7121b4d_salt__single	Beta vulgaris	171	143	0.84	0.067	3 / 3	passed
+CL_2da8c3186a_salt__12h	Brassica napus	457	416	0.91	0.162	3 / 3	failed: SMD > 0.15
+CL_2da8c3186a_salt__6h	Brassica napus	458	412	0.90	0.146	3 / 3	passed
+CL_439dd21035_drought_or_osmotic__storage_0d	Citrus sinensis	53	47	0.89	0.137	3 / 3	failed: fewer than 50 matched young genes
+CL_439dd21035_drought_or_osmotic__storage_30d	Citrus sinensis	65	52	0.80	0.101	3 / 3	passed
+CL_439dd21035_drought_or_osmotic__storage_50d	Citrus sinensis	70	59	0.84	0.125	3 / 3	passed
+CL_3aa061eb42_drought_or_osmotic__DN50_WT	Glycine max	141	134	0.95	0.064	3 / 3	passed
+CL_33e491b863_salt__12h	Helianthus annuus	637	585	0.92	0.082	3 / 3	passed
+CL_33e491b863_salt__24h	Helianthus annuus	637	587	0.92	0.080	3 / 3	passed
+CL_33e491b863_salt__3h	Helianthus annuus	637	586	0.92	0.080	3 / 3	passed
+CL_33e491b863_salt__48h	Helianthus annuus	637	585	0.92	0.082	3 / 3	passed
+CL_33e491b863_salt__96h	Helianthus annuus	637	587	0.92	0.080	3 / 3	passed
+CL_cea0e35d5a_salt__12h	Helianthus annuus	672	629	0.94	0.067	3 / 3	passed
+CL_cea0e35d5a_salt__24h	Helianthus annuus	672	629	0.94	0.066	3 / 3	passed
+CL_cea0e35d5a_salt__3h	Helianthus annuus	672	628	0.93	0.069	3 / 3	passed
+CL_cea0e35d5a_salt__48h	Helianthus annuus	672	632	0.94	0.072	3 / 3	passed
+CL_cea0e35d5a_salt__96h	Helianthus annuus	672	629	0.94	0.072	3 / 3	passed
+CL_6ea5343c8e_cold__single	Malus domestica	152	139	0.91	0.190	3 / 3	failed: SMD > 0.15
+CL_98ab65947d_cold__single	Malus domestica	150	144	0.96	0.200	3 / 3	failed: SMD > 0.15
+CL_40e47389ea_salt__single	Musa acuminata	156	137	0.88	0.090	3 / 3	passed
+CL_2b042c13b4_cold__prolonged	Populus trichocarpa	53	50	0.94	0.077	3 / 3	passed
+CL_2b042c13b4_cold__short_term	Populus trichocarpa	53	49	0.92	0.055	3 / 3	failed: fewer than 50 matched young genes
+CL_2b042c13b4_drought_or_osmotic__prolonged	Populus trichocarpa	53	50	0.94	0.084	3 / 3	passed
+CL_2b042c13b4_drought_or_osmotic__short_term	Populus trichocarpa	53	49	0.92	0.064	3 / 3	failed: fewer than 50 matched young genes
+CL_2b042c13b4_heat__prolonged	Populus trichocarpa	53	50	0.94	0.095	3 / 3	passed
+CL_2b042c13b4_heat__short_term	Populus trichocarpa	53	50	0.94	0.071	3 / 3	passed
+CL_2b042c13b4_salt__prolonged	Populus trichocarpa	53	49	0.92	0.049	3 / 3	failed: fewer than 50 matched young genes
+CL_2b042c13b4_salt__short_term	Populus trichocarpa	53	50	0.94	0.090	3 / 3	passed
+CL_2c4aa9aebe_cold__prolonged	Populus trichocarpa	57	52	0.91	0.058	3 / 3	passed
+CL_2c4aa9aebe_cold__short_term	Populus trichocarpa	57	52	0.91	0.066	3 / 3	passed
+CL_2c4aa9aebe_drought_or_osmotic__prolonged	Populus trichocarpa	57	52	0.91	0.068	3 / 3	passed
+CL_2c4aa9aebe_heat__prolonged	Populus trichocarpa	57	52	0.91	0.051	3 / 3	passed
+CL_2c4aa9aebe_heat__short_term	Populus trichocarpa	57	52	0.91	0.058	3 / 3	passed
+CL_2c4aa9aebe_salt__prolonged	Populus trichocarpa	57	52	0.91	0.061	3 / 3	passed
+CL_2c4aa9aebe_salt__short_term	Populus trichocarpa	57	52	0.91	0.059	3 / 3	passed
+CL_8d5842c3ad_cold__prolonged	Populus trichocarpa	65	63	0.97	0.108	3 / 3	passed
+CL_8d5842c3ad_cold__short_term	Populus trichocarpa	65	63	0.97	0.030	3 / 3	passed
+CL_8d5842c3ad_drought_or_osmotic__prolonged	Populus trichocarpa	65	62	0.95	0.100	3 / 3	passed
+CL_8d5842c3ad_drought_or_osmotic__short_term	Populus trichocarpa	65	62	0.95	0.107	3 / 3	passed
+CL_8d5842c3ad_heat__prolonged	Populus trichocarpa	65	61	0.94	0.111	3 / 3	passed
+CL_8d5842c3ad_heat__short_term	Populus trichocarpa	65	61	0.94	0.101	3 / 3	passed
+CL_8d5842c3ad_salt__prolonged	Populus trichocarpa	65	62	0.95	0.102	3 / 3	passed
+CL_8d5842c3ad_salt__short_term	Populus trichocarpa	65	62	0.95	0.106	3 / 3	passed
+CL_383be3cb5c_salt__high_NaCl	Vitis vinifera	40	31	0.78	0.087	3 / 3	failed: fewer than 50 matched young genes
+CL_383be3cb5c_salt__low_NaCl	Vitis vinifera	40	34	0.85	0.117	3 / 3	failed: fewer than 50 matched young genes
+CL_5047c8d0db_salt__high_NaCl	Vitis vinifera	50	42	0.84	0.138	3 / 3	failed: fewer than 50 matched young genes
+CL_5047c8d0db_salt__low_NaCl	Vitis vinifera	50	39	0.78	0.080	3 / 3	failed: fewer than 50 matched young genes
+CL_2b20745e10_drought_or_osmotic__moderate_10d	Zea mays	836	790	0.94	0.076	3 / 3	passed
+CL_2b20745e10_drought_or_osmotic__severe_13d	Zea mays	835	784	0.94	0.077	3 / 3	passed
